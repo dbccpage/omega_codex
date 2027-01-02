@@ -1,0 +1,228 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"assumptions\": [\n    \"finite presentation \u03c0 with comparison domain C\",\n    \"report p and demand d on C\",\n    \"witnessed obstruction pair (x,y) satisfying p(x)=p(y) and d(x)\u2260d(y)\",\n    \"presentation-change map h: \u03c0\u2192\u03c0\u2032\",\n    \"status record \u03c3 carrying the p,d versions, h, and whether the status is W(x,y), R(x,y,h), or N\",\n    \"N is only finite exhaustive zero under the same p,d and current domain; R is a lost/retracted witness or invalidated version, not demonstrated absence\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 4,\n      \"const\": {\n        \"a\": 0,\n        \"b\": 1,\n        \"c\": 2,\n        \"d\": 3\n      },\n      \"pred\": {\n        \"Current\": [0, 1],\n        \"Lost\": [2, 3],\n        \"Verified\": [0, 1],\n        \"Retracted\": [2, 3]\n      },\n      \"map\": {\n        \"p\": [0, 0, 1, 1],\n        \"d\": [0, 0, 0, 1]\n      },\n      \"hold\": [\n        \"Current(a)\",\n        \"Current(b)\",\n        \"Lost(c)\",\n        \"Lost(d)\",\n        \"Verified(a)\",\n        \"Retracted(c)\",\n        \"p(a)=p(b)\",\n        \"d(a)=d(b)\",\n        \"p(c)=p(d)\",\n        \"d(c)!=d(d)\"\n      ],\n      \"fail\": [\n        \"Verified(c)\",\n        \"Retracted(a)\",\n        \"p(a)=p(c)\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: this four-point model records a current pair (a,b) with p(a)=p(b) and d(a)=d(b), so it gives zero current obstruction, while a lost pair (c,d) has p(c)=p(d) and d(c)\u2260d(d), so an obstruction existed and was removed from the current presentation; the Verified/Retracted markers keep those statuses distinct. Mathematical inference: under the stated finite scope, pair-only current output cannot distinguish proven absence from a deleted or version-invalidated witness, because both project to the same zero current pair set; that is an injectivity failure of the output, not a global claim about infinite presentations. A finite exhaustive zero is evidence of absence only when p,d and the current domain are fixed and fully scanned. Proposed action: add the minimal status-versioned audit record containing (x,y,h,p-version,d-version) for R, retain W(x,y) for confrontation, and allow N only after same-version exhaustive zero; under every presentation change or report refinement h, W must become R rather than N, and R must never be coerced to N. Root presentations may be compared only through that record plus the domain map, not through zero-pair output alone; this bridge does not yet establish Aleph, Apeiron, or the Symbol Game reconstruction.\",\n  \"kind\": \"repair\",\n  \"next_attack\": \"If a report refinement h keeps the pair (x,y) but changes p so the old equality p(x)=p(y) fails, must the bridge carry the old p-version as R rather than record N, and what exact field prevents that R from being compared as demonstrated absence?\",\n  \"statement\": \"Within finite presentations, the smallest sufficient bridge is not a pair-only rule or a bare status label but a status-versioned audit record over (p,d,h,x,y) whose transition rule keeps a retracted or version-invalidated witness R distinct from finite exhaustive absence N; any root-presentation equivalence that omits those fields or maps both zero-current outputs to the same class is false.\"\n}",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798880039,
+    "id": "gen-1798880039-YatPZTQY2NyGmQzr8KUB",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "Ionstream",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 9238,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 8418
+      },
+      "cost": 0.00103402,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.0009238,
+        "upstream_inference_cost": 0.00103402,
+        "upstream_inference_prompt_cost": 0.00011022
+      },
+      "is_byok": false,
+      "prompt_tokens": 1002,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 10240
+    }
+  },
+  "reservation": {
+    "basin": "operad",
+    "call": 6,
+    "campaign": "265422b021aefc9d64abbc4e42cb7c6bc147e78a39b6947aa07afc4c178bdbec",
+    "event": 11,
+    "hold_usd": "0.094961290000",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": "77f20a184250a5447ab7935d39a049bef8b6778aeb4ff316ade58a0ba333da94",
+    "request": {
+      "budget_quote": {
+        "cost_usd": "0.094961290000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 5359,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "max_cost_usd": "0.10",
+      "max_output_tokens": 943718,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"[AA-006 | Primitive witness | ASCEND] Propose the smallest conditional bridge across root presentations or a precise independence theorem; prioritize what must be added rather than merely named. (Source cards: MARK, MINUS, PD, PRIM, CORE)\",\"basin\":\"operad\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed JSON response for AA-006 (ASCEND) respecting AuthorityEffect=None.\",\"findings\":[{\"host_check\":\"{\\\"detail\\\":\\\"malformed structure: '1' is not a point of 0..1\\\",\\\"status\\\":\\\"refused\\\"}\",\"next_attack\":\"When the Mark/PreMark pair or MinusOne case disappears, what exact status-indexed audit record retains X,p,d,x,y and the renaming/contraction map, and how does it distinguish 'no o\",\"statement\":\"The claimed minimal equivalence of Mark/PreMark, MinusOne and witnessed irreflexivity is false at the interface level: a pair-only or zero-pair output cannot distinguish demonstrated no obstruction from an unavailable witness, and the 'remove obstruction; otherwise build structure' rule hides a status change that neither MinusOne nor witnessed irreflexivity is entitled to make.\",\"status\":\"answered\",\"step\":4},{\"host_check\":\"{\\\"counterexample\\\":true,\\\"detail\\\":\\\"all formulas as stated\\\",\\\"pass\\\":true,\\\"scope\\\":\\\"this structure, n=8\\\",\\\"status\\\":\\\"checked\\\"}\",\"next_attack\":\"When a contraction deletes the only obstruction witness x,y, what exact status-indexed record distinguishes that case from a verified zero-pair absence without already assuming tha\",\"statement\":\"Scope: finite presentations whose status is inferred only from a pair witness or a zero-pair output. The claim that `remove obstruction; otherwise build structure` supplies a sufficient primitive calculus is false: two finite presentations can have identical zero-pair output while one has demonstrated absence of obstruction and the other has an unavailable witness after a presentation change. Nearby case to spare: an\",\"status\":\"answered\",\"step\":5}],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?\",\"repetition_warning\":null,\"role\":\"Koroviev: demand typed inputs, outputs, and shared middle terms. Exhibit a failed graft or lost observation.\",\"step\":6,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "7995c135bbabac1937cfca7bb32359b45d34266759f66bb9500a8fb322e4259b",
+    "sha256": "af7abf0dbf442d0ed44f3b147386d186dcda5922198705c0af90566213ef6f26",
+    "step": 6,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 6,
+    "cost_usd": "0.00103402",
+    "event": 12,
+    "input_tokens": 1002,
+    "output_tokens": 9238,
+    "parent": "af7abf0dbf442d0ed44f3b147386d186dcda5922198705c0af90566213ef6f26",
+    "proposal": {
+      "assumptions": [
+        "finite presentation \u03c0 with comparison domain C",
+        "report p and demand d on C",
+        "witnessed obstruction pair (x,y) satisfying p(x)=p(y) and d(x)\u2260d(y)",
+        "presentation-change map h: \u03c0\u2192\u03c0\u2032",
+        "status record \u03c3 carrying the p,d versions, h, and whether the status is W(x,y), R(x,y,h), or N",
+        "N is only finite exhaustive zero under the same p,d and current domain; R is a lost/retracted witness or invalidated version, not demonstrated absence"
+      ],
+      "check": {
+        "kind": "fin",
+        "payload": {
+          "const": {
+            "a": 0,
+            "b": 1,
+            "c": 2,
+            "d": 3
+          },
+          "fail": [
+            "Verified(c)",
+            "Retracted(a)",
+            "p(a)=p(c)"
+          ],
+          "hold": [
+            "Current(a)",
+            "Current(b)",
+            "Lost(c)",
+            "Lost(d)",
+            "Verified(a)",
+            "Retracted(c)",
+            "p(a)=p(b)",
+            "d(a)=d(b)",
+            "p(c)=p(d)",
+            "d(c)!=d(d)"
+          ],
+          "map": {
+            "d": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "p": [
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          "n": 4,
+          "pred": {
+            "Current": [
+              0,
+              1
+            ],
+            "Lost": [
+              2,
+              3
+            ],
+            "Retracted": [
+              2,
+              3
+            ],
+            "Verified": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      "evidence": "Finite observation: this four-point model records a current pair (a,b) with p(a)=p(b) and d(a)=d(b), so it gives zero current obstruction, while a lost pair (c,d) has p(c)=p(d) and d(c)\u2260d(d), so an obstruction existed and was removed from the current presentation; the Verified/Retracted markers keep those statuses distinct. Mathematical inference: under the stated finite scope, pair-only current output cannot distinguish proven absence from a deleted or version-invalidated witness, because both project to the same zero current pair set; that is an injectivity failure of the output, not a global claim about infinite presentations. A finite exhaustive zero is evidence of absence only when p,d and the current domain are fixed and fully scanned. Proposed action: add the minimal status-versioned audit record containing (x,y,h,p-version,d-version) for R, retain W(x,y) for confrontation, and allow N only after same-version exhaustive zero; under every presentation change or report refinement h, W must become R rather than N, and R must never be coerced to N. Root presentations may be compared only through that record plus the domain map, not through zero-pair output alone; this bridge does not yet establish Aleph, Apeiron, or the Symbol Game reconstruction.",
+      "kind": "repair",
+      "next_attack": "If a report refinement h keeps the pair (x,y) but changes p so the old equality p(x)=p(y) fails, must the bridge carry the old p-version as R rather than record N, and what exact field prevents that R from being compared as demonstrated absence?",
+      "statement": "Within finite presentations, the smallest sufficient bridge is not a pair-only rule or a bare status label but a status-versioned audit record over (p,d,h,x,y) whose transition rule keeps a retracted or version-invalidated witness R distinct from finite exhaustive absence N; any root-presentation equivalence that omits those fields or maps both zero-current outputs to the same class is false."
+    },
+    "provider_receipt": {
+      "latency_s": 36.29700000002049,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"assumptions\": [\n    \"finite presentation \u03c0 with comparison domain C\",\n    \"report p and demand d on C\",\n    \"witnessed obstruction pair (x,y) satisfying p(x)=p(y) and d(x)\u2260d(y)\",\n    \"presentation-change map h: \u03c0\u2192\u03c0\u2032\",\n    \"status record \u03c3 carrying the p,d versions, h, and whether the status is W(x,y), R(x,y,h), or N\",\n    \"N is only finite exhaustive zero under the same p,d and current domain; R is a lost/retracted witness or invalidated version, not demonstrated absence\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 4,\n      \"const\": {\n        \"a\": 0,\n        \"b\": 1,\n        \"c\": 2,\n        \"d\": 3\n      },\n      \"pred\": {\n        \"Current\": [0, 1],\n        \"Lost\": [2, 3],\n        \"Verified\": [0, 1],\n        \"Retracted\": [2, 3]\n      },\n      \"map\": {\n        \"p\": [0, 0, 1, 1],\n        \"d\": [0, 0, 0, 1]\n      },\n      \"hold\": [\n        \"Current(a)\",\n        \"Current(b)\",\n        \"Lost(c)\",\n        \"Lost(d)\",\n        \"Verified(a)\",\n        \"Retracted(c)\",\n        \"p(a)=p(b)\",\n        \"d(a)=d(b)\",\n        \"p(c)=p(d)\",\n        \"d(c)!=d(d)\"\n      ],\n      \"fail\": [\n        \"Verified(c)\",\n        \"Retracted(a)\",\n        \"p(a)=p(c)\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: this four-point model records a current pair (a,b) with p(a)=p(b) and d(a)=d(b), so it gives zero current obstruction, while a lost pair (c,d) has p(c)=p(d) and d(c)\u2260d(d), so an obstruction existed and was removed from the current presentation; the Verified/Retracted markers keep those statuses distinct. Mathematical inference: under the stated finite scope, pair-only current output cannot distinguish proven absence from a deleted or version-invalidated witness, because both project to the same zero current pair set; that is an injectivity failure of the output, not a global claim about infinite presentations. A finite exhaustive zero is evidence of absence only when p,d and the current domain are fixed and fully scanned. Proposed action: add the minimal status-versioned audit record containing (x,y,h,p-version,d-version) for R, retain W(x,y) for confrontation, and allow N only after same-version exhaustive zero; under every presentation change or report refinement h, W must become R rather than N, and R must never be coerced to N. Root presentations may be compared only through that record plus the domain map, not through zero-pair output alone; this bridge does not yet establish Aleph, Apeiron, or the Symbol Game reconstruction.\",\n  \"kind\": \"repair\",\n  \"next_attack\": \"If a report refinement h keeps the pair (x,y) but changes p so the old equality p(x)=p(y) fails, must the bridge carry the old p-version as R rather than record N, and what exact field prevents that R from being compared as demonstrated absence?\",\n  \"statement\": \"Within finite presentations, the smallest sufficient bridge is not a pair-only rule or a bare status label but a status-versioned audit record over (p,d,h,x,y) whose transition rule keeps a retracted or version-invalidated witness R distinct from finite exhaustive absence N; any root-presentation equivalence that omits those fields or maps both zero-current outputs to the same class is false.\"\n}",
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798880039,
+        "id": "gen-1798880039-YatPZTQY2NyGmQzr8KUB",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "Ionstream",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 9238,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 8418
+          },
+          "cost": 0.00103402,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0009238,
+            "upstream_inference_cost": 0.00103402,
+            "upstream_inference_prompt_cost": 0.00011022
+          },
+          "is_byok": false,
+          "prompt_tokens": 1002,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 10240
+        }
+      }
+    },
+    "response": "{\n  \"assumptions\": [\n    \"finite presentation \u03c0 with comparison domain C\",\n    \"report p and demand d on C\",\n    \"witnessed obstruction pair (x,y) satisfying p(x)=p(y) and d(x)\u2260d(y)\",\n    \"presentation-change map h: \u03c0\u2192\u03c0\u2032\",\n    \"status record \u03c3 carrying the p,d versions, h, and whether the status is W(x,y), R(x,y,h), or N\",\n    \"N is only finite exhaustive zero under the same p,d and current domain; R is a lost/retracted witness or invalidated version, not demonstrated absence\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 4,\n      \"const\": {\n        \"a\": 0,\n        \"b\": 1,\n        \"c\": 2,\n        \"d\": 3\n      },\n      \"pred\": {\n        \"Current\": [0, 1],\n        \"Lost\": [2, 3],\n        \"Verified\": [0, 1],\n        \"Retracted\": [2, 3]\n      },\n      \"map\": {\n        \"p\": [0, 0, 1, 1],\n        \"d\": [0, 0, 0, 1]\n      },\n      \"hold\": [\n        \"Current(a)\",\n        \"Current(b)\",\n        \"Lost(c)\",\n        \"Lost(d)\",\n        \"Verified(a)\",\n        \"Retracted(c)\",\n        \"p(a)=p(b)\",\n        \"d(a)=d(b)\",\n        \"p(c)=p(d)\",\n        \"d(c)!=d(d)\"\n      ],\n      \"fail\": [\n        \"Verified(c)\",\n        \"Retracted(a)\",\n        \"p(a)=p(c)\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: this four-point model records a current pair (a,b) with p(a)=p(b) and d(a)=d(b), so it gives zero current obstruction, while a lost pair (c,d) has p(c)=p(d) and d(c)\u2260d(d), so an obstruction existed and was removed from the current presentation; the Verified/Retracted markers keep those statuses distinct. Mathematical inference: under the stated finite scope, pair-only current output cannot distinguish proven absence from a deleted or version-invalidated witness, because both project to the same zero current pair set; that is an injectivity failure of the output, not a global claim about infinite presentations. A finite exhaustive zero is evidence of absence only when p,d and the current domain are fixed and fully scanned. Proposed action: add the minimal status-versioned audit record containing (x,y,h,p-version,d-version) for R, retain W(x,y) for confrontation, and allow N only after same-version exhaustive zero; under every presentation change or report refinement h, W must become R rather than N, and R must never be coerced to N. Root presentations may be compared only through that record plus the domain map, not through zero-pair output alone; this bridge does not yet establish Aleph, Apeiron, or the Symbol Game reconstruction.\",\n  \"kind\": \"repair\",\n  \"next_attack\": \"If a report refinement h keeps the pair (x,y) but changes p so the old equality p(x)=p(y) fails, must the bridge carry the old p-version as R rather than record N, and what exact field prevents that R from being compared as demonstrated absence?\",\n  \"statement\": \"Within finite presentations, the smallest sufficient bridge is not a pair-only rule or a bare status label but a status-versioned audit record over (p,d,h,x,y) whose transition rule keeps a retracted or version-invalidated witness R distinct from finite exhaustive absence N; any root-presentation equivalence that omits those fields or maps both zero-current outputs to the same class is false.\"\n}",
+    "response_sha256": "bbf8ce760eb6e3b19db0f4dc6554215e6e9aee75c43a9436aba6abdaa110bad6",
+    "sha256": "171d57d64a64111b16145ac8ddf2d3100e5a8100d662caf97bb306bb88ff1d00",
+    "status": "answered",
+    "type": "settle",
+    "verification": {
+      "detail": "formula: expected (, found ')'",
+      "status": "refused"
+    }
+  }
+}

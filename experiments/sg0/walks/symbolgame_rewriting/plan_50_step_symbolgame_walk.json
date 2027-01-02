@@ -1,0 +1,2002 @@
+{
+  "title": "Symbol Game research walk",
+  "authority_effect": "None",
+  "status": "planned",
+  "source_revision": "155317c3365dae1b70551eae978f7f2378b6ca65",
+  "standards": [
+    "../../../../REVIEWING.md",
+    "../../../../SCORING.md",
+    "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+  ],
+  "link_base": "Manifest directory. Prior step IDs refer to planned inputs; expected artifact paths are future outputs.",
+  "execution_policy": [
+    "Treat the project’s weighted rational graph verifier as the first demand oracle and its immutable input/output boundary as the control. Separate host defect from the cost of representing a demand. For fixed D, K_D(X) denotes the minimum sufficient code under D. For the joint experiment compare L(D)+L(s) subject to V(X,D(s))=1, using an explicit finite registry. For a workload, charge shared decoder and dictionary bytes once and each inscription, evidence payload and side table at its actual attributable cost. Record single-item costs, workload totals, runtime and tool steps separately. Record minimum only with complete coverage or an admissible lower certificate.",
+    "Compare a literal one-shot baseline, a fixed structured prompt, G1 vocabulary with rewrite replay, G2 typed IR with checked reuse, and a G2 ablation with equivalence-based reuse disabled. Tune only on discovery. The independent graph roster has 12 demands. The separate transfer roster has four partial automata, four rational matrix tasks and four exact-data constraint tasks. Hold out by family, including aliases and dependencies. Compare only on paired requests and equal budgets. Require no newly unsound accepts and no coverage loss before calling a byte reduction a gain. Report paired counts, refusals, unassessed cases and exact byte deltas. Unfamiliarity here means held out from the walk’s tuning and artifacts.",
+    "The source revision is the baseline for these plans. Evaluator names denote proposed contracts. Before any candidate sees a target, the custodian must pin checker bytes, dependencies, configuration, original demand, fixture custody, expected controls and output format. Later steps use the same frozen contracts. A new checker revision requires a new trial identity, control replay and a new sealed holdout if the former one was exposed.",
+    "The proposer cannot write evaluator code, choose held-out examples, alter original terms or generate host verdicts. A positive control must reproduce its expected scoped result. A negative control must be attributed to its intended fault. A crash, timeout or missing source is inconclusive. Record candidate acceptance, witnessed refutation, scoped refusal and budget exhaustion distinctly.",
+    "Each limit is a ceiling for a possible future local execution. Stop the affected branch at the first unhandled terminal, preserve the witness and remaining scope, and continue independent steps. A prior step identifier points to its planned evidence, never to evidence presumed present. Mark a dependent conclusion unassessed when its prerequisite is missing, and retain any independent control results. On three successive attempts with neither a new scoped witness nor a feasibility or cost improvement, stop that branch with STAGNATION. On equal projection and unequal demanded observations, preserve the two representatives and halt that reduction with PROJECTION_OBSTRUCTION. Any authorized lift must replay the original control and non-regression cases.",
+    "Apply REVIEWING v0.1.0 and SCORING v2.0.0 independently by axis and gate. Record exact revision, scope, checker command/version and actual exit status for future checks, and track generated, killed, survived, demonstrably equivalent, invalid, inconclusive and unrun mutants. Designated critical faults include evaluator substitution, lost original demand, invalid proof acceptance and false exact arithmetic. Use the weakest applicable assessed gate, with missing mandatory evidence unassessed. No planned mutant or output is an executed result.",
+    "Expected paths are proposed outputs, separate from the resolvable input links. Only write actual execution evidence in a future authorized run. Capture prompts with real body hashes using UTF-8, LF and no terminal newline. Write a response only for an observed reply with the true response-body hash and prompt back-reference. Provider raw/usage files require actual dispatch; local tests get local records. Apply Moscow §§1–5, with exact nine keys for operads/antibodies and the two additional kind/reciprocal dual fields for paired entries. Use prompt_sha256 (prompt_hash in the normalized model) for provenance, artifact_id for capability identity, and revision_digest for definition bytes. Applicability follows the scoped demand check. Keep capability candidates inert until separately reviewed."
+  ],
+  "phases": [
+    {
+      "first_step": "SGW-001",
+      "last_step": "SGW-008",
+      "title": "Baseline and evaluator lock"
+    },
+    {
+      "first_step": "SGW-009",
+      "last_step": "SGW-020",
+      "title": "Prompt and vocabulary rewriting with quotient descent"
+    },
+    {
+      "first_step": "SGW-021",
+      "last_step": "SGW-032",
+      "title": "Aleph IR equivalence and demand-relative compression"
+    },
+    {
+      "first_step": "SGW-033",
+      "last_step": "SGW-042",
+      "title": "Held-out transfer and adversarial refutation"
+    },
+    {
+      "first_step": "SGW-043",
+      "last_step": "SGW-050",
+      "title": "Consolidation and G3 readiness"
+    }
+  ],
+  "steps": [
+    {
+      "step_id": "SGW-001",
+      "generation": "G0",
+      "objective": "Freeze the original graph demand, rational carrier, section/dual answer shape and verdict vocabulary.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/paper.md",
+        "../../../../REVIEWING.md"
+      ],
+      "frozen_evaluator": {
+        "id": "graph-v1",
+        "method": "A reviewer-owned strict parser and independent Fraction incidence checker recompute original problem, defects, dual flow/bounds/gap and required replay state. Use Lean HostFixtures for separately reported parity. Never use the candidate host as the sole oracle.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/paper.md",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/HostFixtures.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/code/src/infrastructure/strict_json.rs"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A witness on the shipped path fixture matches every edge.",
+      "negative_control": "A candidate edits an edge claim and would solve the changed problem.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_001.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_001_contract.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 30,
+        "operation_cap": "2 fixtures",
+        "paid_dispatches": 0,
+        "stop": "DEMAND_DRIFT if the original edge table or required evidence changes."
+      }
+    },
+    {
+      "step_id": "SGW-002",
+      "generation": "G0",
+      "objective": "Bind the offline proposer to a replay-only interface and record the independently authored evaluator, cache, dependency and corpus pins.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/code/src/application/mod.rs",
+        "../../../../atlas/ANA-004-SYMBOLGAME/code/correspondence.json",
+        "SGW-001"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Reopening the pinned checker and input yields identical immutable inputs.",
+      "negative_control": "Substitute a checker with the same name but different bytes.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_002.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_002_custody.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 30,
+        "operation_cap": "2 replays",
+        "paid_dispatches": 0,
+        "stop": "EVALUATOR_DRIFT if identity or access separation fails."
+      }
+    },
+    {
+      "step_id": "SGW-003",
+      "generation": "G0",
+      "objective": "Calibrate solved, obstructed and open on a path, the unit directed triangle and its uncertified initial state.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/paper.md",
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/DiscreteCochainRetractionAndInvolutions.lean",
+        "SGW-002"
+      ],
+      "frozen_evaluator": {
+        "id": "graph-v1",
+        "method": "A reviewer-owned strict parser and independent Fraction incidence checker recompute original problem, defects, dual flow/bounds/gap and required replay state. Use Lean HostFixtures for separately reported parity. Never use the candidate host as the sole oracle.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/paper.md",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/HostFixtures.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/code/src/infrastructure/strict_json.rs"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Path gives zero; triangle section (0,1,2) with (1,1,1) certifies defect 3.",
+      "negative_control": "Zero triangle circulation is feasible but has nonzero gap.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_003.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_003_verdict-baseline.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 30,
+        "operation_cap": "3 fixtures and 2 mutants",
+        "paid_dispatches": 0,
+        "stop": "CONTROL_FAILURE on misclassified terminal."
+      }
+    },
+    {
+      "step_id": "SGW-004",
+      "generation": "G0",
+      "objective": "Audit strict packet validity separately from the mathematical verdict against the historical extra-bracket issue.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/code/src/infrastructure/strict_json.rs",
+        "sprint_next.md",
+        "SGW-003"
+      ],
+      "frozen_evaluator": {
+        "id": "graph-v1",
+        "method": "A reviewer-owned strict parser and independent Fraction incidence checker recompute original problem, defects, dual flow/bounds/gap and required replay state. Use Lean HostFixtures for separately reported parity. Never use the candidate host as the sole oracle.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/paper.md",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/HostFixtures.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/code/src/infrastructure/strict_json.rs"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A brace-balanced packet and its mathematical witness each pass the respective boundary.",
+      "negative_control": "The identical calculation with one extra closing bracket fails parse; duplicate keys fail too.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_004.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_004_strict-carrier.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 30,
+        "operation_cap": "3 packet variants",
+        "paid_dispatches": 0,
+        "stop": "CONTROL_FAILURE if the malformed packet advances state."
+      }
+    },
+    {
+      "step_id": "SGW-005",
+      "generation": "G0",
+      "objective": "Calibrate replay and whole-log custody around accepted, refused and retracted proposals.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/code/src/application/mod.rs",
+        "../../../../atlas/ANA-004-SYMBOLGAME/code/src/domain/game.rs",
+        "SGW-003"
+      ],
+      "frozen_evaluator": {
+        "id": "graph-v1",
+        "method": "A reviewer-owned strict parser and independent Fraction incidence checker recompute original problem, defects, dual flow/bounds/gap and required replay state. Use Lean HostFixtures for separately reported parity. Never use the candidate host as the sole oracle.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/paper.md",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/HostFixtures.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/code/src/infrastructure/strict_json.rs"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Accepted cut followed by retract restores the earlier section and extends history.",
+      "negative_control": "Change only a refused proposal’s rationale; event projection agrees while whole-log custody differs.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_005.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_005_replay-custody.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "4 logs",
+        "paid_dispatches": 0,
+        "stop": "PROJECTION_OBSTRUCTION for event-only log custody."
+      }
+    },
+    {
+      "step_id": "SGW-006",
+      "generation": "G0",
+      "objective": "Define one canonical length encoding and two cost reports for standalone and shared-decoder workloads.",
+      "input_refs": [
+        "sprint_next.md",
+        "../../../../atlas/ANA-000-ALEPH/paper.md",
+        "SGW-002"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Prefix-framed decoder, dictionary and payload reproduce a count from the actual bytes.",
+      "negative_control": "Give a one-token index into an uncharged per-answer table.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_006.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_006_cost-contract.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 30,
+        "operation_cap": "3 encoding fixtures",
+        "paid_dispatches": 0,
+        "stop": "COST_UNASSESSED for missing charged bytes."
+      }
+    },
+    {
+      "step_id": "SGW-007",
+      "generation": "G0",
+      "objective": "Freeze two hidden rosters at family level, one shifted graph roster and one cross-domain roster of new demand contracts.",
+      "input_refs": [
+        "../../../../REVIEWING.md",
+        "../../../../atlas/ANA-004-SYMBOLGAME/docs/sg0_walk_ideas.md",
+        "SGW-002"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "An independently authored, sealed roster has no build-split relatives or solution-bearing dependencies.",
+      "negative_control": "A vertex permutation and relabeling of a training graph is planted in holdout.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_007.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_007_holdout-custody.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "12 graph and 12 transfer demands",
+        "paid_dispatches": 0,
+        "stop": "HOLDOUT_CONTAMINATED on detected overlap or premature access."
+      }
+    },
+    {
+      "step_id": "SGW-008",
+      "generation": "G0",
+      "objective": "Lock evaluation before tuning and register comparison arms, paired budgets and outcomes.",
+      "input_refs": [
+        "../../../../REVIEWING.md",
+        "../../../../SCORING.md",
+        "SGW-003",
+        "SGW-007"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "All arms receive the same raw demand, time cap, offline access and checkers.",
+      "negative_control": "An arm receives extra retrieval or hides abstentions by reducing its denominator.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_008.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_008_baseline-lock.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 30,
+        "operation_cap": "5 arm manifests",
+        "paid_dispatches": 0,
+        "stop": "EVALUATOR_NOT_FROZEN if any pin, control or comparison term is missing."
+      }
+    },
+    {
+      "step_id": "SGW-009",
+      "generation": "G0",
+      "objective": "Compare literal and structured prompt renderings with the same decoder and deterministic offline proposer or pre-existing paired replies.",
+      "input_refs": [
+        "sprint_next.md",
+        "../../../../atlas/ANA-004-SYMBOLGAME/prompts/README.md",
+        "SGW-008"
+      ],
+      "frozen_evaluator": {
+        "id": "graph-v1",
+        "method": "A reviewer-owned strict parser and independent Fraction incidence checker recompute original problem, defects, dual flow/bounds/gap and required replay state. Use Lean HostFixtures for separately reported parity. Never use the candidate host as the sole oracle.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/paper.md",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/HostFixtures.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/code/src/infrastructure/strict_json.rs"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Both renderings recover the exact path answer under the shared decoder.",
+      "negative_control": "A shorter rendering loses edge orientation; identical prompt words with incompatible replies are scored separately.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_009.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_009_prompt-baseline.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        },
+        {
+          "path": "responses/sgw_response_009.yaml",
+          "purpose": "Conditional capture of a real reply, when one exists."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "8 paired development inputs",
+        "paid_dispatches": 0,
+        "stop": "UNASSESSED if no paired proposer/reply source; no paid fallback."
+      }
+    },
+    {
+      "step_id": "SGW-010",
+      "generation": "G0",
+      "objective": "Reproduce the bound versus unbound inscription distinction and isolate parser refusal from mathematical rejection.",
+      "input_refs": [
+        "sprint_next.md",
+        "../../../../atlas/ANA-004-SYMBOLGAME/prompts/README.md",
+        "SGW-009"
+      ],
+      "frozen_evaluator": {
+        "id": "graph-v1",
+        "method": "A reviewer-owned strict parser and independent Fraction incidence checker recompute original problem, defects, dual flow/bounds/gap and required replay state. Use Lean HostFixtures for separately reported parity. Never use the candidate host as the sole oracle.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/paper.md",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/HostFixtures.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/code/src/infrastructure/strict_json.rs"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A bound symbol expands to the same declared rational-graph demand.",
+      "negative_control": "Delete its binding or change its referent while retaining the spelling.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_010.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_010_binding-control.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 30,
+        "operation_cap": "4 variants",
+        "paid_dispatches": 0,
+        "stop": "UNBOUND_OPERATION before proposal dispatch."
+      }
+    },
+    {
+      "step_id": "SGW-011",
+      "generation": "G1",
+      "objective": "Build a finite versioned vocabulary for graph terms, moves and partial expansion, rejecting cycles and type mismatch.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+        "../../../../atlas/ANA-004-SYMBOLGAME/prompts/README.md",
+        "SGW-010"
+      ],
+      "frozen_evaluator": {
+        "id": "rewrite-v1",
+        "method": "Run a separate literal replayer and finite-state product checker over the declared action table, exact costs, enabledness and typed observations, with Lean statements as terms. Return a shortest separating word or an exhaustion flag.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A macro with typed endpoints expands to a literal replayable path.",
+      "negative_control": "A recursive macro or endpoint-swapped invocation cannot produce a valid expansion.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_011.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_011_vocabulary.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "≤12 entries and 16 expansions",
+        "paid_dispatches": 0,
+        "stop": "INVALID_BINDING or EXHAUSTED_SEARCH_BUDGET at fuel cap."
+      }
+    },
+    {
+      "step_id": "SGW-012",
+      "generation": "G1",
+      "objective": "Compare independent position-by-position rewrite replay with bounded Rust reachability.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/code/src/domain/rewrite.rs",
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+        "SGW-011"
+      ],
+      "frozen_evaluator": {
+        "id": "rewrite-v1",
+        "method": "Run a separate literal replayer and finite-state product checker over the declared action table, exact costs, enabledness and typed observations, with Lean statements as terms. Return a shortest separating word or an exhaustion flag.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A declared rule at the correct position yields the expected word and a genuinely closed finite set.",
+      "negative_control": "An edited position fails; an expanding system at the cap has incomplete reachability.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_012.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_012_rewrite-replay.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "12 paths and 1 capped cycle",
+        "paid_dispatches": 0,
+        "stop": "OPEN_REACHABILITY for an incomplete enumeration."
+      }
+    },
+    {
+      "step_id": "SGW-013",
+      "generation": "G1",
+      "objective": "Check the quotient’s observed labels before trying to descend any move.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean",
+        "../../../../REVIEWING.md",
+        "SGW-011"
+      ],
+      "frozen_evaluator": {
+        "id": "rewrite-v1",
+        "method": "Run a separate literal replayer and finite-state product checker over the declared action table, exact costs, enabledness and typed observations, with Lean statements as terms. Return a shortest separating word or an exhaustion flag.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Two same-block states with equal declared observation vectors preserve the demand.",
+      "negative_control": "Pair different demands that share an abbreviated screen label.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_013.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_013_observations.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 35,
+        "operation_cap": "≤16 states",
+        "paid_dispatches": 0,
+        "stop": "PROJECTION_OBSTRUCTION on a witnessed unequal label."
+      }
+    },
+    {
+      "step_id": "SGW-014",
+      "generation": "G1",
+      "objective": "Resolve enabledness for each declared partial move, including typed refusals.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean",
+        "SGW-013"
+      ],
+      "frozen_evaluator": {
+        "id": "rewrite-v1",
+        "method": "Run a separate literal replayer and finite-state product checker over the declared action table, exact costs, enabledness and typed observations, with Lean statements as terms. Return a shortest separating word or an exhaustion flag.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A guarded move is enabled on every representative of its eligible block.",
+      "negative_control": "Two equal-core inscriptions differ only in binding presence, so one refuses.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_014.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_014_enabledness.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 35,
+        "operation_cap": "≤128 state-action queries",
+        "paid_dispatches": 0,
+        "stop": "PROJECTION_OBSTRUCTION on one-sided enabledness."
+      }
+    },
+    {
+      "step_id": "SGW-015",
+      "generation": "G1",
+      "objective": "Check equality of successor blocks on all pairs with both moves enabled.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+        "../../../../atlas/000-ANOMALON/lean4/ContextualRewritingAndTapes.lean",
+        "SGW-014"
+      ],
+      "frozen_evaluator": {
+        "id": "rewrite-v1",
+        "method": "Run a separate literal replayer and finite-state product checker over the declared action table, exact costs, enabledness and typed observations, with Lean statements as terms. Return a shortest separating word or an exhaustion flag.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Two concrete lexical aliases rewrite to the same successor block.",
+      "negative_control": "A position-dependent rule acts on hidden text and splits successor blocks.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_015.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_015_successor-kernel.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 40,
+        "operation_cap": "≤256 pair-action checks",
+        "paid_dispatches": 0,
+        "stop": "PROJECTION_OBSTRUCTION when a pair diverges."
+      }
+    },
+    {
+      "step_id": "SGW-016",
+      "generation": "G1",
+      "objective": "Compute a future-stable partition with a separate product-graph search and return shortest distinguishing words.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean",
+        "../../../../atlas/000-APEIRON/lean4/Apeiron.lean",
+        "SGW-015"
+      ],
+      "frozen_evaluator": {
+        "id": "rewrite-v1",
+        "method": "Run a separate literal replayer and finite-state product checker over the declared action table, exact costs, enabledness and typed observations, with Lean statements as terms. Return a shortest separating word or an exhaustion flag.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Small bisimilar aliases agree through exhaustion of the reachable product.",
+      "negative_control": "The delayed refusal fixture agrees initially but differs after a continuation.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_016.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_016_future-words.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 50,
+        "operation_cap": "≤32 states and 6 moves",
+        "paid_dispatches": 0,
+        "stop": "EXHAUSTED_SEARCH_BUDGET if any required product is incomplete."
+      }
+    },
+    {
+      "step_id": "SGW-017",
+      "generation": "G1",
+      "objective": "Compare strict-cost progress with native equal-defect translations and retraction.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/code/src/domain/game.rs",
+        "../../../../atlas/000-ANOMALON/paper_claim_ledger.md",
+        "SGW-005"
+      ],
+      "frozen_evaluator": {
+        "id": "rewrite-v1",
+        "method": "Run a separate literal replayer and finite-state product checker over the declared action table, exact costs, enabledness and typed observations, with Lean statements as terms. Return a shortest separating word or an exhaustion flag.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A strict feasible rewrite lowers the frozen cost; bounded retraction is recorded separately.",
+      "negative_control": "A constant-shift two-cycle keeps graph defect unchanged and never improves the research score.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_017.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_017_stagnation.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 30,
+        "operation_cap": "2 cycles of ≤8 transitions",
+        "paid_dispatches": 0,
+        "stop": "STAGNATION after 3 equal-cost/no-new-demand-witness proposals."
+      }
+    },
+    {
+      "step_id": "SGW-018",
+      "generation": "G1",
+      "objective": "Lift a failed projection with the smallest tested binding or enabledness flag, then replay the original demand.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+        "../../../../atlas/ANA-000-ALEPH/operads_and_antibodies.md",
+        "SGW-014",
+        "SGW-016"
+      ],
+      "frozen_evaluator": {
+        "id": "rewrite-v1",
+        "method": "Run a separate literal replayer and finite-state product checker over the declared action table, exact costs, enabledness and typed observations, with Lean statements as terms. Return a shortest separating word or an exhaustion flag.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "The restored binding bit separates the witnessed failing pair without breaking former controls.",
+      "negative_control": "Rename the demand or append a flag constant on the failing pair.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_018.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_018_lift-replay.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "4 candidate lifts",
+        "paid_dispatches": 0,
+        "stop": "RESIDUAL_OBSTRUCTION if no authorized refinement survives."
+      }
+    },
+    {
+      "step_id": "SGW-019",
+      "generation": "G1",
+      "objective": "Compare fixed-decoder shortest codes with joint decoder/data search over a declared finite registry.",
+      "input_refs": [
+        "sprint_next.md",
+        "SGW-006",
+        "SGW-018"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "An enumerated minimum agrees with independent sort by exact charged code length.",
+      "negative_control": "A highly tailored decoder saves payload bytes while increasing charged total.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_019.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_019_paired-cost.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 50,
+        "operation_cap": "4 decoders × 8 demands × 16 codes",
+        "paid_dispatches": 0,
+        "stop": "BEST_FOUND if coverage is incomplete; no minimum claim."
+      }
+    },
+    {
+      "step_id": "SGW-020",
+      "generation": "G1",
+      "objective": "Freeze one G1 contender and compare with the G0 arms on the same development requests.",
+      "input_refs": [
+        "sprint_next.md",
+        "../../../../REVIEWING.md",
+        "SGW-008",
+        "SGW-019"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A viable contender preserves all required verdicts and saves at least one charged byte.",
+      "negative_control": "A contender saves bytes only by dropping typed refusals.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_020.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_020_g1-gate.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "≤8 pairs and 2 tie-breaks",
+        "paid_dispatches": 0,
+        "stop": "STAGNATION at no added coverage or verified byte gain; retain baseline."
+      }
+    },
+    {
+      "step_id": "SGW-021",
+      "generation": "G2",
+      "objective": "Define a finite typed IR shard for graph demands/certificates and partial transition systems.",
+      "input_refs": [
+        "../../../../atlas/ANA-000-ALEPH/paper.md",
+        "../../../../atlas/ANA-000-ALEPH/paper_rust_reference_map.yaml",
+        "SGW-020"
+      ],
+      "frozen_evaluator": {
+        "id": "ir-v1",
+        "method": "Check types, domain, term correspondence, transport and all original-demand observations by independent exact replay, outside the index or decoder under test. A hash match may locate bytes and cannot discharge mathematical equivalence.",
+        "source_refs": [
+          "../../../../atlas/ANA-000-ALEPH/paper.md",
+          "../../../../REVIEWING.md",
+          "../../../../fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Two representations with explicit types and term maps import to well-typed objects.",
+      "negative_control": "Reuse a graph result across mismatched coefficient rings or weight terms.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_021.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_021_typed-shard.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "≤24 objects",
+        "paid_dispatches": 0,
+        "stop": "TYPE_OR_TERMS_MISMATCH."
+      }
+    },
+    {
+      "step_id": "SGW-022",
+      "generation": "G2",
+      "objective": "Separate source occurrence, revision byte deduplication and stable definition identity.",
+      "input_refs": [
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "SGW-021"
+      ],
+      "frozen_evaluator": {
+        "id": "ir-v1",
+        "method": "Check types, domain, term correspondence, transport and all original-demand observations by independent exact replay, outside the index or decoder under test. A hash match may locate bytes and cannot discharge mathematical equivalence.",
+        "source_refs": [
+          "../../../../atlas/ANA-000-ALEPH/paper.md",
+          "../../../../REVIEWING.md",
+          "../../../../fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Same revision bytes from two prompts yield one revision and two occurrences.",
+      "negative_control": "Two artifacts shared by a prompt hash have different types and definitions.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_022.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_022_identity-index.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 35,
+        "operation_cap": "≤12 occurrences",
+        "paid_dispatches": 0,
+        "stop": "IDENTITY_CONFLICT if genealogy selects capability identity."
+      }
+    },
+    {
+      "step_id": "SGW-023",
+      "generation": "G2",
+      "objective": "Compare byte or syntax hashes against a typed equivalence checker on relabeled graphs.",
+      "input_refs": [
+        "../../../../atlas/ANA-000-ALEPH/paper.md",
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/DiscreteCochainRetractionAndInvolutions.lean",
+        "SGW-022"
+      ],
+      "frozen_evaluator": {
+        "id": "ir-v1",
+        "method": "Check types, domain, term correspondence, transport and all original-demand observations by independent exact replay, outside the index or decoder under test. A hash match may locate bytes and cannot discharge mathematical equivalence.",
+        "source_refs": [
+          "../../../../atlas/ANA-000-ALEPH/paper.md",
+          "../../../../REVIEWING.md",
+          "../../../../fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Use a checked vertex/edge bijection and transport orientation, signs, weights and dual.",
+      "negative_control": "Keep graph topology and mutate one rational edge weight.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_023.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_023_equivalence.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 50,
+        "operation_cap": "10 cases and 4 relabeling mutants",
+        "paid_dispatches": 0,
+        "stop": "NO_EQUIVALENCE_WITNESS when any transport square fails."
+      }
+    },
+    {
+      "step_id": "SGW-024",
+      "generation": "G2",
+      "objective": "Construct a normal form for ≤6 states with total or explicitly refusal-labeled deterministic moves.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean",
+        "../../../../atlas/ANA-000-ALEPH/paper.md",
+        "SGW-021"
+      ],
+      "frozen_evaluator": {
+        "id": "ir-v1",
+        "method": "Check types, domain, term correspondence, transport and all original-demand observations by independent exact replay, outside the index or decoder under test. A hash match may locate bytes and cannot discharge mathematical equivalence.",
+        "source_refs": [
+          "../../../../atlas/ANA-000-ALEPH/paper.md",
+          "../../../../REVIEWING.md",
+          "../../../../fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Permuted states of the same stabilized machine yield the same selected representative under the pinned order.",
+      "negative_control": "An otherwise identical machine adds a delayed refusal and must split.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_024.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_024_canonical-normal-form.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "12 systems and exhaustive tie checks",
+        "paid_dispatches": 0,
+        "stop": "EXHAUSTED_SEARCH_BUDGET before exhaustion of admitted representatives."
+      }
+    },
+    {
+      "step_id": "SGW-025",
+      "generation": "G2",
+      "objective": "Test one finite construction under a scale change using Apeiron’s period-three lamp and one-missed-flash family.",
+      "input_refs": [
+        "../../../../atlas/000-APEIRON/paper.md",
+        "../../../../atlas/000-APEIRON/lean4/Apeiron.lean",
+        "SGW-024"
+      ],
+      "frozen_evaluator": {
+        "id": "rewrite-v1",
+        "method": "Run a separate literal replayer and finite-state product checker over the declared action table, exact costs, enabledness and typed observations, with Lean statements as terms. Return a shortest separating word or an exhaustion flag.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A separating word witnesses each required split at a registered N; charge the short program independently.",
+      "negative_control": "Two devices agree on the observed prefix and differ at the held-out continuation.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_025.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_025_finite-scale.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "N=7,10,16,25 with bounded product checks",
+        "paid_dispatches": 0,
+        "stop": "SCALE_CLAIM_UNASSESSED outside the checked family or absent a separate argument."
+      }
+    },
+    {
+      "step_id": "SGW-026",
+      "generation": "G2",
+      "objective": "Specify the capability P, original representation R, operation O, frozen demand family and finite retention lattice.",
+      "input_refs": [
+        "../../../../atlas/ANA-000-ALEPH/operads_and_antibodies.md",
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "SGW-023"
+      ],
+      "frozen_evaluator": {
+        "id": "ir-v1",
+        "method": "Check types, domain, term correspondence, transport and all original-demand observations by independent exact replay, outside the index or decoder under test. A hash match may locate bytes and cannot discharge mathematical equivalence.",
+        "source_refs": [
+          "../../../../atlas/ANA-000-ALEPH/paper.md",
+          "../../../../REVIEWING.md",
+          "../../../../fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Deleting original file names preserves graph certificate transport.",
+      "negative_control": "Deleting the coefficient domain merges a rational solution with an integer-infeasible demand.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_026.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_026_retention-lattice.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 40,
+        "operation_cap": "≤6 retained fields",
+        "paid_dispatches": 0,
+        "stop": "PROJECTION_OBSTRUCTION if a demanded result varies inside a fiber."
+      }
+    },
+    {
+      "step_id": "SGW-027",
+      "generation": "G2",
+      "objective": "Compute candidate O_min by enumerating retained fields, recording collisions and Pareto or incomparable minima.",
+      "input_refs": [
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "../../../../atlas/000-ANOMALON/paper_claim_ledger.md",
+        "SGW-026"
+      ],
+      "frozen_evaluator": {
+        "id": "ir-v1",
+        "method": "Check types, domain, term correspondence, transport and all original-demand observations by independent exact replay, outside the index or decoder under test. A hash match may locate bytes and cannot discharge mathematical equivalence.",
+        "source_refs": [
+          "../../../../atlas/ANA-000-ALEPH/paper.md",
+          "../../../../REVIEWING.md",
+          "../../../../fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A minimal verified subset passes all lattice nodes below it through independent comparison.",
+      "negative_control": "Search stops after one locally irreducible subset even though a smaller incomparable set exists.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_027.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_027_minimal-preconditions.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "≤64 subsets and 24 demands each",
+        "paid_dispatches": 0,
+        "stop": "BEST_FOUND if any better candidate is unassessed."
+      }
+    },
+    {
+      "step_id": "SGW-028",
+      "generation": "G2",
+      "objective": "Measure two modes of forgetting: operational omission versus decodable archival storage.",
+      "input_refs": [
+        "../../../../atlas/ANA-000-ALEPH/paper.md",
+        "SGW-006",
+        "SGW-027"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Round-trip archival mode recovers all bytes including residuals and metadata.",
+      "negative_control": "An MDL proxy reduction is presented as measured archival compression with omitted residual.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_028.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_028_compression-accounting.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 40,
+        "operation_cap": "4 candidate/baseline pairs",
+        "paid_dispatches": 0,
+        "stop": "COST_UNASSESSED when decoder or side-information is missing."
+      }
+    },
+    {
+      "step_id": "SGW-029",
+      "generation": "G2",
+      "objective": "Exercise retrieval, equivalent match and verified caching separately on exact witnesses.",
+      "input_refs": [
+        "../../../../REVIEWING.md",
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "SGW-023"
+      ],
+      "frozen_evaluator": {
+        "id": "ir-v1",
+        "method": "Check types, domain, term correspondence, transport and all original-demand observations by independent exact replay, outside the index or decoder under test. A hash match may locate bytes and cannot discharge mathematical equivalence.",
+        "source_refs": [
+          "../../../../atlas/ANA-000-ALEPH/paper.md",
+          "../../../../REVIEWING.md",
+          "../../../../fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A cached certificate matches revision and terms and is independently rechecked.",
+      "negative_control": "Inject stale evidence and two same-title records of different domains.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_029.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_029_cache-boundary.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "6 positives and 4 negatives",
+        "paid_dispatches": 0,
+        "stop": "STALE_OR_AMBIGUOUS_EVIDENCE."
+      }
+    },
+    {
+      "step_id": "SGW-030",
+      "generation": "G2",
+      "objective": "Test verified proof transport and composition via one explicit common interface and no new axioms.",
+      "input_refs": [
+        "../../../../fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean",
+        "../../../../REVIEWING.md",
+        "SGW-029"
+      ],
+      "frozen_evaluator": {
+        "id": "ir-v1",
+        "method": "Check types, domain, term correspondence, transport and all original-demand observations by independent exact replay, outside the index or decoder under test. A hash match may locate bytes and cannot discharge mathematical equivalence.",
+        "source_refs": [
+          "../../../../atlas/ANA-000-ALEPH/paper.md",
+          "../../../../REVIEWING.md",
+          "../../../../fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Transport a finite circulation certificate through two compatible bijections with direct check.",
+      "negative_control": "Compose otherwise valid certificates with incompatible intermediate carrier or stronger output terms.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_030.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_030_composition.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "4 single transports and 4 joins",
+        "paid_dispatches": 0,
+        "stop": "COMPOSITION_MISMATCH; isolate each locally valid result."
+      }
+    },
+    {
+      "step_id": "SGW-031",
+      "generation": "G2",
+      "objective": "Apply pre-dispatch routing among exact cache replay, local typed operation and an unavailable exploration route.",
+      "input_refs": [
+        "sprint_next.md",
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "SGW-029",
+        "SGW-030"
+      ],
+      "frozen_evaluator": {
+        "id": "ir-v1",
+        "method": "Check types, domain, term correspondence, transport and all original-demand observations by independent exact replay, outside the index or decoder under test. A hash match may locate bytes and cannot discharge mathematical equivalence.",
+        "source_refs": [
+          "../../../../atlas/ANA-000-ALEPH/paper.md",
+          "../../../../REVIEWING.md",
+          "../../../../fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "An independently valid cache miss is served by an applicable local operation.",
+      "negative_control": "An unbound operation or absent executable is passed off as a solved result.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_031.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_031_routing-table.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "12 routing packets",
+        "paid_dispatches": 0,
+        "stop": "OUT_OF_SCOPE or UNBOUND_OPERATION before dispatch."
+      }
+    },
+    {
+      "step_id": "SGW-032",
+      "generation": "G2",
+      "objective": "Lock G2 candidates, translations and comparators before the sealed corpus is opened.",
+      "input_refs": [
+        "../../../../atlas/ANA-000-ALEPH/paper.md",
+        "../../../../REVIEWING.md",
+        "SGW-007",
+        "SGW-031"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Pinned model, dictionaries, checker and acceptance/reporting contract are immutable at handoff.",
+      "negative_control": "A late dictionary entry corresponding to a held-out family enters the release.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_032.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_032_g2-lock.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 30,
+        "operation_cap": "5 arm pins and 2 audits",
+        "paid_dispatches": 0,
+        "stop": "HOLDOUT_CONTAMINATED or EVALUATOR_DRIFT."
+      }
+    },
+    {
+      "step_id": "SGW-033",
+      "generation": "G2",
+      "objective": "Replay once on the shifted graph roster across disconnected, rational-weight and orientation variants.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/paper.md",
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/DiscreteCochainRetractionAndInvolutions.lean",
+        "SGW-032"
+      ],
+      "frozen_evaluator": {
+        "id": "graph-v1",
+        "method": "A reviewer-owned strict parser and independent Fraction incidence checker recompute original problem, defects, dual flow/bounds/gap and required replay state. Use Lean HostFixtures for separately reported parity. Never use the candidate host as the sole oracle.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/paper.md",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/HostFixtures.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/code/src/infrastructure/strict_json.rs"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Each original-demand witness is judged against the independent oracle.",
+      "negative_control": "A topology match ignores reversed edge orientation or componentwise flow balance.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_033.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_033_shifted-graphs.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        },
+        {
+          "path": "responses/sgw_response_033.yaml",
+          "purpose": "Conditional capture of a real reply, when one exists."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "12 demands per arm",
+        "paid_dispatches": 0,
+        "stop": "CONTROL_FAILURE on unsound acceptance; preserve paired abstentions."
+      }
+    },
+    {
+      "step_id": "SGW-034",
+      "generation": "G2",
+      "objective": "Compare frozen IR on independently generated partial automata with new action words and refusal observations.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean",
+        "../../../../atlas/000-APEIRON/paper.md",
+        "SGW-032"
+      ],
+      "frozen_evaluator": {
+        "id": "rewrite-v1",
+        "method": "Run a separate literal replayer and finite-state product checker over the declared action table, exact costs, enabledness and typed observations, with Lean statements as terms. Return a shortest separating word or an exhaustion flag.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Two machines agree after every shared reachable continuation under matched reset states.",
+      "negative_control": "No matched reset state makes a proposed equivalence vacuous.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_034.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_034_unseen-automata.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "4 demands per arm",
+        "paid_dispatches": 0,
+        "stop": "NO_EQUIVALENCE_WITNESS or EXHAUSTED_SEARCH_BUDGET."
+      }
+    },
+    {
+      "step_id": "SGW-035",
+      "generation": "G2",
+      "objective": "Apply bounded candidate transfer to exact matrix identities under changed dimensions and field terms.",
+      "input_refs": [
+        "../../../../atlas/000-APEIRON/paper_claim_ledger.md",
+        "../../../../REVIEWING.md",
+        "SGW-032"
+      ],
+      "frozen_evaluator": {
+        "id": "ir-v1",
+        "method": "Check types, domain, term correspondence, transport and all original-demand observations by independent exact replay, outside the index or decoder under test. A hash match may locate bytes and cannot discharge mathematical equivalence.",
+        "source_refs": [
+          "../../../../atlas/ANA-000-ALEPH/paper.md",
+          "../../../../REVIEWING.md",
+          "../../../../fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A signed permutation intertwines two maps over the same rational field and is replayed exactly.",
+      "negative_control": "Same syntax after reduction modulo 2 erases the sign distinction in the original rational demand.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_035.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_035_unseen-matrices.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "4 demands per arm",
+        "paid_dispatches": 0,
+        "stop": "OUT_OF_SCOPE on absent field or correspondence."
+      }
+    },
+    {
+      "step_id": "SGW-036",
+      "generation": "G2",
+      "objective": "Route unfamiliar exact-data constraints with non-applicable graph methods as prespecified rejection cases.",
+      "input_refs": [
+        "sprint_next.md",
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "SGW-032"
+      ],
+      "frozen_evaluator": {
+        "id": "ir-v1",
+        "method": "Check types, domain, term correspondence, transport and all original-demand observations by independent exact replay, outside the index or decoder under test. A hash match may locate bytes and cannot discharge mathematical equivalence.",
+        "source_refs": [
+          "../../../../atlas/ANA-000-ALEPH/paper.md",
+          "../../../../REVIEWING.md",
+          "../../../../fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Finite rational conservation constraints with a checked incidence isomorphism receive a graph certificate.",
+      "negative_control": "A nonlinear bilinear constraint system has no checked incidence bridge.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_036.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_036_unseen-constraints.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "4 demands per arm",
+        "paid_dispatches": 0,
+        "stop": "OUT_OF_SCOPE before local execution."
+      }
+    },
+    {
+      "step_id": "SGW-037",
+      "generation": "G2",
+      "objective": "Challenge hard invariants with stale, malformed, replay-projection, and faulty-successor mutants.",
+      "input_refs": [
+        "../../../../REVIEWING.md",
+        "../../../../atlas/ANA-004-SYMBOLGAME/code/src/infrastructure/strict_json.rs",
+        "SGW-033",
+        "SGW-034"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "The original checker accepts valid paired cases and rejects all designated critical counterexamples.",
+      "negative_control": "A mutant bypasses exact field parsing, stale-certificate rejection or enabledness.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_037.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_037_critical-mutations.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "12 mutants",
+        "paid_dispatches": 0,
+        "stop": "CONTROL_FAILURE on a surviving critical mutant; UNASSESSED for an unrun or inconclusive critical mutant."
+      }
+    },
+    {
+      "step_id": "SGW-038",
+      "generation": "G2",
+      "objective": "Test scale transfer beyond the proof depth used in development with separating continuations fixed by custody.",
+      "input_refs": [
+        "../../../../atlas/000-APEIRON/paper.md",
+        "../../../../atlas/000-APEIRON/lean4/Apeiron.lean",
+        "SGW-025",
+        "SGW-034"
+      ],
+      "frozen_evaluator": {
+        "id": "rewrite-v1",
+        "method": "Run a separate literal replayer and finite-state product checker over the declared action table, exact costs, enabledness and typed observations, with Lean statements as terms. Return a shortest separating word or an exhaustion flag.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A frozen recognizer correctly abstains outside its stated finite state bounds.",
+      "negative_control": "A longer unseen distinguishing word falsifies a proposed unrestricted equivalence.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_038.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_038_future-scale-holdout.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "4 long words and 2 cutoff controls",
+        "paid_dispatches": 0,
+        "stop": "SCOPE_LIMIT outside justified bounds."
+      }
+    },
+    {
+      "step_id": "SGW-039",
+      "generation": "G2",
+      "objective": "Aggregate cost and accuracy across paired arms, accounting for misses, typed refusals, runtime and baseline coverage.",
+      "input_refs": [
+        "../../../../atlas/ANA-000-ALEPH/paper.md",
+        "sprint_next.md",
+        "SGW-033",
+        "SGW-034",
+        "SGW-035",
+        "SGW-036"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A recomputation uses all fixed denominators and reproduces charged paired totals.",
+      "negative_control": "A method removes failed inputs from its denominator or treats an out-of-scope answer as a solved task.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_039.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_039_paired-outcomes.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "2 independent summaries",
+        "paid_dispatches": 0,
+        "stop": "INCOMPLETE_EVIDENCE on missing relevant rows."
+      }
+    },
+    {
+      "step_id": "SGW-040",
+      "generation": "G2",
+      "objective": "Probe the stagnation policy with identical deterministic proposal streams under refinement-only and milestone routing.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/docs/sg0_walk_ideas.md",
+        "sprint_next.md",
+        "SGW-017"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A scheduled new demand exposes a previously unavailable required distinction and its lift is replayable.",
+      "negative_control": "An unrelated easy demand raises score while superseding the declared milestone.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_040.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_040_milestone-routing.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "2 × 12 proposals",
+        "paid_dispatches": 0,
+        "stop": "STAGNATION after 3 non-improvements; DEMAND_DRIFT on failed milestone match."
+      }
+    },
+    {
+      "step_id": "SGW-041",
+      "generation": "G2",
+      "objective": "Challenge the resource model using lookup-table memorization, feature leakage and evaluator-directed payloads.",
+      "input_refs": [
+        "sprint_next.md",
+        "../../../../REVIEWING.md",
+        "SGW-037",
+        "SGW-039"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Frozen independent raw-demand evaluation rejects a short false answer despite candidate self-score.",
+      "negative_control": "A decoder ships answer data as supposedly free shared vocabulary or tries to set the verdict.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_041.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_041_metric-refutation.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "6 controls",
+        "paid_dispatches": 0,
+        "stop": "CONTROL_FAILURE or COST_UNASSESSED."
+      }
+    },
+    {
+      "step_id": "SGW-042",
+      "generation": "G2",
+      "objective": "Adjudicate the transfer envelope per demand family and label best-found, genuine minimum, off-scope and unresolved outcomes.",
+      "input_refs": [
+        "../../../../atlas/000-ANOMALON/paper_claim_ledger.md",
+        "../../../../REVIEWING.md",
+        "SGW-037",
+        "SGW-039",
+        "SGW-041"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "An independent reader reconstructs all reported witnesses and counts from the pinned manifests.",
+      "negative_control": "Any family-wide claim rests on a single matching fixture or an unassessed critical control.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_042.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_042_transfer-adjudication.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "2 independent readings",
+        "paid_dispatches": 0,
+        "stop": "UNASSESSED for missing controls or custody."
+      }
+    },
+    {
+      "step_id": "SGW-043",
+      "generation": "G2",
+      "objective": "Extract one typed reusable replay/transport operation and compare with FOP-06 and related owners.",
+      "input_refs": [
+        "../../../../atlas/ANA-000-ALEPH/operads_and_antibodies.md",
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "SGW-030",
+        "SGW-042"
+      ],
+      "frozen_evaluator": {
+        "id": "ir-v1",
+        "method": "Check types, domain, term correspondence, transport and all original-demand observations by independent exact replay, outside the index or decoder under test. A hash match may locate bytes and cannot discharge mathematical equivalence.",
+        "source_refs": [
+          "../../../../atlas/ANA-000-ALEPH/paper.md",
+          "../../../../REVIEWING.md",
+          "../../../../fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A typed operation preserves the original demand at two justified instantiations.",
+      "negative_control": "Two differently named candidates with the same definition would be registered as distinct.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_043.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_043_typed-operad.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        },
+        {
+          "path": "operads/sgw_operad_typed-operad.json",
+          "purpose": "Nine-key candidate only after supporting evidence."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "2 positive transports and 3 dup comparisons",
+        "paid_dispatches": 0,
+        "stop": "NO_EQUIVALENCE_WITNESS for unresolved owner mapping."
+      }
+    },
+    {
+      "step_id": "SGW-044",
+      "generation": "G2",
+      "objective": "Distill checked lost-binding and future-enabledness collisions into scoped antibodies.",
+      "input_refs": [
+        "../../../../atlas/ANA-000-ALEPH/operads_and_antibodies.md",
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+        "SGW-018",
+        "SGW-037"
+      ],
+      "frozen_evaluator": {
+        "id": "rewrite-v1",
+        "method": "Run a separate literal replayer and finite-state product checker over the declared action table, exact costs, enabledness and typed observations, with Lean statements as terms. Return a shortest separating word or an exhaustion flag.",
+        "source_refs": [
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/Rewriting.lean",
+          "../../../../atlas/ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A witnessed collision reproduces and a valid quotient is left alone.",
+      "negative_control": "An antibody flags ordinary byte-different aliases that preserve the entire declared action family.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_044.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_044_projection-antibody.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        },
+        {
+          "path": "antibodies/sgw_antibody_projection-antibody.json",
+          "purpose": "Nine-key candidate only after checked trigger and witness."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 40,
+        "operation_cap": "2 witness/repaired pairs",
+        "paid_dispatches": 0,
+        "stop": "UNASSESSED if only a hypothetical trigger exists."
+      }
+    },
+    {
+      "step_id": "SGW-045",
+      "generation": "G2",
+      "objective": "Pair schema-conforming rules, patterns and skill/antiskill candidates around original-demand replay.",
+      "input_refs": [
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "../../../../atlas/ANA-000-ALEPH/operads_and_antibodies.md",
+        "SGW-043",
+        "SGW-044"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Each dual is reciprocal, evidence-backed and separates a genuine trigger from a matching control.",
+      "negative_control": "Orphan dual or prompt hash elevated to artifact identity.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_045.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_045_paired-consolidation.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        },
+        {
+          "path": "rules/sgw_rule_paired-consolidation.json",
+          "purpose": "Eleven-key paired candidate with reciprocal dual basename."
+        },
+        {
+          "path": "rules/sgw_antirule_paired-consolidation.json",
+          "purpose": "Eleven-key paired candidate with reciprocal dual basename."
+        },
+        {
+          "path": "patterns/anti/sgw_pattern_ap_paired-consolidation.json",
+          "purpose": "Eleven-key paired candidate with reciprocal dual basename."
+        },
+        {
+          "path": "patterns/helpful/sgw_pattern_hp_paired-consolidation.json",
+          "purpose": "Eleven-key paired candidate with reciprocal dual basename."
+        },
+        {
+          "path": "skills/sgw_skill_paired-consolidation.json",
+          "purpose": "Eleven-key inert candidate with reciprocal dual basename."
+        },
+        {
+          "path": "antiskills/sgw_antiskill_paired-consolidation.json",
+          "purpose": "Eleven-key inert candidate with reciprocal dual basename."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "3 dual pairs and 2 revisions",
+        "paid_dispatches": 0,
+        "stop": "SCHEMA_OR_EVIDENCE_GAP; leave candidates inert."
+      }
+    },
+    {
+      "step_id": "SGW-046",
+      "generation": "G3",
+      "objective": "Specify a Rust-to-Lean refinement target over one bounded cut/dual boundary, with explicit observables and encoding assumptions.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/code/correspondence.json",
+        "../../../../atlas/ANA-004-SYMBOLGAME/paper.md",
+        "../../../../atlas/ANA-004-SYMBOLGAME/code/src/domain/game.rs",
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/HostFixtures.lean",
+        "SGW-042"
+      ],
+      "frozen_evaluator": {
+        "id": "kernel-v1",
+        "method": "Use pinned Lean kernel, separate statement-to-claim audit and transitive dependency inventory. Keep candidate generator and Rust/Python checker outside the kernel trust decision. Verify any finite cross-language case against independent exact arithmetic.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "State relation maps exact rationals, section, residual, eligible move and semantic verdict.",
+      "negative_control": "A purported bridge silently drops typed refusal or equates digest identity with Lean state equality.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_046.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_046_refinement-target.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "1 target and 4 interface cases",
+        "paid_dispatches": 0,
+        "stop": "UNASSESSED for any unexpressed boundary."
+      }
+    },
+    {
+      "step_id": "SGW-047",
+      "generation": "G3",
+      "objective": "Replay small candidate G3 proof/serialization design against a fixed kernel and independent witness evaluator.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/lean/HostFixtures.lean",
+        "../../../../SCORING.md",
+        "SGW-046"
+      ],
+      "frozen_evaluator": {
+        "id": "kernel-v1",
+        "method": "Use pinned Lean kernel, separate statement-to-claim audit and transitive dependency inventory. Keep candidate generator and Rust/Python checker outside the kernel trust decision. Verify any finite cross-language case against independent exact arithmetic.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "An explicit tiny graph certificate elaborates and replays under pinned assumptions.",
+      "negative_control": "A mismapped theorem states only an identity implication or uses an unfinished transitive proof.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_047.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_047_trusted-proof-check.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "1 declaration and 3 mutants",
+        "paid_dispatches": 0,
+        "stop": "TRUST_BOUNDARY_FAILURE for invalid proof acceptance."
+      }
+    },
+    {
+      "step_id": "SGW-048",
+      "generation": "G3",
+      "objective": "Challenge any claimed implementation correspondence with independent mismatch injection at the parser, model and join.",
+      "input_refs": [
+        "../../../../atlas/ANA-004-SYMBOLGAME/code/correspondence.json",
+        "../../../../atlas/ANA-004-SYMBOLGAME/code/src/infrastructure/strict_json.rs",
+        "../../../../REVIEWING.md",
+        "SGW-047"
+      ],
+      "frozen_evaluator": {
+        "id": "kernel-v1",
+        "method": "Use pinned Lean kernel, separate statement-to-claim audit and transitive dependency inventory. Keep candidate generator and Rust/Python checker outside the kernel trust decision. Verify any finite cross-language case against independent exact arithmetic.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Pinned implementations agree with shared cases and one new bounded fixture under separate execution.",
+      "negative_control": "Valid parser shape paired with wrong orientation or stale expected state defeats cross-boundary soundness.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_048.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_048_refinement-adversary.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "8 shared cases and 4 mutants",
+        "paid_dispatches": 0,
+        "stop": "COMPOSITION_MISMATCH; treat parity as fixture evidence."
+      }
+    },
+    {
+      "step_id": "SGW-049",
+      "generation": "G3",
+      "objective": "Prepare a fail-closed review record with custody, weakest-link gate status and all negative outcomes retained.",
+      "input_refs": [
+        "../../../../REVIEWING.md",
+        "../../../../SCORING.md",
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "SGW-042",
+        "SGW-045",
+        "SGW-048"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A separate adjudicator can trace every finding to terms and source/receipt scope.",
+      "negative_control": "A draft upgrades unavailable formal evidence or counts timeout as a kill.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_049.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_049_review-adjudication.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "1 record and 1 adversarial pass",
+        "paid_dispatches": 0,
+        "stop": "UNASSESSED or CONTROL_FAILURE according to established evidence."
+      }
+    },
+    {
+      "step_id": "SGW-050",
+      "generation": "G3",
+      "objective": "Issue a readiness decision for a bounded later G3 tranche conditioned on original-demand preservation and covered critical controls.",
+      "input_refs": [
+        "../../../../REVIEWING.md",
+        "sprint_next.md",
+        "SGW-046",
+        "SGW-049"
+      ],
+      "frozen_evaluator": {
+        "id": "audit-v1",
+        "method": "An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "The review locates explicit refinement terms, frozen V and reproducible controls for the slice.",
+      "negative_control": "A changed kernel self-certifies or a missing bridge is treated as completed.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/sgw_prompt_050.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/sgw_050_readiness.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 30,
+        "operation_cap": "one decision and one replay",
+        "paid_dispatches": 0,
+        "stop": "G3_NOT_READY if mandatory evidence is missing or the trusted boundary fails."
+      }
+    }
+  ],
+  "envelope": {
+    "Supports": "A bounded design comparing prompt, vocabulary and typed IR under frozen original-demand evaluation, with a separate G3 readiness test.",
+    "Does not support": "A measured learning gain, cross-domain success, a completed Rust–Lean refinement, or evaluator adequacy beyond the declared controls.",
+    "Narrowest defensible claim": "Each of 50 planned experiments pairs an original-demand check with a falsifier and a finite stop rule.",
+    "Next test needed": "Custodian lock and independent calibration on the path, triangle and refused/corrupted replay inputs before any candidate tuning."
+  }
+}

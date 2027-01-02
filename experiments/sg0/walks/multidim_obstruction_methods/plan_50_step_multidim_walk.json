@@ -1,0 +1,2027 @@
+{
+  "title": "Multidimensional Obstruction Methods research walk",
+  "authority_effect": "None",
+  "status": "planned",
+  "source_revision": "155317c3365dae1b70551eae978f7f2378b6ca65",
+  "standards": [
+    "../../../../REVIEWING.md",
+    "../../../../SCORING.md",
+    "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md"
+  ],
+  "link_base": "Manifest directory. Prior step IDs refer to planned inputs; expected artifact paths are future outputs.",
+  "execution_policy": [
+    "The canonical starting point is Walk 001 and ANA-301 §3.3. CAW-17’s written terms, exact checks of supplied contractions, Lean finite fixtures and coefficient-level rigidity theorems carry different scopes. CAW-22A has two written derivations; its Goursat identity’s recorded fixed-point check has finite scope. CAW-22B remains reported. CAW-22C remains open. The verified cylindrical V_G1 extension is an existing depth-two obstruction. AW-001 has an answered record. AW-002 and AW-003 are queued material with not_run records. Use the actual AW-001 argument and witnesses in addition to its prompt.",
+    "Retain both depth parameters. ν counts original obstruction stages under a specified (d,U,𝒱;𝒪), with kernels defined by identically zero functions on U. τ counts extractions in a stated transformation language against a stated decisive certificate class. A local kernel counterexample gives a lower bound, an exact certificate can give a sufficient bound, and minimality requires both. Distinguish open finite closure from a demonstrated obstruction to finite closure, and record whether closure by the entire hierarchy is itself established.",
+    "Freeze Lean 4.35.0 as specified by the ANA-301 standalone package, and pin all arithmetic backend versions before any experiment. Use integer/rational coefficient encodings and exact extensions such as Q(√6), with a separate real embedding/sign certificate when needed. Limit the higher-dimensional search to the declared finite template families. Any scoped O6 candidate, analytic germ claim or inference of physical exactness carries separate obligations.",
+    "The source revision is the baseline for these plans. Evaluator names denote proposed contracts. Before any candidate sees a target, the custodian must pin checker bytes, dependencies, configuration, original demand, fixture custody, expected controls and output format. Later steps use the same frozen contracts. A new checker revision requires a new trial identity, control replay and a new sealed holdout if the former one was exposed.",
+    "The proposer cannot write evaluator code, choose held-out examples, alter original terms or generate host verdicts. A positive control must reproduce its expected scoped result. A negative control must be attributed to its intended fault. A crash, timeout or missing source is inconclusive. Record candidate acceptance, witnessed refutation, scoped refusal and budget exhaustion distinctly.",
+    "Each limit is a ceiling for a possible future local execution. Stop the affected branch at the first unhandled terminal, preserve the witness and remaining scope, and continue independent steps. A prior step identifier points to its planned evidence, never to evidence presumed present. Mark a dependent conclusion unassessed when its prerequisite is missing, and retain any independent control results. On three successive attempts with neither a new scoped witness nor a feasibility or cost improvement, stop that branch with STAGNATION. On equal projection and unequal demanded observations, preserve the two representatives and halt that reduction with PROJECTION_OBSTRUCTION. Any authorized lift must replay the original control and non-regression cases.",
+    "Apply REVIEWING v0.1.0 and SCORING v2.0.0 independently by axis and gate. Record exact revision, scope, checker command/version and actual exit status for future checks, and track generated, killed, survived, demonstrably equivalent, invalid, inconclusive and unrun mutants. Designated critical faults include evaluator substitution, lost original demand, invalid proof acceptance and false exact arithmetic. Use the weakest applicable assessed gate, with missing mandatory evidence unassessed. No planned mutant or output is an executed result.",
+    "Expected paths are proposed outputs, separate from the resolvable input links. Only write actual execution evidence in a future authorized run. Capture prompts with real body hashes using UTF-8, LF and no terminal newline. Write a response only for an observed reply with the true response-body hash and prompt back-reference. Provider raw/usage files require actual dispatch; local tests get local records. Apply Moscow §§1–5, with exact nine keys for operads/antibodies and the two additional kind/reciprocal dual fields for paired entries. Use prompt_sha256 (prompt_hash in the normalized model) for provenance, artifact_id for capability identity, and revision_digest for definition bytes. Applicability follows the scoped demand check. Keep capability candidates inert until separately reviewed."
+  ],
+  "phases": [
+    {
+      "first_step": "MOM-001",
+      "last_step": "MOM-012",
+      "title": "Walk 001 obligations and sixth-order verification"
+    },
+    {
+      "first_step": "MOM-013",
+      "last_step": "MOM-026",
+      "title": "Local closure depth in higher dimensions"
+    },
+    {
+      "first_step": "MOM-027",
+      "last_step": "MOM-036",
+      "title": "Lean mechanization and exact-arithmetic parity"
+    },
+    {
+      "first_step": "MOM-037",
+      "last_step": "MOM-044",
+      "title": "Cross-domain transfer and operad compression"
+    },
+    {
+      "first_step": "MOM-045",
+      "last_step": "MOM-050",
+      "title": "Consolidation and fail-closed adjudication"
+    }
+  ],
+  "steps": [
+    {
+      "step_id": "MOM-001",
+      "objective": "Pin Walk 001 and AW-001–003 source custody and produce a CAW-17–23/TFQM-91–92 evidence matrix.",
+      "input_refs": [
+        "README.md",
+        "summary.json",
+        "AW-001/record.json",
+        "AW-002/prompt.txt",
+        "AW-002/record.json",
+        "AW-003/prompt.txt",
+        "AW-003/record.json",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "../../../../atlas/ANA-300-TFQM/paper_claim_ledger.md"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "AW-001 is answered; AW-002/003 are registered as not_run.",
+      "negative_control": "A prompt-only followup is entered as performed work or CAW-22B as established.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_001.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_001_historical-custody.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 40,
+        "operation_cap": "1 matrix and 2 reads",
+        "paid_dispatches": 0,
+        "stop": "EVIDENCE_STATUS_CONFLICT."
+      }
+    },
+    {
+      "step_id": "MOM-002",
+      "objective": "Freeze the local chart, positive mass, stationary potential, endpoint differentiation and moving central ray conventions.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+        "AW-003/prompt.txt",
+        "MOM-001"
+      ],
+      "frozen_evaluator": {
+        "id": "moving-ray-v1",
+        "method": "Reviewer-owned exact series via a structurally separate expansion route with independent normalization and original endpoint terms, validated against lower-order controls and exact jet transport. The source script calibrates lower-order values only.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+          "AW-003/prompt.txt",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Recover the CAW-17 moving-source shift and lower-order coefficient combination.",
+      "negative_control": "Evaluate at x=y before taking the central-ray substitution and thereby retain +1/420 instead of −1/168.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_002.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_002_central-ray-contract.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 55,
+        "operation_cap": "3 low-order anchors and 2 chart variants",
+        "paid_dispatches": 0,
+        "stop": "TERMS_MISMATCH."
+      }
+    },
+    {
+      "step_id": "MOM-003",
+      "objective": "Audit Stage 1(i): establish potential analyticity from the constant-coefficient elliptic equation on open domains under the relevant regularity.",
+      "input_refs": [
+        "README.md",
+        "operads/ana301walk_operad_op1-elliptic-isotropy-mode-cascade.json",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "AW-001/response.md",
+        "MOM-002"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A smooth biharmonic chart instantiates the elliptic-regularity terms.",
+      "negative_control": "A ray-only vanishing observation is substituted for an open-domain PDE.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_003.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_003_potential-analyticity.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "1 lemma and 2 domain controls",
+        "paid_dispatches": 0,
+        "stop": "MISSING_ELLIPTIC_TERMS."
+      }
+    },
+    {
+      "step_id": "MOM-004",
+      "objective": "Audit Stage 1(ii): determine whether normalized observable extends analytically at t=0; factor J=(t/m)Jbar and track the scaled endpoint derivatives and determinants separately.",
+      "input_refs": [
+        "README.md",
+        "operads/ana301walk_operad_op1-elliptic-isotropy-mode-cascade.json",
+        "AW-003/prompt.txt",
+        "MOM-003"
+      ],
+      "frozen_evaluator": {
+        "id": "moving-ray-v1",
+        "method": "Reviewer-owned exact series via a structurally separate expansion route with independent normalization and original endpoint terms, validated against lower-order controls and exact jet transport. The source script calibrates lower-order values only.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+          "AW-003/prompt.txt",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "The free or quadratic branch has analytic normalized observable and correctly scaled inverse Jacobian.",
+      "negative_control": "Infer analyticity of the quotient from potential analyticity while leaving a negative power of t unjustified.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_004.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_004_observable-analyticity.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 90,
+        "operation_cap": "1 local chart and 2 normalization mutants",
+        "paid_dispatches": 0,
+        "stop": "ANALYTIC_BRIDGE_OPEN if any singular scaling remains."
+      }
+    },
+    {
+      "step_id": "MOM-005",
+      "objective": "Audit Stage 1(iii): index formal temporal coefficients and retain each all-order induction or recurrence obligation separately.",
+      "input_refs": [
+        "README.md",
+        "AW-003/prompt.txt",
+        "MOM-004"
+      ],
+      "frozen_evaluator": {
+        "id": "moving-ray-v1",
+        "method": "Reviewer-owned exact series via a structurally separate expansion route with independent normalization and original endpoint terms, validated against lower-order controls and exact jet transport. The source script calibrates lower-order values only.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+          "AW-003/prompt.txt",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "An identically zero quadratic observable has zero coefficients at each defined order.",
+      "negative_control": "The analytic germ t^8 has the first three even coefficients zero and a later nonzero term.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_005.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_005_all-orders-ledger.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "1 coefficient map through order 6 and 2 controls",
+        "paid_dispatches": 0,
+        "stop": "ALL_ORDER_VANISHING_OPEN for a finite truncation only."
+      }
+    },
+    {
+      "step_id": "MOM-006",
+      "objective": "Audit Stage 1(iv): link analytical germ and all derivatives to local identically zero observable and specify the continuation scope.",
+      "input_refs": [
+        "README.md",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+        "MOM-004",
+        "MOM-005"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "An analytic zero-power-series germ is identically zero in its convergence neighborhood.",
+      "negative_control": "The smooth flat nonzero germ exp(−1/t²) for t ≠ 0 has all derivatives zero at 0.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_006.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_006_actual-exactness.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "1 implication audit and 2 controls",
+        "paid_dispatches": 0,
+        "stop": "ANALYTIC_BRIDGE_OPEN or ALL_ORDER_VANISHING_OPEN."
+      }
+    },
+    {
+      "step_id": "MOM-007",
+      "objective": "Upgrade the M5 identity from a rational-point check to a symbolic coefficient identity using real and imaginary Goursat jet variables. Compare the checker’s jet order (zf‴, f″, f‴, z g‴+4g″, g‴) with AW-001’s (f″, zf‴, f‴, g‴, 4g″+zg‴). Test the resulting permutation and factor four between matrix conventions while keeping the real-part normalization fixed.",
+      "input_refs": [
+        "README.md",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+        "AW-001/response.md",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "MOM-002"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Reproduce the fixed (3/2,−5/3) case, then use real/imaginary jet variables and check every polynomial coefficient.",
+      "negative_control": "Add a residual factor vanishing at the fixed point; point substitution misses it, coefficient comparison catches it.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_007.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_007_m5-identity.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 90,
+        "operation_cap": "one jet basis and 3 mutants",
+        "paid_dispatches": 0,
+        "stop": "IDENTITY_UNVERIFIED on nonzero residual or incomplete basis."
+      }
+    },
+    {
+      "step_id": "MOM-008",
+      "objective": "Audit CAW-22A’s classification dependency: holomorphic polarization, full signature, local chart/branch choice, span bound and both ODE families. Test whether the paper’s P2 shorthand includes additions that AW-001 excludes.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+        "operads/ana301walk_operad_op1-elliptic-isotropy-mode-cascade.json",
+        "AW-001/response.md",
+        "MOM-007"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Check exact PDPᵀ=M5 and independently recover Family B parameters A=6, B=−√6.",
+      "negative_control": "Use A6 real-analytic null curve as if its whole span were isotropic.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_008.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_008_classification-terms.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 90,
+        "operation_cap": "2 families and 3 chart/signature controls",
+        "paid_dispatches": 0,
+        "stop": "POLARIZATION_NOT_LICENSED or CLASSIFICATION_GAP."
+      }
+    },
+    {
+      "step_id": "MOM-009",
+      "objective": "Derive the moving-ray t^6 coefficient by the Newton variational flow: expand X, J and momentum derivatives, use the inverse endpoint Jacobian before p=0, and certify discarded orders.",
+      "input_refs": [
+        "AW-003/prompt.txt",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+        "operads/ana301walk_operad_op3-two-route-coefficient-discipline.json",
+        "MOM-002",
+        "MOM-004"
+      ],
+      "frozen_evaluator": {
+        "id": "moving-ray-v1",
+        "method": "Reviewer-owned exact series via a structurally separate expansion route with independent normalization and original endpoint terms, validated against lower-order controls and exact jet transport. The source script calibrates lower-order values only.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+          "AW-003/prompt.txt",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Free and quadratic controls vanish and the same pipeline recovers O2/O4 in d=1 and d=2.",
+      "negative_control": "Replace the temporal derivation by spatial ΔO4 or differentiate after p=0.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_009.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_009_o6-newton.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        },
+        {
+          "path": "responses/mom_response_009.yaml",
+          "purpose": "Conditional capture of a real reply, when one exists."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 120,
+        "operation_cap": "1 truncation expansion with 4 regression cases",
+        "paid_dispatches": 0,
+        "stop": "JET_TRUNCATION_UNJUSTIFIED on an unchecked contributing order."
+      }
+    },
+    {
+      "step_id": "MOM-010",
+      "objective": "Independently expand Hamilton–Jacobi/Van Vleck transport to t^6 with moving-ray shifts through t^4. Compare exact independent jet monomials and a symmetry-reduced contraction basis. Check the cubic-in-V, eight-spatial-derivative scaling as a filter, and account for completeness, low-dimensional identities and analytic remainder separately.",
+      "input_refs": [
+        "AW-003/prompt.txt",
+        "operads/ana301walk_operad_op3-two-route-coefficient-discipline.json",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "MOM-009"
+      ],
+      "frozen_evaluator": {
+        "id": "moving-ray-v1",
+        "method": "Reviewer-owned exact series via a structurally separate expansion route with independent normalization and original endpoint terms, validated against lower-order controls and exact jet transport. The source script calibrates lower-order values only.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+          "AW-003/prompt.txt",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Two separately authored normal forms match in exact jets, including lower-order moving-ray anchors.",
+      "negative_control": "Delete a permitted contraction in both submitted tables; the independent expansion/basis audit must catch it.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_010.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_010_o6-cross-derivation.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        },
+        {
+          "path": "responses/mom_response_010.yaml",
+          "purpose": "Conditional capture of a real reply, when one exists."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 150,
+        "operation_cap": "2 routes and 4 mutations",
+        "paid_dispatches": 0,
+        "stop": "ROUTE_DISAGREEMENT or BASIS_COMPLETENESS_OPEN."
+      }
+    },
+    {
+      "step_id": "MOM-011",
+      "objective": "Substitute the full Family A, including P2, and resolve radial/angular character independence on a chart with logs/exponents and collisions accounted for.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+        "operads/ana301walk_operad_op1-elliptic-isotropy-mode-cascade.json",
+        "MOM-008",
+        "MOM-010"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Quadratic controls and allowed isotropic/affine additions are treated separately; generic modes are separated on an open annular sector.",
+      "negative_control": "Add a generic harmonic quadratic without rerunning O4, split repeated characters incorrectly, or restrict to a symmetry ray.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_011.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_011_o6-family-a.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 120,
+        "operation_cap": "1 parameter elimination and ≤32 collected modes",
+        "paid_dispatches": 0,
+        "stop": "UNRESOLVED_BRANCH when a collision or parameter case remains."
+      }
+    },
+    {
+      "step_id": "MOM-012",
+      "objective": "Substitute Family B, including P2, and compare Laurent coefficient elimination with an independent exact resultant or elimination certificate; adjudicate CAW-22B only if both families close.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+        "../../../../atlas/ANA-300-TFQM/paper_claim_ledger.md",
+        "MOM-010",
+        "MOM-011"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Exact A=6, B=−√6 and quadratic controls recover lower-order identities before order six is judged.",
+      "negative_control": "Accept a single rational-point check, drop the A/B zero branch or infer local depth 3 from one surviving-family calculation.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_012.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_012_o6-family-b.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 120,
+        "operation_cap": "1 exact algebraic field and 2 elimination routes",
+        "paid_dispatches": 0,
+        "stop": "O6_ELIMINATION_OPEN if either branch or method is incomplete."
+      }
+    },
+    {
+      "step_id": "MOM-013",
+      "objective": "Register ν(d,U,𝒱;𝒪) with explicit class, domain and regularity, and register extraction depth τ with its move set and decisive certificate class.",
+      "input_refs": [
+        "README.md",
+        "operads/ana301walk_operad_op7-closure-and-extraction-depth.json",
+        "AW-001/response.md",
+        "MOM-001"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "One-dimensional harmonic controls give ν=1 under positive indexing; ν and τ get distinct fields.",
+      "negative_control": "A point value, unknown bound or change of extraction language is entered as minimal ν.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_013.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_013_depth-contract.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 40,
+        "operation_cap": "5 classified cases",
+        "paid_dispatches": 0,
+        "stop": "INSUFFICIENT_DEPTH_EVIDENCE."
+      }
+    },
+    {
+      "step_id": "MOM-014",
+      "objective": "Replay cylindrical V_G1 in dimensions 3 and 4 on (ℝ²∖{0})×ℝ^(d−2), including a nonzero third derivative and the original domain.",
+      "input_refs": [
+        "README.md",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+        "MOM-013"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "An exact Q(√6) identity shows zero O2/O4 on the punctured cylinder and a nonquadratic witness.",
+      "negative_control": "Smoothly extend across the singular axis by assignment, or assert that cylindrical means genuinely d-dimensional.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_014.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_014_cylindrical-g1.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "d=3,4 and 2 order/axis controls",
+        "paid_dispatches": 0,
+        "stop": "DOMAIN_OR_DIMENSION_MISMATCH."
+      }
+    },
+    {
+      "step_id": "MOM-015",
+      "objective": "Define a coordinate-invariant non-cylindricity test modulo quadratics using the common null translation directions of D³V across a connected open chart.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+        "AW-003/prompt.txt",
+        "MOM-014"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A constructed separable template with no common invisible direction passes the non-cylindricity criterion.",
+      "negative_control": "A rotated cylinder depends on all coordinate symbols but retains a constant ignored direction.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_015.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_015_noncylindricity.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 55,
+        "operation_cap": "3 templates and 2 rotations",
+        "paid_dispatches": 0,
+        "stop": "DIMENSION_UNASSESSED if sampling cannot certify the common kernel."
+      }
+    },
+    {
+      "step_id": "MOM-016",
+      "objective": "Probe d=3 on a punctured ball with homogeneous degrees −2, −3 and −4, using r^(k−ℓ)H_ℓ with harmonic homogeneous H_ℓ and ℓ=0…5. Compute the exact Δ² factor in each radial slot and retain its kernel before imposing the full R identity. Keep all non-cylindricity tests on the original chart.",
+      "input_refs": [
+        "AW-003/prompt.txt",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "MOM-015"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A planted cylindrical V_G1 or declared equivalent chart member satisfies the controls it belongs to.",
+      "negative_control": "A visually plausible candidate fails a single coefficient of Δ²V or R after clearing domain-valid denominators.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_016.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_016_d3-ansatz.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 120,
+        "operation_cap": "≤3 homogeneity degrees and ≤30 free coefficients each",
+        "paid_dispatches": 0,
+        "stop": "EXHAUSTED_SEARCH_BUDGET with the unsearched domain/class retained."
+      }
+    },
+    {
+      "step_id": "MOM-017",
+      "objective": "Probe d=4 on a punctured ball with degree −2 modes r^(−2−ℓ)H_ℓ at ℓ=2,4. Also test a two-plane sum of V_G1 terms in the chart where both plane radii are positive, with separate exact amplitudes. Check Δ², the full mixed R coefficients and non-cylindricity before carrying any candidate onward.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+        "AW-003/prompt.txt",
+        "MOM-014",
+        "MOM-015"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "The trivial 2D lift and a quadratic both pass depth-two evaluation.",
+      "negative_control": "Assume mixed jet contractions vanish on adding two plane-dependent fields; expand and check cross-terms.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_017.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_017_d4-ansatz.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 120,
+        "operation_cap": "≤3 templates and ≤36 free coefficients",
+        "paid_dispatches": 0,
+        "stop": "EXHAUSTED_SEARCH_BUDGET or REFUTED_CANDIDATE."
+      }
+    },
+    {
+      "step_id": "MOM-018",
+      "objective": "Prove the harmonic reduction for the declared analytic class via the D³ sum of squares and connected local-to-global integration.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+        "operads/ana301walk_operad_op4-differential-exhaustion.json",
+        "MOM-013"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Harmonic cubic x³−3xy² separates depth one from two for d≥2.",
+      "negative_control": "On a disconnected domain paste different quadratics and challenge the single-global-polynomial conclusion.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_018.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_018_harmonic-rigidity.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "2 dimensions and 2 domain controls",
+        "paid_dispatches": 0,
+        "stop": "DISCONNECTED_DOMAIN or HYPOTHESIS_MISMATCH."
+      }
+    },
+    {
+      "step_id": "MOM-019",
+      "objective": "Audit OP-4’s arbitrary-k recurrence and its actual terminal coefficients for the finite-degree branch.",
+      "input_refs": [
+        "operads/ana301walk_operad_op4-differential-exhaustion.json",
+        "AW-001/response.md",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "At k=N−3 the mixed T term drops and remaining square coefficients are positive; check whether W survives, for example quartic V with quadratic Q=ΔV and k=1.",
+      "negative_control": "Treat W as zero at k=N−3 by degree alone or use a coefficient-sign mutation.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_019.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_019_op4-terminal.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 75,
+        "operation_cap": "symbolic recurrence and degrees 3–7",
+        "paid_dispatches": 0,
+        "stop": "TERMINAL_CONE_FAILURE on missing positivity or mixed-term cancellation."
+      }
+    },
+    {
+      "step_id": "MOM-020",
+      "objective": "Apply the polynomial-Laplacian cutoff to a local non-polynomial biharmonic example class before rigidity: k+1>deg ΔV, connected chart, then integrate D^(k+3)V=0.",
+      "input_refs": [
+        "operads/ana301walk_operad_op4-differential-exhaustion.json",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "AW-001/response.md",
+        "MOM-019"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Polynomial particular term plus analytic non-polynomial harmonic term falls in the precondition class and is subjected to R.",
+      "negative_control": "With non-polynomial Q choose a finite k without checking exhaustion.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_020.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_020_poly-laplacian-bridge.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 75,
+        "operation_cap": "2 local templates and 2 mutations",
+        "paid_dispatches": 0,
+        "stop": "EXHAUSTION_PRECONDITION_MISSING."
+      }
+    },
+    {
+      "step_id": "MOM-021",
+      "objective": "Test the OP-4 stopping implication against AW-001’s parameter examples and nonpointed/Lorentzian cone.",
+      "input_refs": [
+        "AW-001/response.md",
+        "operads/ana301walk_operad_op-exh-unipotent-cone-exhaustion.json",
+        "operads/ana301walk_operad_op4-differential-exhaustion.json",
+        "MOM-019"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Transport yields a nonnegative sum in an explicitly pointed cone with a positive decisive coefficient.",
+      "negative_control": "A nonzero pair cancels in a nonpointed cone; no terminal certificate is inferred.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_021.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_021_cone-preconditions.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "3 parameter/cone fixtures",
+        "paid_dispatches": 0,
+        "stop": "TERMINAL_CONE_FAILURE; retain independent proof candidates."
+      }
+    },
+    {
+      "step_id": "MOM-022",
+      "objective": "Re-derive OP-2 on homogeneous biharmonic polynomials using a unit ball, Euler factor and exact moments, and test boundary contributions.",
+      "input_refs": [
+        "operads/ana301walk_operad_op2-ball-integration-positivity.json",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+        "MOM-013"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Recover the formula for a d=2 quartic and an independent higher-dimensional homogeneous input.",
+      "negative_control": "Swap outward normal or omit the boundary term on a nonhomogeneous input.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_022.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_022_ball-identity.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 75,
+        "operation_cap": "d=2,3,4 and ≤4 degrees",
+        "paid_dispatches": 0,
+        "stop": "INTEGRATION_TERMS_UNVERIFIED."
+      }
+    },
+    {
+      "step_id": "MOM-023",
+      "objective": "Audit limits of OP-2 on non-polynomial/entire/local classes, including the indefinite cross-degree Almansi block.",
+      "input_refs": [
+        "README.md",
+        "operads/ana301walk_operad_op2-ball-integration-positivity.json",
+        "AW-001/response.md",
+        "MOM-022"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A true homogeneous mode or justified finite polynomial top-degree component meets its boundary terms.",
+      "negative_control": "A ball intersects the puncture, or a negative-determinant cross-degree block exposes invalid modewise positivity.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_023.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_023_ball-scope.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "3 domain/class tests",
+        "paid_dispatches": 0,
+        "stop": "OUT_OF_SCOPE on singular ball or unjustified cross-degree sum."
+      }
+    },
+    {
+      "step_id": "MOM-024",
+      "objective": "Test for new indefinite forms by normalizing the reduced O4 jets and candidate O6 invariant basis in d=3 and d=4 with realizability constraints.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+        "AW-003/prompt.txt",
+        "MOM-010",
+        "MOM-015"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Realizable G2 signed values persist on the known planar subfamily in each dimension.",
+      "negative_control": "An indefinite vector in an unrealizable jet space is reported as a potential witness.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_024.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_024_indefinite-invariants.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 90,
+        "operation_cap": "≤20 basis forms and 8 witnesses",
+        "paid_dispatches": 0,
+        "stop": "JET_REALIZABILITY_OPEN; report no O6 result if MOM-010 is blocked."
+      }
+    },
+    {
+      "step_id": "MOM-025",
+      "objective": "Check surviving genuinely d-dimensional candidates at O6 using only the independently validated coefficient inputs and the full open chart.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "AW-003/prompt.txt",
+        "MOM-010",
+        "MOM-016",
+        "MOM-017"
+      ],
+      "frozen_evaluator": {
+        "id": "moving-ray-v1",
+        "method": "Reviewer-owned exact series via a structurally separate expansion route with independent normalization and original endpoint terms, validated against lower-order controls and exact jet transport. The source script calibrates lower-order values only.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md",
+          "AW-003/prompt.txt",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Quadratic and separately verified reductions retain their bound verdicts under the target operator.",
+      "negative_control": "An all-axis check hides a nonzero off-axis term; a candidate satisfying early coefficients is called exact.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_025.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_025_higher-depth-probe.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 90,
+        "operation_cap": "≤4 survivors and 2 off-axis controls",
+        "paid_dispatches": 0,
+        "stop": "PREREQUISITE_OPEN for missing O6/candidates or EXHAUSTED_SEARCH_BUDGET at cap."
+      }
+    },
+    {
+      "step_id": "MOM-026",
+      "objective": "Publish per-class lower and sufficient bounds with justified minimality conditions and unresolved higher-order obligations.",
+      "input_refs": [
+        "README.md",
+        "operads/ana301walk_operad_op7-closure-and-extraction-depth.json",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "../../../../atlas/ANA-300-TFQM/paper_claim_ledger.md",
+        "MOM-012",
+        "MOM-014",
+        "MOM-024",
+        "MOM-025"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Cylindrical V_G1 gives a lower bound of 3 or infinity in its declared d≥2 class.",
+      "negative_control": "Claim finite closure or family failure from an exhausted bounded search.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_026.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_026_depth-adjudication.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 50,
+        "operation_cap": "1 table and 2 independent readings",
+        "paid_dispatches": 0,
+        "stop": "INSUFFICIENT_DEPTH_EVIDENCE for a proposed upper bound."
+      }
+    },
+    {
+      "step_id": "MOM-027",
+      "objective": "Freeze exact arithmetic, toolchain and candidate theorem mappings with relevant RULE_PY_004 and RULE_LEAN_001–003 fields.",
+      "input_refs": [
+        "../../../../REVIEWING.md",
+        "../../../../SCORING.md",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/lean4/MultidimRigidity.lean",
+        "AW-002/prompt.txt"
+      ],
+      "frozen_evaluator": {
+        "id": "kernel-v1",
+        "method": "Use pinned Lean kernel, separate statement-to-claim audit and transitive dependency inventory. Keep candidate generator and Rust/Python checker outside the kernel trust decision. Verify any finite cross-language case against independent exact arithmetic.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Construct 1/10 from integer pair and exact decimal string and audit both code paths.",
+      "negative_control": "Inject Fraction(0.1), SymPy Float or implicit binary division through a JSON importer.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_027.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_027_exact-custody.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "1 manifest and 4 numeric mutations",
+        "paid_dispatches": 0,
+        "stop": "NUMERIC_DATA_FLOW_VIOLATION."
+      }
+    },
+    {
+      "step_id": "MOM-028",
+      "objective": "Replay Walk 001’s Python groups for coefficient agreement, M5, G1/G2, OP-2 and OP-4 and document their bounded scope.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+        "README.md",
+        "AW-001/record.json",
+        "MOM-027"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "All inventoried fixed positive fixtures reproduce under the pinned exact library.",
+      "negative_control": "Replace exact −1/168 by +1/420 or inject an optimized-run bypass and require an attributed failure.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_028.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_028_python-parity.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 50,
+        "operation_cap": "≤11 groups with ordinary and optimized mode",
+        "paid_dispatches": 0,
+        "stop": "CONTROL_FAILURE on missed designated mutation."
+      }
+    },
+    {
+      "step_id": "MOM-029",
+      "objective": "Use a second exact backend for rational coefficients and Q(√6) cases, avoiding reuse of the producer’s normal-form routines.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "MOM-014",
+        "MOM-028"
+      ],
+      "frozen_evaluator": {
+        "id": "symbolic-v1",
+        "method": "Compare independently normalized coefficient residuals over Q or an explicitly presented exact extension, including denominator/domain and realizability checks. Reserve arithmetic fixtures for calibration and require complete symbolic identity evidence for general identity claims.",
+        "source_refs": [
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+          "../../../../SCORING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Integer-pair Fraction convolution matches coefficientwise and pairs a+b√6 agree exactly.",
+      "negative_control": "Convert a witness to machine decimal or collapse the extension to its rational component.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_029.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_029_dual-backend.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 75,
+        "operation_cap": "≤16 finite fixtures",
+        "paid_dispatches": 0,
+        "stop": "PARITY_MISMATCH or exact-backend UNASSESSED."
+      }
+    },
+    {
+      "step_id": "MOM-030",
+      "objective": "Audit existing Lean obstruction statements and signatures for CAW-18/19 finite cases and show what a formal coefficient theorem ranges over.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/lean4/MultidimObstruction.lean",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "../../../../SCORING.md",
+        "MOM-027"
+      ],
+      "frozen_evaluator": {
+        "id": "kernel-v1",
+        "method": "Use pinned Lean kernel, separate statement-to-claim audit and transitive dependency inventory. Keep candidate generator and Rust/Python checker outside the kernel trust decision. Verify any finite cross-language case against independent exact arithmetic.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Map the G2 positive and negative witness to actual exported formal evaluation statements.",
+      "negative_control": "Present Lean G2 sign witnesses as formalization of general O6 completeness.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_030.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_030_lean-statement-mapping.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "≤8 declarations",
+        "paid_dispatches": 0,
+        "stop": "STATEMENT_SCOPE_MISMATCH."
+      }
+    },
+    {
+      "step_id": "MOM-031",
+      "objective": "Audit OP-4’s three Lean rigidity endpoints and original formal coefficient hypotheses; isolate polynomial identity and connectedness bridges.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/lean4/MultidimRigidity.lean",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "AW-002/prompt.txt",
+        "MOM-020",
+        "MOM-030"
+      ],
+      "frozen_evaluator": {
+        "id": "kernel-v1",
+        "method": "Use pinned Lean kernel, separate statement-to-claim audit and transitive dependency inventory. Keep candidate generator and Rust/Python checker outside the kernel trust decision. Verify any finite cross-language case against independent exact arithmetic.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "The exported polynomial, harmonic and polynomial-Laplacian conclusions are audited against their exact formal hypotheses.",
+      "negative_control": "Replace coefficientwise zero by one point, or omit the derivative bound and assert general analytic rigidity.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_031.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_031_lean-rigidity-bridge.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 75,
+        "operation_cap": "3 declarations and 3 bridge mutations",
+        "paid_dispatches": 0,
+        "stop": "ANALYTIC_BRIDGE_OPEN or STATEMENT_SCOPE_MISMATCH."
+      }
+    },
+    {
+      "step_id": "MOM-032",
+      "objective": "Assess AW-002’s four requested core upgrades as new optional targets and choose the smallest independently checkable increment, such as ν/τ separation.",
+      "input_refs": [
+        "AW-002/prompt.txt",
+        "AW-001/response.md",
+        "operads/ana301walk_operad_op7-closure-and-extraction-depth.json",
+        "MOM-031"
+      ],
+      "frozen_evaluator": {
+        "id": "kernel-v1",
+        "method": "Use pinned Lean kernel, separate statement-to-claim audit and transitive dependency inventory. Keep candidate generator and Rust/Python checker outside the kernel trust decision. Verify any finite cross-language case against independent exact arithmetic.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A bounded example separates equal ν from different τ with explicit extraction moves.",
+      "negative_control": "A profile from a not_run prompt is listed as a compiled module or an assumed premise reappears as a conclusion.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_032.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_032_lean-upgrade-slice.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 90,
+        "operation_cap": "1 target and 2 countermodels",
+        "paid_dispatches": 0,
+        "stop": "UNASSESSED if toolchain or proof obligations remain open."
+      }
+    },
+    {
+      "step_id": "MOM-033",
+      "objective": "Mechanize an A6 exact arithmetic counterexample and score its trigger boundary against a genuine holomorphic case.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+        "antibodies/ana301walk_antibody_ab-pol-false-polarization.json",
+        "operads/ana301walk_operad_op-pol-holomorphic-polarization.json",
+        "MOM-008",
+        "MOM-027"
+      ],
+      "frozen_evaluator": {
+        "id": "kernel-v1",
+        "method": "Use pinned Lean kernel, separate statement-to-claim audit and transitive dependency inventory. Keep candidate generator and Rust/Python checker outside the kernel trust decision. Verify any finite cross-language case against independent exact arithmetic.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Formal evaluation yields diagonal zero and cross value −2(s−t)²; a constant isotropic holomorphic vector remains valid.",
+      "negative_control": "A mutated lemma derives every cross value from a real-analytic diagonal identity.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_033.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_033_a6-mechanization.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 75,
+        "operation_cap": "1 exact theorem and 2 mutants",
+        "paid_dispatches": 0,
+        "stop": "POLARIZATION_NOT_LICENSED or proof UNASSESSED."
+      }
+    },
+    {
+      "step_id": "MOM-034",
+      "objective": "Compare a symbolic identity certificate and a fresh Lean rational reflection/check on normalized finite coefficients of one independently derived candidate.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/code/verify_multidim_obstruction.py",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/lean4/MultidimRigidity.lean",
+        "../../../../SCORING.md",
+        "MOM-007",
+        "MOM-029"
+      ],
+      "frozen_evaluator": {
+        "id": "kernel-v1",
+        "method": "Use pinned Lean kernel, separate statement-to-claim audit and transitive dependency inventory. Keep candidate generator and Rust/Python checker outside the kernel trust decision. Verify any finite cross-language case against independent exact arithmetic.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Both backends verify the same exact coefficient residual and stated variables.",
+      "negative_control": "Change one off-point coefficient while keeping the legacy rational anchor correct.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_034.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_034_lean-python-composition.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 90,
+        "operation_cap": "1 full finite coefficient case and 3 mutations",
+        "paid_dispatches": 0,
+        "stop": "PARITY_MISMATCH or STATEMENT_SCOPE_MISMATCH."
+      }
+    },
+    {
+      "step_id": "MOM-035",
+      "objective": "Perform transitive axiom/unfinished-proof audit under the actual Lean toolchain and map found dependencies to every promoted declaration.",
+      "input_refs": [
+        "../../../../SCORING.md",
+        "AW-002/prompt.txt",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/lean4/MultidimObstruction.lean",
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/lean4/MultidimRigidity.lean",
+        "MOM-034"
+      ],
+      "frozen_evaluator": {
+        "id": "kernel-v1",
+        "method": "Use pinned Lean kernel, separate statement-to-claim audit and transitive dependency inventory. Keep candidate generator and Rust/Python checker outside the kernel trust decision. Verify any finite cross-language case against independent exact arithmetic.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../SCORING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A declared and scoped standard dependency appears at the expected theorem rather than assumed absent.",
+      "negative_control": "Transitive sorryAx, new axiom or theorem type implying its own conclusion as an assumption.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_035.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_035_axiom-audit.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "≤12 declarations",
+        "paid_dispatches": 0,
+        "stop": "TRUST_BOUNDARY_FAILURE; retain source-only status if the kernel gate cannot execute."
+      }
+    },
+    {
+      "step_id": "MOM-036",
+      "objective": "Adjudicate parity with separate finite checks, written arguments, conditional formal claims and analytic-to-formal bridge status.",
+      "input_refs": [
+        "../../../../REVIEWING.md",
+        "../../../../SCORING.md",
+        "MOM-028",
+        "MOM-031",
+        "MOM-035"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Each executed outcome has matching command, revision, version and scope; remaining formal assumptions are enumerated.",
+      "negative_control": "A timeout counts as a killed mutant or a finite agreement closes analytic completeness.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_036.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_036_parity-adjudication.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "1 joint evidence matrix and 1 independent review",
+        "paid_dispatches": 0,
+        "stop": "UNASSESSED or CONTROL_FAILURE per designated mutant outcome."
+      }
+    },
+    {
+      "step_id": "MOM-037",
+      "objective": "Freeze a new cross-domain roster outside ANA-301, with finite rational graph cochains and a discrete Green identity family plus ANA-200 as a fence control.",
+      "input_refs": [
+        "README.md",
+        "../../../../atlas/ANA-200-SR-GR/paper.md",
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "../../../../REVIEWING.md"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Independent domain steward seals exact packets and native evaluators before seeing adapted operads.",
+      "negative_control": "Retune domains/preconditions after seeing target answers or import CAW coefficients into ANA-200.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_037.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_037_transfer-custody.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "3 families × 4 demands",
+        "paid_dispatches": 0,
+        "stop": "HOLDOUT_CONTAMINATED or TERMS_MISMATCH."
+      }
+    },
+    {
+      "step_id": "MOM-038",
+      "objective": "Try OP-4’s abstract exhaustion on rational polynomial sequences in the Newton binomial basis, with forward difference taking binom(n,j) to binom(n,j−1). Use a separate coefficient-shift oracle to check a proposed observable recurrence, termination of its indefinite part, and pointedness of the terminal componentwise nonnegative cone.",
+      "input_refs": [
+        "operads/ana301walk_operad_op4-differential-exhaustion.json",
+        "operads/ana301walk_operad_op-exh-unipotent-cone-exhaustion.json",
+        "AW-001/response.md",
+        "MOM-037"
+      ],
+      "frozen_evaluator": {
+        "id": "target-native-v1",
+        "method": "Use original held-out demand and exact native decision procedure independent of the imported method. Check graph incidence/flux identities by matrix arithmetic, scalar finite differences by integer-pair convolution and ANA-200 non-applicability by invariant-family map.",
+        "source_refs": [
+          "README.md",
+          "../../../../atlas/ANA-200-SR-GR/paper.md",
+          "../../../../REVIEWING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A finite difference lowers degree under the frozen action, with exact terminal nonnegative weights on the decisive vector.",
+      "negative_control": "A geometric sequence survives all tested difference orders or signed cone allows cancellation.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_038.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_038_discrete-exhaustion.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 90,
+        "operation_cap": "≤4 degrees and 6 sequences",
+        "paid_dispatches": 0,
+        "stop": "EXHAUSTION_PRECONDITION_MISSING if recurrence, finite cutoff or cone fails."
+      }
+    },
+    {
+      "step_id": "MOM-039",
+      "objective": "Test OP-2’s integration pattern as a discrete summation-by-parts bridge on graph Dirichlet problems with boundary terms preserved.",
+      "input_refs": [
+        "operads/ana301walk_operad_op2-ball-integration-positivity.json",
+        "../../../../atlas/ANA-200-SR-GR/paper.md",
+        "MOM-037"
+      ],
+      "frozen_evaluator": {
+        "id": "target-native-v1",
+        "method": "Use original held-out demand and exact native decision procedure independent of the imported method. Check graph incidence/flux identities by matrix arithmetic, scalar finite differences by integer-pair convolution and ANA-200 non-applicability by invariant-family map.",
+        "source_refs": [
+          "README.md",
+          "../../../../atlas/ANA-200-SR-GR/paper.md",
+          "../../../../REVIEWING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Interior-zero boundary with positive edge weights gives the exact energy via incidence-matrix Green identity.",
+      "negative_control": "Nonzero boundary flux or a negative weight causes the omitted term/positivity claim to fail.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_039.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_039_discrete-green-bridge.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 90,
+        "operation_cap": "4 networks and 3 mutations",
+        "paid_dispatches": 0,
+        "stop": "NO_APPLICABILITY_BRIDGE if the exact boundary and sign map is absent."
+      }
+    },
+    {
+      "step_id": "MOM-040",
+      "objective": "Try the stage-wise OP-1 interface on target graph/Regge demands, requiring a leading filter, licensed polarization and independently separating characters before adaptation.",
+      "input_refs": [
+        "operads/ana301walk_operad_op1-elliptic-isotropy-mode-cascade.json",
+        "README.md",
+        "../../../../atlas/ANA-200-SR-GR/paper.md",
+        "MOM-037"
+      ],
+      "frozen_evaluator": {
+        "id": "target-native-v1",
+        "method": "Use original held-out demand and exact native decision procedure independent of the imported method. Check graph incidence/flux identities by matrix arithmetic, scalar finite differences by integer-pair convolution and ANA-200 non-applicability by invariant-family map.",
+        "source_refs": [
+          "README.md",
+          "../../../../atlas/ANA-200-SR-GR/paper.md",
+          "../../../../REVIEWING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A separate exact character-splitting component succeeds on independent finite orthogonal characters when appropriate.",
+      "negative_control": "Treat an arbitrary finite real null curve or Lorentzian case as holomorphic EIMC without a theorem.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_040.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_040_eimc-applicability.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 75,
+        "operation_cap": "1 capability decomposition and 4 no-fit packets",
+        "paid_dispatches": 0,
+        "stop": "NO_APPLICABILITY_BRIDGE; record transferable subcomponents only under their own terms."
+      }
+    },
+    {
+      "step_id": "MOM-041",
+      "objective": "Freeze a P/R/O comparison class with deletion masks for carrier, recurrence, cutoff, cone, boundary and coefficient domain; specify demanded outcomes per target.",
+      "input_refs": [
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "operads/ana301walk_operad_op7-closure-and-extraction-depth.json",
+        "../../../../atlas/ANA-000-ALEPH/operads_and_antibodies.md",
+        "MOM-038",
+        "MOM-039",
+        "MOM-040"
+      ],
+      "frozen_evaluator": {
+        "id": "target-native-v1",
+        "method": "Use original held-out demand and exact native decision procedure independent of the imported method. Check graph incidence/flux identities by matrix arithmetic, scalar finite differences by integer-pair convolution and ANA-200 non-applicability by invariant-family map.",
+        "source_refs": [
+          "README.md",
+          "../../../../atlas/ANA-200-SR-GR/paper.md",
+          "../../../../REVIEWING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Removing an origin identifier leaves exact target verification invariant.",
+      "negative_control": "Dropping boundary data merges two Dirichlet problems whose boundary fluxes differ.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_041.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_041_retained-terms.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "≤6 masks bits with 2 counterpairs",
+        "paid_dispatches": 0,
+        "stop": "PROJECTION_OBSTRUCTION on any demanded collision."
+      }
+    },
+    {
+      "step_id": "MOM-042",
+      "objective": "Enumerate retention masks, distinguish subset-minimal from cost-minimum and test all declared target demands on each eligible mask.",
+      "input_refs": [
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "operads/ana301walk_operad_op7-closure-and-extraction-depth.json",
+        "MOM-041"
+      ],
+      "frozen_evaluator": {
+        "id": "target-native-v1",
+        "method": "Use original held-out demand and exact native decision procedure independent of the imported method. Check graph incidence/flux identities by matrix arithmetic, scalar finite differences by integer-pair convolution and ANA-200 non-applicability by invariant-family map.",
+        "source_refs": [
+          "README.md",
+          "../../../../atlas/ANA-200-SR-GR/paper.md",
+          "../../../../REVIEWING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A chosen least-cost model has checked feasible outcome and every cheaper mask is separately classified.",
+      "negative_control": "Only immediate deletions are tried, hiding a cheaper incomparable solution.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_042.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_042_minimum-preconditions.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 75,
+        "operation_cap": "64 masks × ≤12 tests",
+        "paid_dispatches": 0,
+        "stop": "BEST_FOUND if coverage, lower-bound proof or eligibility is incomplete."
+      }
+    },
+    {
+      "step_id": "MOM-043",
+      "objective": "Open the sealed roster once and compare the fixed proposed O_min with uncompressed boundary contracts and an exact native baseline.",
+      "input_refs": [
+        "../../../../REVIEWING.md",
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "MOM-037",
+        "MOM-042"
+      ],
+      "frozen_evaluator": {
+        "id": "target-native-v1",
+        "method": "Use original held-out demand and exact native decision procedure independent of the imported method. Check graph incidence/flux identities by matrix arithmetic, scalar finite differences by integer-pair convolution and ANA-200 non-applicability by invariant-family map.",
+        "source_refs": [
+          "README.md",
+          "../../../../atlas/ANA-200-SR-GR/paper.md",
+          "../../../../REVIEWING.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "The compressed contract preserves the native answer on applicable packets and records valid abstentions.",
+      "negative_control": "A compact route claims success on ANA-200 by replacing its Lorentzian demand with the original quantum obstruction.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_043.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_043_transfer-replay.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        },
+        {
+          "path": "responses/mom_response_043.yaml",
+          "purpose": "Conditional capture of a real reply, when one exists."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "12 packets × 3 routes",
+        "paid_dispatches": 0,
+        "stop": "CONTROL_FAILURE or NO_APPLICABILITY_BRIDGE per packet."
+      }
+    },
+    {
+      "step_id": "MOM-044",
+      "objective": "Adjudicate applicability and compression across methods; keep demand family, schema cost, closure depth ν and extraction cost τ explicit.",
+      "input_refs": [
+        "operads/ana301walk_operad_op7-closure-and-extraction-depth.json",
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "../../../../REVIEWING.md",
+        "MOM-026",
+        "MOM-043"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A record distinguishes finite transferred suboperation from full EIMC and reports zero or more incomparable minima.",
+      "negative_control": "A successful OP-2 analogue is presented as physical or theorem-level transfer of CAW-20.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_044.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_044_transfer-adjudication.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 50,
+        "operation_cap": "1 comparative report and 1 refutation pass",
+        "paid_dispatches": 0,
+        "stop": "SCOPE_MISMATCH or UNASSESSED."
+      }
+    },
+    {
+      "step_id": "MOM-045",
+      "objective": "Emit evidence-backed operad and antibody candidates for retained/null distinctions, deduplicating against OP-1/2/4, A6/A7 and Aleph FOP/FAB owners.",
+      "input_refs": [
+        "CANONICAL_SCHEMA.md",
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "../../../../atlas/ANA-000-ALEPH/operads_and_antibodies.md",
+        "antibodies/ana301walk_antibody_ab-pol-false-polarization.json",
+        "MOM-036",
+        "MOM-044"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A checked counterexample associates with its appropriate existing mechanism and a distinct definition is separately recorded.",
+      "negative_control": "O6 derived by spatial derivative gets promoted or prompt hash mints capability identity.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_045.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_045_capability-consolidation.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        },
+        {
+          "path": "operads/mom_operad_capability-consolidation.json",
+          "purpose": "Nine-key candidate only after supporting evidence."
+        },
+        {
+          "path": "antibodies/mom_antibody_capability-consolidation.json",
+          "purpose": "Nine-key candidate only after checked trigger and witness."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "≤4 candidates and 2 equivalence audits",
+        "paid_dispatches": 0,
+        "stop": "EVIDENCE_OR_IDENTITY_GAP."
+      }
+    },
+    {
+      "step_id": "MOM-046",
+      "objective": "Draft reciprocal rule/antirule and helpful/anti pattern pairs for quantitative depth, pointedness and scope where actual evidence is available.",
+      "input_refs": [
+        "CANONICAL_SCHEMA.md",
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "operads/ana301walk_operad_op7-closure-and-extraction-depth.json",
+        "MOM-021",
+        "MOM-026",
+        "MOM-045"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "A rule requires pointedness before an exhaustion rigidity conclusion, with witness-based reciprocal negative trigger.",
+      "negative_control": "An orphan dual or a rule equating no successful search with a mathematical counterexample.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_046.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_046_rules-and-patterns.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        },
+        {
+          "path": "rules/mom_rule_rules-and-patterns.json",
+          "purpose": "Eleven-key paired candidate with reciprocal dual basename."
+        },
+        {
+          "path": "rules/mom_antirule_rules-and-patterns.json",
+          "purpose": "Eleven-key paired candidate with reciprocal dual basename."
+        },
+        {
+          "path": "patterns/anti/mom_pattern_ap_rules-and-patterns.json",
+          "purpose": "Eleven-key paired candidate with reciprocal dual basename."
+        },
+        {
+          "path": "patterns/helpful/mom_pattern_hp_rules-and-patterns.json",
+          "purpose": "Eleven-key paired candidate with reciprocal dual basename."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 50,
+        "operation_cap": "≤2 rule pairs and 1 pattern pair",
+        "paid_dispatches": 0,
+        "stop": "SCHEMA_OR_EVIDENCE_GAP."
+      }
+    },
+    {
+      "step_id": "MOM-047",
+      "objective": "Distill one constructive exact-checking skill and reciprocal antiskill from established numeric/parity mutations and capture eligible local provenance.",
+      "input_refs": [
+        "CANONICAL_SCHEMA.md",
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "../../../../SCORING.md",
+        "MOM-029",
+        "MOM-035",
+        "MOM-045"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Exact coefficient verification catches the committed off-point mutant and its historical prompt occurrence resolves.",
+      "negative_control": "Floating-point construction passes, or a new response/usage receipt appears for a not_run step.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_047.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_047_skills-and-provenance.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        },
+        {
+          "path": "skills/mom_skill_skills-and-provenance.json",
+          "purpose": "Eleven-key inert candidate with reciprocal dual basename."
+        },
+        {
+          "path": "antiskills/mom_antiskill_skills-and-provenance.json",
+          "purpose": "Eleven-key inert candidate with reciprocal dual basename."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "1 dual pair and 2 provenance checks",
+        "paid_dispatches": 0,
+        "stop": "NUMERIC_DATA_FLOW_VIOLATION or PROVENANCE_INCOMPLETE."
+      }
+    },
+    {
+      "step_id": "MOM-048",
+      "objective": "Write a walk-local overlay of CAW/TFQM open obligations preserving all existing evidence and make O6 and analytic gaps explicit.",
+      "input_refs": [
+        "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+        "../../../../atlas/ANA-300-TFQM/paper_claim_ledger.md",
+        "AW-003/prompt.txt",
+        "MOM-006",
+        "MOM-012",
+        "MOM-026",
+        "MOM-036",
+        "MOM-044"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Each proposed status change has the exact original terms and newly available evidence or retains its old ceiling.",
+      "negative_control": "Edit an Atlas paper or mark all higher-dimensional cases closed from the cylindrical lift.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_048.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_048_obligation-overlay.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 55,
+        "operation_cap": "1 overlay and 2 scope audits",
+        "paid_dispatches": 0,
+        "stop": "AUTHORITY_VIOLATION or EVIDENCE_STATUS_CONFLICT."
+      }
+    },
+    {
+      "step_id": "MOM-049",
+      "objective": "Reconcile the planned nine-folder bundle with canonical key counts, source paths, actual prompt hashes, reciprocal duals and recorded statuses.",
+      "input_refs": [
+        "CANONICAL_SCHEMA.md",
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "summary.json",
+        "MOM-045",
+        "MOM-046",
+        "MOM-047",
+        "MOM-048"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "Independent schema and referential checks pass on actual captured candidate records and sources.",
+      "negative_control": "Invented provider usage, bogus prompt digest, orphan link or prose-only compliance claim.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_049.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_049_bundle-validation.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 60,
+        "operation_cap": "1 schema pass and 1 independent review",
+        "paid_dispatches": 0,
+        "stop": "PROVENANCE_INCOMPLETE or SCHEMA_OR_EVIDENCE_GAP."
+      }
+    },
+    {
+      "step_id": "MOM-050",
+      "objective": "Issue fail-closed five-gate review disposition and a four-part envelope identifying the smallest next mathematical check.",
+      "input_refs": [
+        "../../../../REVIEWING.md",
+        "../../../../SCORING.md",
+        "../../../../atlas/ANA-002-MOSCOW/.codex/encyclopedia/enc_moscow_codex.md",
+        "MOM-036",
+        "MOM-044",
+        "MOM-048",
+        "MOM-049"
+      ],
+      "frozen_evaluator": {
+        "id": "obligation-v1",
+        "method": "An independent mathematical reviewer uses pinned definitions, a scope/quantifier checklist, written derivation and counterexample replay. A second adjudicator checks disposition and evidence labels. Record formal and analytic obligations independently.",
+        "source_refs": [
+          "../../../../REVIEWING.md",
+          "../../../../atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+          "README.md"
+        ],
+        "freeze": "Before candidate construction; use the pinned inputs and original demand for this contract."
+      },
+      "positive_control": "The evidence matrix records all assessed gates and preserves the worst applicable outcome and exact open scope.",
+      "negative_control": "A failed critical control is averaged away or unrun O6 work is described as verified.",
+      "expected_artifacts": [
+        {
+          "path": "prompts/mom_prompt_050.yaml",
+          "purpose": "Frozen prompt or local demand packet on execution."
+        },
+        {
+          "path": "records/mom_050_final-adjudication.json",
+          "purpose": "Local evidence or typed stop with exact scope and actual checker disposition."
+        }
+      ],
+      "budget_and_stop_condition": {
+        "local_wall_minutes": 45,
+        "operation_cap": "1 review record and 1 independent challenge",
+        "paid_dispatches": 0,
+        "stop": "UNASSESSED for missing mandatory coverage; CONTROL_FAILURE for established violations."
+      }
+    }
+  ],
+  "envelope": {
+    "Supports": "A bounded research program for separating sixth-order derivation, class-relative closure, exact parity and applicability.",
+    "Does not support": "A new O6 identity, a higher-dimensional closure theorem, a Lean upgrade or a performed transfer.",
+    "Narrowest defensible claim": "The open CAW-22 obligations have distinct proposed checks, with documented finite baselines and stop conditions.",
+    "Next test needed": "Freeze the moving-ray terms and independently reproduce O2/O4 before either sixth-order expansion is accepted."
+  }
+}

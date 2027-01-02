@@ -1,0 +1,47 @@
+{
+  "step": "SGW-008",
+  "status": "answered",
+  "prompt_sha256": "85e4e48fb91cbeec39cdb31bf4d5ec8a5e9b073545c852a358c140a9647d3c7f",
+  "response_sha256": "bde98298943b764baef58a5c67e653e7ffc7384cc492ebe753df3a7e7e1fcee9",
+  "model": "tencent/hy4.1-flash",
+  "usage": {
+    "model_requested": "tencent/hy4.1-flash",
+    "model_served": "tencent/hy4.1-flash",
+    "provider": "DeepInfra",
+    "finish_reason": "stop",
+    "prompt_tokens": 688,
+    "completion_tokens": 47994,
+    "total_tokens": 48682,
+    "cost_usd": 0.0081235952,
+    "calls": [
+      {
+        "model_requested": "tencent/hy4.1-flash",
+        "model_served": "tencent/hy4.1-flash",
+        "finish_reason": "length",
+        "reasoning_tokens": 32000,
+        "provider": "Tencent",
+        "prompt_tokens": 304,
+        "completion_tokens": 32000,
+        "total_tokens": 32304,
+        "cost_usd": 0.00450664,
+        "latency_s": 144.452,
+        "continuation": 0
+      },
+      {
+        "model_requested": "tencent/hy4.1-flash",
+        "model_served": "tencent/hy4.1-flash",
+        "finish_reason": "stop",
+        "reasoning_tokens": 12021,
+        "provider": "DeepInfra",
+        "prompt_tokens": 384,
+        "completion_tokens": 15994,
+        "total_tokens": 16378,
+        "cost_usd": 0.0036169552,
+        "latency_s": 178.7,
+        "continuation": 1
+      }
+    ]
+  },
+  "control_status": "not_run",
+  "recorded_at_utc": "2027-01-02T09:42:25.900468+00:00"
+}

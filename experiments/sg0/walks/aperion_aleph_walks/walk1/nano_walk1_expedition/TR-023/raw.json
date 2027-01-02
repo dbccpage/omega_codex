@@ -1,0 +1,360 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"assumptions\": [\n    \"Fixed finite comparison domain X={0,...,5}; P(x,y) encodes p(x)=p(y) (same report), D(x,y) encodes d(x)=d(y) (same demand), and a witnessed obstruction is x!=y and P(x,y) and not D(x,y).\",\n    \"R is a priced transition; U is an unpriced transition; A2/A1/A0 are rank strata; Q is reflexive reachability of R union U.\",\n    \"The checker is used only as a finite observation of this model and its formulas. It does not check the general inference from this model to all R1/R2 procedures, nor any criterion for the proposed action 'otherwise build'.\",\n    \"No entitlement to erase a witness, invoke R2, or treat unavailability of a witness as proved_absent is assumed.\"\n  ],\n  \"statement\": \"Scope: procedures that allow an unpriced continuation U between R1/R2 steps. With R1='remove a witnessed obstruction' and R2='otherwise build', a strict R-decrease is not a termination proof for the combined process: the finite model below has an R-stratified graph, a dead-end branch, branching nonconfluence, a surviving obstruction (1,2), and a reversible U-cycle 1<->2 at constant rank. Therefore R2 cannot be used as a terminal 'otherwise build' action unless it carries both a proved_absent certificate for the current P/D profile and a well-founded measure over R union U; no such object appears in the stated R1/R2 terms. This spares a nearby procedure that forbids U inside the refutation trajectory or supplies a certificate covering every allowed transition.\",\n  \"kind\": \"counterexample\",\n  \"evidence\": \"Finite observation: in the fin model, R={(0,1),(0,3),(1,4),(2,5)} strictly lowers the strata A2={0} > A1={1,2,3} > A0={4,5}; U={(1,2),(2,1)} preserves rank and gives the nonterminating trace 1,2,1,2,... . State 3 is a dead end with no R or U successor; from 0 the priced branches R(0,1) and R(0,3) are not joinable because Q(1,3) is false and 3 has no successors. P(1,2) and not D(1,2) gives a witnessed obstruction that survives at the dead end and throughout the U-cycle. Mathematical inference: because R-decrease does not constrain U, reaching a non-extendable or dead-end state does not imply absence of obstruction, and 'otherwise build' after a finite R-chain is not licensed. Proposed action: none is checked; invoking R2 requires an explicit proved_absent certificate and a measure over R union U (or an explicit U-free restriction). Nearby spared case: systems whose U steps are excluded from repair traces or are themselves covered by a well-founded order plus a global no-obstruction certificate are not refuted by this signature.\",\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 6,\n      \"rel\": {\n        \"P\": [[0,0],[1,1],[1,2],[2,1],[2,2],[3,3],[4,4],[5,5]],\n        \"D\": [[0,0],[1,1],[2,2],[3,3],[4,4],[5,5]],\n        \"R\": [[0,1],[0,3],[1,4],[2,5]],\n        \"U\": [[1,2],[2,1]],\n        \"Q\": [\n          [0,0],[0,1],[0,2],[0,3],[0,4],[0,5],\n          [1,1],[1,2],[1,4],[1,5],\n          [2,1],[2,2],[2,4],[2,5],\n          [3,3],[4,4],[5,5]\n        ]\n      },\n      \"pred\": {\n        \"A2\": [0],\n        \"A1\": [1,2,3],\n        \"A0\": [4,5]\n      },\n      \"hold\": [\n        \"ex x y. x != y and P(x,y) and not D(x,y)\",\n        \"ex x y. U(x,y) and U(y,x)\",\n        \"all x y. (R(x,y) -> ((A2(x) and A1(y)) or (A2(x) and A0(y)) or (A1(x) and A0(y))))\",\n        \"all x y. (U(x,y) -> (A1(x) and A1(y)))\",\n        \"ex x. A1(x) and (all y. (not R(x,y) and not U(x,y)))\",\n        \"ex x y z. R(x,y) and R(x,z) and y != z and (all w. (not R(z,w) and not U(z,w))) and not Q(y,z)\"\n      ],\n      \"fail\": [\n        \"all x y. ((U(x,y) and U(y,x)) -> x = y)\",\n        \"all x. ex y. (R(x,y) or U(x,y))\"\n      ]\n    }\n  },\n  \"next_attack\": \"Which typed primitive, if any, carries both (a) a global certificate that no x!=y with P(x,y) and not D(x,y) remains on the current domain and (b) a well-founded order on R union U that forbids the U-only cycle 1<->2? If it supplies only witness removal or only an R-rank, why is it not simply another unpriced move?\"\n}",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798880806,
+    "id": "gen-1798880806-SandIJCqwLfkVdXK0E5e",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "Ionstream",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 13603,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 12382
+      },
+      "cost": 0.00147657,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.0013603,
+        "upstream_inference_cost": 0.00147657,
+        "upstream_inference_prompt_cost": 0.00011627
+      },
+      "is_byok": false,
+      "prompt_tokens": 1057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 14660
+    }
+  },
+  "reservation": {
+    "basin": "antibody",
+    "call": 23,
+    "campaign": "265422b021aefc9d64abbc4e42cb7c6bc147e78a39b6947aa07afc4c178bdbec",
+    "event": 45,
+    "hold_usd": "0.094969760000",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": "7620ddbca5a3873650eb9b99ef67628c434e51f7b4fb3394fb796f7fa62d6eaf",
+    "request": {
+      "budget_quote": {
+        "cost_usd": "0.094969760000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 5436,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "max_cost_usd": "0.10",
+      "max_output_tokens": 943718,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"[AA-023 | Rank and closure | ATTACK] Find dead ends, branching nonconfluence and reversible cycles; show failure of termination proof upon allowing unpriced moves. (Source cards: RULES, TRC, SEARCH, MINIMAL, SG-ORACLE)\",\"basin\":\"antibody\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed JSON response for AA-023 (ATTACK) respecting AuthorityEffect=None.\",\"findings\":[{\"host_check\":\"{\\\"counterexample\\\":true,\\\"detail\\\":\\\"all formulas as stated\\\",\\\"pass\\\":true,\\\"scope\\\":\\\"this structure, n=7\\\",\\\"status\\\":\\\"checked\\\"}\",\"next_attack\":\"Which primitive carries, as one typed object, both (a) the global certificate that no pair x,y\\u2208X under the fixed B and d remains obstructed and (b) the map \\u03c3:B\\\\range(p)\\u2192C, while ke\",\"statement\":\"R1 and R2 as stated are not an exhaustive two-primitive basis for 'remove obstruction; otherwise build': removed_witness is not equivalent to proved_absent, and a total factor under R2 additionally requires a \\u03c3 carrying missing B-values; in a fixed-X/B profile one removal can leave a surviving obstruction, so firing R2 on the second 'otherwise' either changes the obligation or imports an unstated exhaustion/absence p\",\"status\":\"answered\",\"step\":21},{\"host_check\":\"{\\\"counterexample\\\":true,\\\"detail\\\":\\\"all formulas as stated\\\",\\\"pass\\\":true,\\\"scope\\\":\\\"this structure, n=4\\\",\\\"status\\\":\\\"checked\\\"}\",\"next_attack\":\"Which single typed primitive must carry both a global certificate that no pair (x,y) with p(x)=p(y) and d(x)!=d(y) remains and the missing-image map sigma from B minus range(p) to \",\"statement\":\"Under bounded extension capacity, lexicographic termination guarantees only that every valid Ext-chain is finite and ends at a non-extendable state; it does not guarantee an obstruction-free endpoint, a global proved_absent certificate, or entitlement to R2 'otherwise build'. A capacity-full state may still contain a surviving witnessed obstruction, and removed_witness remains distinct from proved_absent.\",\"status\":\"answered\",\"step\":22}],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?\",\"repetition_warning\":null,\"role\":\"Azazello: produce a reusable failure signature with an explicit scope and a nearby case it should spare.\",\"step\":23,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "56aaebd5c8d00d54eb598e5323af38140dcfb7888dc29fed8639a952737d027e",
+    "sha256": "41cb4b22dffe56fdfda4352ceab07f007546ec639e231a686f4ef43a7e6be63a",
+    "step": 23,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 23,
+    "cost_usd": "0.00147657",
+    "event": 46,
+    "input_tokens": 1057,
+    "output_tokens": 13603,
+    "parent": "41cb4b22dffe56fdfda4352ceab07f007546ec639e231a686f4ef43a7e6be63a",
+    "proposal": {
+      "assumptions": [
+        "Fixed finite comparison domain X={0,...,5}; P(x,y) encodes p(x)=p(y) (same report), D(x,y) encodes d(x)=d(y) (same demand), and a witnessed obstruction is x!=y and P(x,y) and not D(x,y).",
+        "R is a priced transition; U is an unpriced transition; A2/A1/A0 are rank strata; Q is reflexive reachability of R union U.",
+        "The checker is used only as a finite observation of this model and its formulas. It does not check the general inference from this model to all R1/R2 procedures, nor any criterion for the proposed action 'otherwise build'.",
+        "No entitlement to erase a witness, invoke R2, or treat unavailability of a witness as proved_absent is assumed."
+      ],
+      "check": {
+        "kind": "fin",
+        "payload": {
+          "fail": [
+            "all x y. ((U(x,y) and U(y,x)) -> x = y)",
+            "all x. ex y. (R(x,y) or U(x,y))"
+          ],
+          "hold": [
+            "ex x y. x != y and P(x,y) and not D(x,y)",
+            "ex x y. U(x,y) and U(y,x)",
+            "all x y. (R(x,y) -> ((A2(x) and A1(y)) or (A2(x) and A0(y)) or (A1(x) and A0(y))))",
+            "all x y. (U(x,y) -> (A1(x) and A1(y)))",
+            "ex x. A1(x) and (all y. (not R(x,y) and not U(x,y)))",
+            "ex x y z. R(x,y) and R(x,z) and y != z and (all w. (not R(z,w) and not U(z,w))) and not Q(y,z)"
+          ],
+          "n": 6,
+          "pred": {
+            "A0": [
+              4,
+              5
+            ],
+            "A1": [
+              1,
+              2,
+              3
+            ],
+            "A2": [
+              0
+            ]
+          },
+          "rel": {
+            "D": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "P": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "Q": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "R": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            "U": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "evidence": "Finite observation: in the fin model, R={(0,1),(0,3),(1,4),(2,5)} strictly lowers the strata A2={0} > A1={1,2,3} > A0={4,5}; U={(1,2),(2,1)} preserves rank and gives the nonterminating trace 1,2,1,2,... . State 3 is a dead end with no R or U successor; from 0 the priced branches R(0,1) and R(0,3) are not joinable because Q(1,3) is false and 3 has no successors. P(1,2) and not D(1,2) gives a witnessed obstruction that survives at the dead end and throughout the U-cycle. Mathematical inference: because R-decrease does not constrain U, reaching a non-extendable or dead-end state does not imply absence of obstruction, and 'otherwise build' after a finite R-chain is not licensed. Proposed action: none is checked; invoking R2 requires an explicit proved_absent certificate and a measure over R union U (or an explicit U-free restriction). Nearby spared case: systems whose U steps are excluded from repair traces or are themselves covered by a well-founded order plus a global no-obstruction certificate are not refuted by this signature.",
+      "kind": "counterexample",
+      "next_attack": "Which typed primitive, if any, carries both (a) a global certificate that no x!=y with P(x,y) and not D(x,y) remains on the current domain and (b) a well-founded order on R union U that forbids the U-only cycle 1<->2? If it supplies only witness removal or only an R-rank, why is it not simply another unpriced move?",
+      "statement": "Scope: procedures that allow an unpriced continuation U between R1/R2 steps. With R1='remove a witnessed obstruction' and R2='otherwise build', a strict R-decrease is not a termination proof for the combined process: the finite model below has an R-stratified graph, a dead-end branch, branching nonconfluence, a surviving obstruction (1,2), and a reversible U-cycle 1<->2 at constant rank. Therefore R2 cannot be used as a terminal 'otherwise build' action unless it carries both a proved_absent certificate for the current P/D profile and a well-founded measure over R union U; no such object appears in the stated R1/R2 terms. This spares a nearby procedure that forbids U inside the refutation trajectory or supplies a certificate covering every allowed transition."
+    },
+    "provider_receipt": {
+      "latency_s": 46.438000000081956,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"assumptions\": [\n    \"Fixed finite comparison domain X={0,...,5}; P(x,y) encodes p(x)=p(y) (same report), D(x,y) encodes d(x)=d(y) (same demand), and a witnessed obstruction is x!=y and P(x,y) and not D(x,y).\",\n    \"R is a priced transition; U is an unpriced transition; A2/A1/A0 are rank strata; Q is reflexive reachability of R union U.\",\n    \"The checker is used only as a finite observation of this model and its formulas. It does not check the general inference from this model to all R1/R2 procedures, nor any criterion for the proposed action 'otherwise build'.\",\n    \"No entitlement to erase a witness, invoke R2, or treat unavailability of a witness as proved_absent is assumed.\"\n  ],\n  \"statement\": \"Scope: procedures that allow an unpriced continuation U between R1/R2 steps. With R1='remove a witnessed obstruction' and R2='otherwise build', a strict R-decrease is not a termination proof for the combined process: the finite model below has an R-stratified graph, a dead-end branch, branching nonconfluence, a surviving obstruction (1,2), and a reversible U-cycle 1<->2 at constant rank. Therefore R2 cannot be used as a terminal 'otherwise build' action unless it carries both a proved_absent certificate for the current P/D profile and a well-founded measure over R union U; no such object appears in the stated R1/R2 terms. This spares a nearby procedure that forbids U inside the refutation trajectory or supplies a certificate covering every allowed transition.\",\n  \"kind\": \"counterexample\",\n  \"evidence\": \"Finite observation: in the fin model, R={(0,1),(0,3),(1,4),(2,5)} strictly lowers the strata A2={0} > A1={1,2,3} > A0={4,5}; U={(1,2),(2,1)} preserves rank and gives the nonterminating trace 1,2,1,2,... . State 3 is a dead end with no R or U successor; from 0 the priced branches R(0,1) and R(0,3) are not joinable because Q(1,3) is false and 3 has no successors. P(1,2) and not D(1,2) gives a witnessed obstruction that survives at the dead end and throughout the U-cycle. Mathematical inference: because R-decrease does not constrain U, reaching a non-extendable or dead-end state does not imply absence of obstruction, and 'otherwise build' after a finite R-chain is not licensed. Proposed action: none is checked; invoking R2 requires an explicit proved_absent certificate and a measure over R union U (or an explicit U-free restriction). Nearby spared case: systems whose U steps are excluded from repair traces or are themselves covered by a well-founded order plus a global no-obstruction certificate are not refuted by this signature.\",\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 6,\n      \"rel\": {\n        \"P\": [[0,0],[1,1],[1,2],[2,1],[2,2],[3,3],[4,4],[5,5]],\n        \"D\": [[0,0],[1,1],[2,2],[3,3],[4,4],[5,5]],\n        \"R\": [[0,1],[0,3],[1,4],[2,5]],\n        \"U\": [[1,2],[2,1]],\n        \"Q\": [\n          [0,0],[0,1],[0,2],[0,3],[0,4],[0,5],\n          [1,1],[1,2],[1,4],[1,5],\n          [2,1],[2,2],[2,4],[2,5],\n          [3,3],[4,4],[5,5]\n        ]\n      },\n      \"pred\": {\n        \"A2\": [0],\n        \"A1\": [1,2,3],\n        \"A0\": [4,5]\n      },\n      \"hold\": [\n        \"ex x y. x != y and P(x,y) and not D(x,y)\",\n        \"ex x y. U(x,y) and U(y,x)\",\n        \"all x y. (R(x,y) -> ((A2(x) and A1(y)) or (A2(x) and A0(y)) or (A1(x) and A0(y))))\",\n        \"all x y. (U(x,y) -> (A1(x) and A1(y)))\",\n        \"ex x. A1(x) and (all y. (not R(x,y) and not U(x,y)))\",\n        \"ex x y z. R(x,y) and R(x,z) and y != z and (all w. (not R(z,w) and not U(z,w))) and not Q(y,z)\"\n      ],\n      \"fail\": [\n        \"all x y. ((U(x,y) and U(y,x)) -> x = y)\",\n        \"all x. ex y. (R(x,y) or U(x,y))\"\n      ]\n    }\n  },\n  \"next_attack\": \"Which typed primitive, if any, carries both (a) a global certificate that no x!=y with P(x,y) and not D(x,y) remains on the current domain and (b) a well-founded order on R union U that forbids the U-only cycle 1<->2? If it supplies only witness removal or only an R-rank, why is it not simply another unpriced move?\"\n}",
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798880806,
+        "id": "gen-1798880806-SandIJCqwLfkVdXK0E5e",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "Ionstream",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 13603,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 12382
+          },
+          "cost": 0.00147657,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0013603,
+            "upstream_inference_cost": 0.00147657,
+            "upstream_inference_prompt_cost": 0.00011627
+          },
+          "is_byok": false,
+          "prompt_tokens": 1057,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 14660
+        }
+      }
+    },
+    "response": "{\n  \"assumptions\": [\n    \"Fixed finite comparison domain X={0,...,5}; P(x,y) encodes p(x)=p(y) (same report), D(x,y) encodes d(x)=d(y) (same demand), and a witnessed obstruction is x!=y and P(x,y) and not D(x,y).\",\n    \"R is a priced transition; U is an unpriced transition; A2/A1/A0 are rank strata; Q is reflexive reachability of R union U.\",\n    \"The checker is used only as a finite observation of this model and its formulas. It does not check the general inference from this model to all R1/R2 procedures, nor any criterion for the proposed action 'otherwise build'.\",\n    \"No entitlement to erase a witness, invoke R2, or treat unavailability of a witness as proved_absent is assumed.\"\n  ],\n  \"statement\": \"Scope: procedures that allow an unpriced continuation U between R1/R2 steps. With R1='remove a witnessed obstruction' and R2='otherwise build', a strict R-decrease is not a termination proof for the combined process: the finite model below has an R-stratified graph, a dead-end branch, branching nonconfluence, a surviving obstruction (1,2), and a reversible U-cycle 1<->2 at constant rank. Therefore R2 cannot be used as a terminal 'otherwise build' action unless it carries both a proved_absent certificate for the current P/D profile and a well-founded measure over R union U; no such object appears in the stated R1/R2 terms. This spares a nearby procedure that forbids U inside the refutation trajectory or supplies a certificate covering every allowed transition.\",\n  \"kind\": \"counterexample\",\n  \"evidence\": \"Finite observation: in the fin model, R={(0,1),(0,3),(1,4),(2,5)} strictly lowers the strata A2={0} > A1={1,2,3} > A0={4,5}; U={(1,2),(2,1)} preserves rank and gives the nonterminating trace 1,2,1,2,... . State 3 is a dead end with no R or U successor; from 0 the priced branches R(0,1) and R(0,3) are not joinable because Q(1,3) is false and 3 has no successors. P(1,2) and not D(1,2) gives a witnessed obstruction that survives at the dead end and throughout the U-cycle. Mathematical inference: because R-decrease does not constrain U, reaching a non-extendable or dead-end state does not imply absence of obstruction, and 'otherwise build' after a finite R-chain is not licensed. Proposed action: none is checked; invoking R2 requires an explicit proved_absent certificate and a measure over R union U (or an explicit U-free restriction). Nearby spared case: systems whose U steps are excluded from repair traces or are themselves covered by a well-founded order plus a global no-obstruction certificate are not refuted by this signature.\",\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 6,\n      \"rel\": {\n        \"P\": [[0,0],[1,1],[1,2],[2,1],[2,2],[3,3],[4,4],[5,5]],\n        \"D\": [[0,0],[1,1],[2,2],[3,3],[4,4],[5,5]],\n        \"R\": [[0,1],[0,3],[1,4],[2,5]],\n        \"U\": [[1,2],[2,1]],\n        \"Q\": [\n          [0,0],[0,1],[0,2],[0,3],[0,4],[0,5],\n          [1,1],[1,2],[1,4],[1,5],\n          [2,1],[2,2],[2,4],[2,5],\n          [3,3],[4,4],[5,5]\n        ]\n      },\n      \"pred\": {\n        \"A2\": [0],\n        \"A1\": [1,2,3],\n        \"A0\": [4,5]\n      },\n      \"hold\": [\n        \"ex x y. x != y and P(x,y) and not D(x,y)\",\n        \"ex x y. U(x,y) and U(y,x)\",\n        \"all x y. (R(x,y) -> ((A2(x) and A1(y)) or (A2(x) and A0(y)) or (A1(x) and A0(y))))\",\n        \"all x y. (U(x,y) -> (A1(x) and A1(y)))\",\n        \"ex x. A1(x) and (all y. (not R(x,y) and not U(x,y)))\",\n        \"ex x y z. R(x,y) and R(x,z) and y != z and (all w. (not R(z,w) and not U(z,w))) and not Q(y,z)\"\n      ],\n      \"fail\": [\n        \"all x y. ((U(x,y) and U(y,x)) -> x = y)\",\n        \"all x. ex y. (R(x,y) or U(x,y))\"\n      ]\n    }\n  },\n  \"next_attack\": \"Which typed primitive, if any, carries both (a) a global certificate that no x!=y with P(x,y) and not D(x,y) remains on the current domain and (b) a well-founded order on R union U that forbids the U-only cycle 1<->2? If it supplies only witness removal or only an R-rank, why is it not simply another unpriced move?\"\n}",
+    "response_sha256": "05ca1ff9e7fef30a017be93b0ea277223f2f2e3ee8f7a4e8dcf6c7f6b36a2e33",
+    "sha256": "28a5b616b7bbc45a3781d48b1f6c1c173370d95122f74456fbdae77a50519d99",
+    "status": "answered",
+    "type": "settle",
+    "verification": {
+      "counterexample": true,
+      "detail": "all formulas as stated",
+      "pass": true,
+      "scope": "this structure, n=6",
+      "status": "checked"
+    }
+  }
+}

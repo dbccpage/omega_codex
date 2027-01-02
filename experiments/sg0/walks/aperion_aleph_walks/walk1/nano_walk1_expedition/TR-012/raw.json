@@ -1,0 +1,226 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"assumptions\": [\n    \"D is a finite comparison domain; in the check D={0,1}.\",\n    \"W\u2286D\u00d7D marks confrontation; W(0,1) is an observed confrontation.\",\n    \"Under Step 10, p,d:D\u2192V are single-valued total functions, so p(x)=p(y) and d(x)\u2260d(y) are state predicates.\",\n    \"A relation-valued lift uses P,Dmd\u2286D\u00d7V plus an explicit selection witness (x,y,a,b,c,e) with W(x,y), P(x,a), P(y,b), Dmd(x,c), Dmd(y,e), a=b, c\u2260e.\",\n    \"A witnessed obstruction is the existence of such a selection tuple; demonstrated absence is the universal negation over all such tuples; unavailable witness is absence of any selection tuple.\",\n    \"h is not typed in the reviewed statements; image marks h(x),h(y) cannot enter sigma without h:D\u2192D' or an equivalent presentation map.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 2,\n      \"rel\": {\n        \"W\": [[0, 1]],\n        \"P\": [[0, 0], [0, 1], [1, 0], [1, 1]],\n        \"Dmd\": [[0, 0], [0, 1], [1, 0], [1, 1]]\n      },\n      \"hold\": [\n        \"ex x. ex y. ex a. ex b. ex c. ex d. W(x,y) and P(x,a) and P(y,b) and Dmd(x,c) and Dmd(y,d) and a=b and c!=d\"\n      ],\n      \"fail\": [\n        \"all x. all y. all a. all b. all c. all d. (W(x,y) and P(x,a) and P(y,b) and Dmd(x,c) and Dmd(y,d) -> (a!=b or c=d))\"\n      ]\n    }\n  },\n  \"evidence\": \"In the n=2 model the hold formula is true: take x=0,y=1,a=b=0,c=0,d=1. The fail formula is false for that same tuple, so universal demonstrated absence fails. The record also has selected non-obstruction tuples, e.g. a=b=0,c=d=0. Thus 'both clauses hold' holds only when the 0-clause is read existentially as 'some selected non-obstruction tuple exists', not when 0 means 'demonstrated absence of obstruction', which is the universal negation required by the stated terms. If p and d are instead lifted to functions D\u2192P(V), the same two-point record has P(0)=P(1)=Dmd(0)=Dmd(1)={0,1}; Step 10's sigma is then single-valued and returns 0, not 1. The two readings have no shared middle term: one compares sets, the other quantifies over an unrecorded selection tuple. Step 11 therefore changes the acceptance rule and loses the selection witness; it is not a countermodel to Step 10 as stated.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Is 'no obstruction' the universal negation of a witnessed obstruction, or a separate positive non-obstruction witness; if the latter, give its typed tuple and prove that retaining it does not weaken the original demand?\",\n  \"statement\": \"Step 11's two-point record does not refute Step 10's three-valued sigma. It becomes a supposed countermodel only by changing 0 from 'demonstrated absence over all selections' to 'there exists a non-obstruction selection'; under set-valued functions it yields sigma=0, and under witness semantics it yields a witnessed obstruction while universal absence is false. The minimal repair for relation-valued p,d is to make the selection tuple part of W, not to assign both 0 and 1 to one witness-free pair. Ternary status {witnessed obstruction, demonstrated absence, unavailable witness} suffices for that typed input; a fourth value is forced only if a positive non-obstruction witness is also retained as a primitive observation.\"\n}",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798880361,
+    "id": "gen-1798880361-4AdP10ZCi9lrvGBBcaHg",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "Ionstream",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 12287,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 11390
+      },
+      "cost": 0.00134541,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.0012287,
+        "upstream_inference_cost": 0.00134541,
+        "upstream_inference_prompt_cost": 0.00011671
+      },
+      "is_byok": false,
+      "prompt_tokens": 1061,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 13348
+    }
+  },
+  "reservation": {
+    "basin": "operad",
+    "call": 12,
+    "campaign": "265422b021aefc9d64abbc4e42cb7c6bc147e78a39b6947aa07afc4c178bdbec",
+    "event": 23,
+    "hold_usd": "0.094960960000",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": "e60c243ec3508bd0a150c1f2da6ea42cb6ea994aab97b08c525f4ec6f21255bf",
+    "request": {
+      "budget_quote": {
+        "cost_usd": "0.094960960000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 5356,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "max_cost_usd": "0.10",
+      "max_output_tokens": 943718,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"[AA-012 | Confrontation before evaluation | ASCEND] Find the lowest non-Boolean generalization or refuse it with an exact obstruction; do not presume Boolean answers are primitive. (Source cards: MINUS, BRIDGE, EQ, MARK)\",\"basin\":\"operad\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed JSON response for AA-012 (ASCEND) respecting AuthorityEffect=None.\",\"findings\":[{\"host_check\":\"{\\\"detail\\\":\\\"REFUSED_BUDGET_EXHAUSTED: more than 200000 structures\\\",\\\"status\\\":\\\"refused\\\"}\",\"next_attack\":\"What exact certificate, beyond W=D x D, can license global no-obstruction on a finite D under fixed c,p,d when the observed W is incomplete?\",\"statement\":\"Within the finite scope of a presentation (D,c,p,d,W), the slogan 'remove obstruction; otherwise, build structure' is not a total two-rule calculus. Confrontation must first mark a witnessed pair {x,y} in W and carry the image marks h(x),h(y). Evaluation is then the three-valued sigma_W: 1 iff (x,y) in W, p(x)=p(y), and d(x)!=d(y); 0 iff (x,y) in W and either p(x)!=p(y) or d(x)=d(y); ? otherwise. On W, with decidable\",\"status\":\"answered\",\"step\":10},{\"host_check\":\"{\\\"counterexample\\\":false,\\\"detail\\\":\\\"all formulas as stated\\\",\\\"pass\\\":true,\\\"scope\\\":\\\"this structure, n=2\\\",\\\"status\\\":\\\"checked\\\"}\",\"next_attack\":\"For set-valued p and d, which reading is licensed by the stated terms\\u2014every pair of selections must obstruct, some selection may obstruct, or equality of the sets of possible value\",\"statement\":\"Step 10's sigma is total and single-valued only under the unstated premise that p and d are total single-valued functions with classical equality and that W has definite orientation or symmetry; in the finite two-point nondeterministic model with W={(0,1)} and both report/demand relations allowing {0,1} at each point, the same record satisfies both obstruction and non-obstruction clauses under natural selection readi\",\"status\":\"answered\",\"step\":11}],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?\",\"repetition_warning\":null,\"role\":\"Koroviev: demand typed inputs, outputs, and shared middle terms. Exhibit a failed graft or lost observation.\",\"step\":12,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "5b6975377c25f2ec84fd3f479f6e766a35d22628474134689e1d928cea9a48a0",
+    "sha256": "271e823867406ffec5893f2177297b60b685f68bae7ac01e21250385e20ffc91",
+    "step": 12,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 12,
+    "cost_usd": "0.00134541",
+    "event": 24,
+    "input_tokens": 1061,
+    "output_tokens": 12287,
+    "parent": "271e823867406ffec5893f2177297b60b685f68bae7ac01e21250385e20ffc91",
+    "proposal": {
+      "assumptions": [
+        "D is a finite comparison domain; in the check D={0,1}.",
+        "W\u2286D\u00d7D marks confrontation; W(0,1) is an observed confrontation.",
+        "Under Step 10, p,d:D\u2192V are single-valued total functions, so p(x)=p(y) and d(x)\u2260d(y) are state predicates.",
+        "A relation-valued lift uses P,Dmd\u2286D\u00d7V plus an explicit selection witness (x,y,a,b,c,e) with W(x,y), P(x,a), P(y,b), Dmd(x,c), Dmd(y,e), a=b, c\u2260e.",
+        "A witnessed obstruction is the existence of such a selection tuple; demonstrated absence is the universal negation over all such tuples; unavailable witness is absence of any selection tuple.",
+        "h is not typed in the reviewed statements; image marks h(x),h(y) cannot enter sigma without h:D\u2192D' or an equivalent presentation map."
+      ],
+      "check": {
+        "kind": "fin",
+        "payload": {
+          "fail": [
+            "all x. all y. all a. all b. all c. all d. (W(x,y) and P(x,a) and P(y,b) and Dmd(x,c) and Dmd(y,d) -> (a!=b or c=d))"
+          ],
+          "hold": [
+            "ex x. ex y. ex a. ex b. ex c. ex d. W(x,y) and P(x,a) and P(y,b) and Dmd(x,c) and Dmd(y,d) and a=b and c!=d"
+          ],
+          "n": 2,
+          "rel": {
+            "Dmd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "P": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "W": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "evidence": "In the n=2 model the hold formula is true: take x=0,y=1,a=b=0,c=0,d=1. The fail formula is false for that same tuple, so universal demonstrated absence fails. The record also has selected non-obstruction tuples, e.g. a=b=0,c=d=0. Thus 'both clauses hold' holds only when the 0-clause is read existentially as 'some selected non-obstruction tuple exists', not when 0 means 'demonstrated absence of obstruction', which is the universal negation required by the stated terms. If p and d are instead lifted to functions D\u2192P(V), the same two-point record has P(0)=P(1)=Dmd(0)=Dmd(1)={0,1}; Step 10's sigma is then single-valued and returns 0, not 1. The two readings have no shared middle term: one compares sets, the other quantifies over an unrecorded selection tuple. Step 11 therefore changes the acceptance rule and loses the selection witness; it is not a countermodel to Step 10 as stated.",
+      "kind": "counterexample",
+      "next_attack": "Is 'no obstruction' the universal negation of a witnessed obstruction, or a separate positive non-obstruction witness; if the latter, give its typed tuple and prove that retaining it does not weaken the original demand?",
+      "statement": "Step 11's two-point record does not refute Step 10's three-valued sigma. It becomes a supposed countermodel only by changing 0 from 'demonstrated absence over all selections' to 'there exists a non-obstruction selection'; under set-valued functions it yields sigma=0, and under witness semantics it yields a witnessed obstruction while universal absence is false. The minimal repair for relation-valued p,d is to make the selection tuple part of W, not to assign both 0 and 1 to one witness-free pair. Ternary status {witnessed obstruction, demonstrated absence, unavailable witness} suffices for that typed input; a fourth value is forced only if a positive non-obstruction witness is also retained as a primitive observation."
+    },
+    "provider_receipt": {
+      "latency_s": 46.51600000006147,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"assumptions\": [\n    \"D is a finite comparison domain; in the check D={0,1}.\",\n    \"W\u2286D\u00d7D marks confrontation; W(0,1) is an observed confrontation.\",\n    \"Under Step 10, p,d:D\u2192V are single-valued total functions, so p(x)=p(y) and d(x)\u2260d(y) are state predicates.\",\n    \"A relation-valued lift uses P,Dmd\u2286D\u00d7V plus an explicit selection witness (x,y,a,b,c,e) with W(x,y), P(x,a), P(y,b), Dmd(x,c), Dmd(y,e), a=b, c\u2260e.\",\n    \"A witnessed obstruction is the existence of such a selection tuple; demonstrated absence is the universal negation over all such tuples; unavailable witness is absence of any selection tuple.\",\n    \"h is not typed in the reviewed statements; image marks h(x),h(y) cannot enter sigma without h:D\u2192D' or an equivalent presentation map.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 2,\n      \"rel\": {\n        \"W\": [[0, 1]],\n        \"P\": [[0, 0], [0, 1], [1, 0], [1, 1]],\n        \"Dmd\": [[0, 0], [0, 1], [1, 0], [1, 1]]\n      },\n      \"hold\": [\n        \"ex x. ex y. ex a. ex b. ex c. ex d. W(x,y) and P(x,a) and P(y,b) and Dmd(x,c) and Dmd(y,d) and a=b and c!=d\"\n      ],\n      \"fail\": [\n        \"all x. all y. all a. all b. all c. all d. (W(x,y) and P(x,a) and P(y,b) and Dmd(x,c) and Dmd(y,d) -> (a!=b or c=d))\"\n      ]\n    }\n  },\n  \"evidence\": \"In the n=2 model the hold formula is true: take x=0,y=1,a=b=0,c=0,d=1. The fail formula is false for that same tuple, so universal demonstrated absence fails. The record also has selected non-obstruction tuples, e.g. a=b=0,c=d=0. Thus 'both clauses hold' holds only when the 0-clause is read existentially as 'some selected non-obstruction tuple exists', not when 0 means 'demonstrated absence of obstruction', which is the universal negation required by the stated terms. If p and d are instead lifted to functions D\u2192P(V), the same two-point record has P(0)=P(1)=Dmd(0)=Dmd(1)={0,1}; Step 10's sigma is then single-valued and returns 0, not 1. The two readings have no shared middle term: one compares sets, the other quantifies over an unrecorded selection tuple. Step 11 therefore changes the acceptance rule and loses the selection witness; it is not a countermodel to Step 10 as stated.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Is 'no obstruction' the universal negation of a witnessed obstruction, or a separate positive non-obstruction witness; if the latter, give its typed tuple and prove that retaining it does not weaken the original demand?\",\n  \"statement\": \"Step 11's two-point record does not refute Step 10's three-valued sigma. It becomes a supposed countermodel only by changing 0 from 'demonstrated absence over all selections' to 'there exists a non-obstruction selection'; under set-valued functions it yields sigma=0, and under witness semantics it yields a witnessed obstruction while universal absence is false. The minimal repair for relation-valued p,d is to make the selection tuple part of W, not to assign both 0 and 1 to one witness-free pair. Ternary status {witnessed obstruction, demonstrated absence, unavailable witness} suffices for that typed input; a fourth value is forced only if a positive non-obstruction witness is also retained as a primitive observation.\"\n}",
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798880361,
+        "id": "gen-1798880361-4AdP10ZCi9lrvGBBcaHg",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "Ionstream",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 12287,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 11390
+          },
+          "cost": 0.00134541,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0012287,
+            "upstream_inference_cost": 0.00134541,
+            "upstream_inference_prompt_cost": 0.00011671
+          },
+          "is_byok": false,
+          "prompt_tokens": 1061,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 13348
+        }
+      }
+    },
+    "response": "{\n  \"assumptions\": [\n    \"D is a finite comparison domain; in the check D={0,1}.\",\n    \"W\u2286D\u00d7D marks confrontation; W(0,1) is an observed confrontation.\",\n    \"Under Step 10, p,d:D\u2192V are single-valued total functions, so p(x)=p(y) and d(x)\u2260d(y) are state predicates.\",\n    \"A relation-valued lift uses P,Dmd\u2286D\u00d7V plus an explicit selection witness (x,y,a,b,c,e) with W(x,y), P(x,a), P(y,b), Dmd(x,c), Dmd(y,e), a=b, c\u2260e.\",\n    \"A witnessed obstruction is the existence of such a selection tuple; demonstrated absence is the universal negation over all such tuples; unavailable witness is absence of any selection tuple.\",\n    \"h is not typed in the reviewed statements; image marks h(x),h(y) cannot enter sigma without h:D\u2192D' or an equivalent presentation map.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 2,\n      \"rel\": {\n        \"W\": [[0, 1]],\n        \"P\": [[0, 0], [0, 1], [1, 0], [1, 1]],\n        \"Dmd\": [[0, 0], [0, 1], [1, 0], [1, 1]]\n      },\n      \"hold\": [\n        \"ex x. ex y. ex a. ex b. ex c. ex d. W(x,y) and P(x,a) and P(y,b) and Dmd(x,c) and Dmd(y,d) and a=b and c!=d\"\n      ],\n      \"fail\": [\n        \"all x. all y. all a. all b. all c. all d. (W(x,y) and P(x,a) and P(y,b) and Dmd(x,c) and Dmd(y,d) -> (a!=b or c=d))\"\n      ]\n    }\n  },\n  \"evidence\": \"In the n=2 model the hold formula is true: take x=0,y=1,a=b=0,c=0,d=1. The fail formula is false for that same tuple, so universal demonstrated absence fails. The record also has selected non-obstruction tuples, e.g. a=b=0,c=d=0. Thus 'both clauses hold' holds only when the 0-clause is read existentially as 'some selected non-obstruction tuple exists', not when 0 means 'demonstrated absence of obstruction', which is the universal negation required by the stated terms. If p and d are instead lifted to functions D\u2192P(V), the same two-point record has P(0)=P(1)=Dmd(0)=Dmd(1)={0,1}; Step 10's sigma is then single-valued and returns 0, not 1. The two readings have no shared middle term: one compares sets, the other quantifies over an unrecorded selection tuple. Step 11 therefore changes the acceptance rule and loses the selection witness; it is not a countermodel to Step 10 as stated.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Is 'no obstruction' the universal negation of a witnessed obstruction, or a separate positive non-obstruction witness; if the latter, give its typed tuple and prove that retaining it does not weaken the original demand?\",\n  \"statement\": \"Step 11's two-point record does not refute Step 10's three-valued sigma. It becomes a supposed countermodel only by changing 0 from 'demonstrated absence over all selections' to 'there exists a non-obstruction selection'; under set-valued functions it yields sigma=0, and under witness semantics it yields a witnessed obstruction while universal absence is false. The minimal repair for relation-valued p,d is to make the selection tuple part of W, not to assign both 0 and 1 to one witness-free pair. Ternary status {witnessed obstruction, demonstrated absence, unavailable witness} suffices for that typed input; a fourth value is forced only if a positive non-obstruction witness is also retained as a primitive observation.\"\n}",
+    "response_sha256": "d361c41838b8a66e4801f735fba89e14cfb88c3b0465faa6126304b9f1b53328",
+    "sha256": "d612a7c5d23453331c6538d5b97194a4d6d25c95198f5ca6d46db2ee4cd6b71e",
+    "status": "answered",
+    "type": "settle",
+    "verification": {
+      "counterexample": true,
+      "detail": "all formulas as stated",
+      "pass": true,
+      "scope": "this structure, n=2",
+      "status": "checked"
+    }
+  }
+}

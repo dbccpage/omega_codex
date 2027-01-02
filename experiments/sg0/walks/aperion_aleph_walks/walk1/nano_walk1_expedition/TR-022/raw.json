@@ -1,0 +1,221 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"assumptions\": [\n    \"report p and demand d over a comparison domain, with obstruction witnessed by a pair (x,y) such that p(x)=p(y) and d(x)!=d(y)\",\n    \"extension step Ext between finite report states, equipped with a finite lexicographic rank that decreases on Ext\",\n    \"bounded extension capacity represented by Full, with no Ext-successor of a Full state\",\n    \"finite branching and a finite state domain in the countermodel\",\n    \"removed_witness is an event report, not proved_absent\",\n    \"proved_absent is global: no pair (x,y) with p(x)=p(y) and d(x)!=d(y) remains\",\n    \"R1 remove obstruction; R2 otherwise build\",\n    \"a missing-image value y_B and a map sigma from B minus range(p) to C are required for total construction under R2\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 4,\n      \"const\": {\n        \"s0\": 0,\n        \"s1\": 1\n      },\n      \"pred\": {\n        \"Start\": [0],\n        \"Obstructed\": [0, 1],\n        \"Full\": [1],\n        \"Built\": []\n      },\n      \"rel\": {\n        \"Ext\": [[0, 1]]\n      },\n      \"hold\": [\n        \"s0 != s1\",\n        \"Start(s0)\",\n        \"Ext(s0,s1)\",\n        \"Obstructed(s0)\",\n        \"Obstructed(s1)\",\n        \"Full(s1)\",\n        \"all x. all y. not (Full(x) and Ext(x,y))\",\n        \"all x. not Ext(x,x)\",\n        \"all x. all y. not (Ext(x,y) and Ext(y,x))\",\n        \"all x. all y. all z. not (Ext(x,y) and Ext(y,z) and Ext(z,x))\",\n        \"all x. all y. all z. all w. not (Ext(x,y) and Ext(y,z) and Ext(z,w) and Ext(w,x))\",\n        \"all x. not Built(x)\"\n      ],\n      \"fail\": [\n        \"ex x. Built(x)\",\n        \"ex x. (Ext(s0,x) and not Obstructed(x))\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: the n=4 model has exactly one extension s0->s1; s0 is Start and Obstructed, s1 is Full and still Obstructed, Built is empty, Ext has no cycle, and s0 has no obstruction-free extension. Mathematical inference: finite acyclicity supplies a decreasing finite rank, so lex termination holds, but it proves only that every maximal Ext-chain ends at a non-extendable state. Here the chain ends because capacity is Full while an obstruction remains. The removed witness, if any, is not re-identified: Lost witness is that Obstructed(s1) survives, while removed_witness does not become proved_absent. Changed demand: firing R2 on 'otherwise' would demand a global absence certificate or a construction; neither exists in the model, and no sigma carrying the missing B-values is present. Hidden rule: if the capacity bound K already bounds the number of extensions, lex termination is tautological; if only branching is bounded, termination still yields no obstruction-free endpoint. Proposed action: classify s1 as blocked, not Built and not proved_absent; retain pair-level witness accounting and require both a global no-obstruction certificate and an explicit sigma before invoking R2. Lexicographic termination therefore guarantees termination of every existing maximal chain, not success, exhaustion, absence, or constructibility.\",\n  \"kind\": \"counterexample\",\n  \"statement\": \"Under bounded extension capacity, lexicographic termination guarantees only that every valid Ext-chain is finite and ends at a non-extendable state; it does not guarantee an obstruction-free endpoint, a global proved_absent certificate, or entitlement to R2 'otherwise build'. A capacity-full state may still contain a surviving witnessed obstruction, and removed_witness remains distinct from proved_absent.\",\n  \"next_attack\": \"Which single typed primitive must carry both a global certificate that no pair (x,y) with p(x)=p(y) and d(x)!=d(y) remains and the missing-image map sigma from B minus range(p) to C, so that a capacity-full obstructed state is neither mislabeled proved_absent nor allowed to trigger R2?\"\n}",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798880770,
+    "id": "gen-1798880770-asP256j6Mec8ifArxX33",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "Ionstream",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 9384,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 8426
+      },
+      "cost": 0.00105346,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.0009384,
+        "upstream_inference_cost": 0.00105346,
+        "upstream_inference_prompt_cost": 0.00011506
+      },
+      "is_byok": false,
+      "prompt_tokens": 1046,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 10430
+    }
+  },
+  "reservation": {
+    "basin": "symbol_game",
+    "call": 22,
+    "campaign": "265422b021aefc9d64abbc4e42cb7c6bc147e78a39b6947aa07afc4c178bdbec",
+    "event": 43,
+    "hold_usd": "0.094962170000",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": "6eb310c8ed6f43edec81e42b3333b1d34b94a8cf4542cd31a036269a18026167",
+    "request": {
+      "budget_quote": {
+        "cost_usd": "0.094962170000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 5367,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "max_cost_usd": "0.10",
+      "max_output_tokens": 943718,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"[AA-022 | Rank and closure | CONSTRUCT] Derive what lexicographic termination actually guarantees under bounded extension capacity. (Source cards: RULES, TRC, SEARCH, MINIMAL, SG-ORACLE)\",\"basin\":\"symbol_game\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed JSON response for AA-022 (CONSTRUCT) respecting AuthorityEffect=None.\",\"findings\":[{\"host_check\":\"{\\\"detail\\\":\\\"malformed structure: not enough values to unpack (expected 2, got 1)\\\",\\\"status\\\":\\\"refused\\\"}\",\"next_attack\":\"Which primitive records both the codomain-capacity invariant and the provenance of y_B so that a single removed_witness is never promoted to proved_absent, while the one-obstructio\",\"statement\":\"Scope: finite fixed-B profiles with a report p, a fixed demand d, a witnessed obstruction w, and a missing-image point y_B. In this scope a single removed_witness result is not a certificate of proved_absent and cannot license the R2 'otherwise build' branch. The four-point/two-obstruction, three-value-B profile is the counterexample; the nearby single-obstruction case and an already proved-absent case with explicit \",\"status\":\"answered\",\"step\":20},{\"host_check\":\"{\\\"counterexample\\\":true,\\\"detail\\\":\\\"all formulas as stated\\\",\\\"pass\\\":true,\\\"scope\\\":\\\"this structure, n=7\\\",\\\"status\\\":\\\"checked\\\"}\",\"next_attack\":\"Which primitive carries, as one typed object, both (a) the global certificate that no pair x,y\\u2208X under the fixed B and d remains obstructed and (b) the map \\u03c3:B\\\\range(p)\\u2192C, while ke\",\"statement\":\"R1 and R2 as stated are not an exhaustive two-primitive basis for 'remove obstruction; otherwise build': removed_witness is not equivalent to proved_absent, and a total factor under R2 additionally requires a \\u03c3 carrying missing B-values; in a fixed-X/B profile one removal can leave a surviving obstruction, so firing R2 on the second 'otherwise' either changes the obligation or imports an unstated exhaustion/absence p\",\"status\":\"answered\",\"step\":21}],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?\",\"repetition_warning\":null,\"role\":\"Hella and Koroviev: examine the wire, protected readout, and exact witness.\",\"step\":22,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "0d3f89bf7303e545f3c92f29b9dc17eac75e28ba4579ad22b307d2b40641c012",
+    "sha256": "f58126f64cf094cb8867c5d6389d3d959b9acbf93b235844a95a478b004a4b7f",
+    "step": 22,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 22,
+    "cost_usd": "0.00105346",
+    "event": 44,
+    "input_tokens": 1046,
+    "output_tokens": 9384,
+    "parent": "f58126f64cf094cb8867c5d6389d3d959b9acbf93b235844a95a478b004a4b7f",
+    "proposal": {
+      "assumptions": [
+        "report p and demand d over a comparison domain, with obstruction witnessed by a pair (x,y) such that p(x)=p(y) and d(x)!=d(y)",
+        "extension step Ext between finite report states, equipped with a finite lexicographic rank that decreases on Ext",
+        "bounded extension capacity represented by Full, with no Ext-successor of a Full state",
+        "finite branching and a finite state domain in the countermodel",
+        "removed_witness is an event report, not proved_absent",
+        "proved_absent is global: no pair (x,y) with p(x)=p(y) and d(x)!=d(y) remains",
+        "R1 remove obstruction; R2 otherwise build",
+        "a missing-image value y_B and a map sigma from B minus range(p) to C are required for total construction under R2"
+      ],
+      "check": {
+        "kind": "fin",
+        "payload": {
+          "const": {
+            "s0": 0,
+            "s1": 1
+          },
+          "fail": [
+            "ex x. Built(x)",
+            "ex x. (Ext(s0,x) and not Obstructed(x))"
+          ],
+          "hold": [
+            "s0 != s1",
+            "Start(s0)",
+            "Ext(s0,s1)",
+            "Obstructed(s0)",
+            "Obstructed(s1)",
+            "Full(s1)",
+            "all x. all y. not (Full(x) and Ext(x,y))",
+            "all x. not Ext(x,x)",
+            "all x. all y. not (Ext(x,y) and Ext(y,x))",
+            "all x. all y. all z. not (Ext(x,y) and Ext(y,z) and Ext(z,x))",
+            "all x. all y. all z. all w. not (Ext(x,y) and Ext(y,z) and Ext(z,w) and Ext(w,x))",
+            "all x. not Built(x)"
+          ],
+          "n": 4,
+          "pred": {
+            "Built": [],
+            "Full": [
+              1
+            ],
+            "Obstructed": [
+              0,
+              1
+            ],
+            "Start": [
+              0
+            ]
+          },
+          "rel": {
+            "Ext": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "evidence": "Finite observation: the n=4 model has exactly one extension s0->s1; s0 is Start and Obstructed, s1 is Full and still Obstructed, Built is empty, Ext has no cycle, and s0 has no obstruction-free extension. Mathematical inference: finite acyclicity supplies a decreasing finite rank, so lex termination holds, but it proves only that every maximal Ext-chain ends at a non-extendable state. Here the chain ends because capacity is Full while an obstruction remains. The removed witness, if any, is not re-identified: Lost witness is that Obstructed(s1) survives, while removed_witness does not become proved_absent. Changed demand: firing R2 on 'otherwise' would demand a global absence certificate or a construction; neither exists in the model, and no sigma carrying the missing B-values is present. Hidden rule: if the capacity bound K already bounds the number of extensions, lex termination is tautological; if only branching is bounded, termination still yields no obstruction-free endpoint. Proposed action: classify s1 as blocked, not Built and not proved_absent; retain pair-level witness accounting and require both a global no-obstruction certificate and an explicit sigma before invoking R2. Lexicographic termination therefore guarantees termination of every existing maximal chain, not success, exhaustion, absence, or constructibility.",
+      "kind": "counterexample",
+      "next_attack": "Which single typed primitive must carry both a global certificate that no pair (x,y) with p(x)=p(y) and d(x)!=d(y) remains and the missing-image map sigma from B minus range(p) to C, so that a capacity-full obstructed state is neither mislabeled proved_absent nor allowed to trigger R2?",
+      "statement": "Under bounded extension capacity, lexicographic termination guarantees only that every valid Ext-chain is finite and ends at a non-extendable state; it does not guarantee an obstruction-free endpoint, a global proved_absent certificate, or entitlement to R2 'otherwise build'. A capacity-full state may still contain a surviving witnessed obstruction, and removed_witness remains distinct from proved_absent."
+    },
+    "provider_receipt": {
+      "latency_s": 35.015000000130385,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"assumptions\": [\n    \"report p and demand d over a comparison domain, with obstruction witnessed by a pair (x,y) such that p(x)=p(y) and d(x)!=d(y)\",\n    \"extension step Ext between finite report states, equipped with a finite lexicographic rank that decreases on Ext\",\n    \"bounded extension capacity represented by Full, with no Ext-successor of a Full state\",\n    \"finite branching and a finite state domain in the countermodel\",\n    \"removed_witness is an event report, not proved_absent\",\n    \"proved_absent is global: no pair (x,y) with p(x)=p(y) and d(x)!=d(y) remains\",\n    \"R1 remove obstruction; R2 otherwise build\",\n    \"a missing-image value y_B and a map sigma from B minus range(p) to C are required for total construction under R2\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 4,\n      \"const\": {\n        \"s0\": 0,\n        \"s1\": 1\n      },\n      \"pred\": {\n        \"Start\": [0],\n        \"Obstructed\": [0, 1],\n        \"Full\": [1],\n        \"Built\": []\n      },\n      \"rel\": {\n        \"Ext\": [[0, 1]]\n      },\n      \"hold\": [\n        \"s0 != s1\",\n        \"Start(s0)\",\n        \"Ext(s0,s1)\",\n        \"Obstructed(s0)\",\n        \"Obstructed(s1)\",\n        \"Full(s1)\",\n        \"all x. all y. not (Full(x) and Ext(x,y))\",\n        \"all x. not Ext(x,x)\",\n        \"all x. all y. not (Ext(x,y) and Ext(y,x))\",\n        \"all x. all y. all z. not (Ext(x,y) and Ext(y,z) and Ext(z,x))\",\n        \"all x. all y. all z. all w. not (Ext(x,y) and Ext(y,z) and Ext(z,w) and Ext(w,x))\",\n        \"all x. not Built(x)\"\n      ],\n      \"fail\": [\n        \"ex x. Built(x)\",\n        \"ex x. (Ext(s0,x) and not Obstructed(x))\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: the n=4 model has exactly one extension s0->s1; s0 is Start and Obstructed, s1 is Full and still Obstructed, Built is empty, Ext has no cycle, and s0 has no obstruction-free extension. Mathematical inference: finite acyclicity supplies a decreasing finite rank, so lex termination holds, but it proves only that every maximal Ext-chain ends at a non-extendable state. Here the chain ends because capacity is Full while an obstruction remains. The removed witness, if any, is not re-identified: Lost witness is that Obstructed(s1) survives, while removed_witness does not become proved_absent. Changed demand: firing R2 on 'otherwise' would demand a global absence certificate or a construction; neither exists in the model, and no sigma carrying the missing B-values is present. Hidden rule: if the capacity bound K already bounds the number of extensions, lex termination is tautological; if only branching is bounded, termination still yields no obstruction-free endpoint. Proposed action: classify s1 as blocked, not Built and not proved_absent; retain pair-level witness accounting and require both a global no-obstruction certificate and an explicit sigma before invoking R2. Lexicographic termination therefore guarantees termination of every existing maximal chain, not success, exhaustion, absence, or constructibility.\",\n  \"kind\": \"counterexample\",\n  \"statement\": \"Under bounded extension capacity, lexicographic termination guarantees only that every valid Ext-chain is finite and ends at a non-extendable state; it does not guarantee an obstruction-free endpoint, a global proved_absent certificate, or entitlement to R2 'otherwise build'. A capacity-full state may still contain a surviving witnessed obstruction, and removed_witness remains distinct from proved_absent.\",\n  \"next_attack\": \"Which single typed primitive must carry both a global certificate that no pair (x,y) with p(x)=p(y) and d(x)!=d(y) remains and the missing-image map sigma from B minus range(p) to C, so that a capacity-full obstructed state is neither mislabeled proved_absent nor allowed to trigger R2?\"\n}",
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798880770,
+        "id": "gen-1798880770-asP256j6Mec8ifArxX33",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "Ionstream",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 9384,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 8426
+          },
+          "cost": 0.00105346,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0009384,
+            "upstream_inference_cost": 0.00105346,
+            "upstream_inference_prompt_cost": 0.00011506
+          },
+          "is_byok": false,
+          "prompt_tokens": 1046,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 10430
+        }
+      }
+    },
+    "response": "{\n  \"assumptions\": [\n    \"report p and demand d over a comparison domain, with obstruction witnessed by a pair (x,y) such that p(x)=p(y) and d(x)!=d(y)\",\n    \"extension step Ext between finite report states, equipped with a finite lexicographic rank that decreases on Ext\",\n    \"bounded extension capacity represented by Full, with no Ext-successor of a Full state\",\n    \"finite branching and a finite state domain in the countermodel\",\n    \"removed_witness is an event report, not proved_absent\",\n    \"proved_absent is global: no pair (x,y) with p(x)=p(y) and d(x)!=d(y) remains\",\n    \"R1 remove obstruction; R2 otherwise build\",\n    \"a missing-image value y_B and a map sigma from B minus range(p) to C are required for total construction under R2\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 4,\n      \"const\": {\n        \"s0\": 0,\n        \"s1\": 1\n      },\n      \"pred\": {\n        \"Start\": [0],\n        \"Obstructed\": [0, 1],\n        \"Full\": [1],\n        \"Built\": []\n      },\n      \"rel\": {\n        \"Ext\": [[0, 1]]\n      },\n      \"hold\": [\n        \"s0 != s1\",\n        \"Start(s0)\",\n        \"Ext(s0,s1)\",\n        \"Obstructed(s0)\",\n        \"Obstructed(s1)\",\n        \"Full(s1)\",\n        \"all x. all y. not (Full(x) and Ext(x,y))\",\n        \"all x. not Ext(x,x)\",\n        \"all x. all y. not (Ext(x,y) and Ext(y,x))\",\n        \"all x. all y. all z. not (Ext(x,y) and Ext(y,z) and Ext(z,x))\",\n        \"all x. all y. all z. all w. not (Ext(x,y) and Ext(y,z) and Ext(z,w) and Ext(w,x))\",\n        \"all x. not Built(x)\"\n      ],\n      \"fail\": [\n        \"ex x. Built(x)\",\n        \"ex x. (Ext(s0,x) and not Obstructed(x))\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: the n=4 model has exactly one extension s0->s1; s0 is Start and Obstructed, s1 is Full and still Obstructed, Built is empty, Ext has no cycle, and s0 has no obstruction-free extension. Mathematical inference: finite acyclicity supplies a decreasing finite rank, so lex termination holds, but it proves only that every maximal Ext-chain ends at a non-extendable state. Here the chain ends because capacity is Full while an obstruction remains. The removed witness, if any, is not re-identified: Lost witness is that Obstructed(s1) survives, while removed_witness does not become proved_absent. Changed demand: firing R2 on 'otherwise' would demand a global absence certificate or a construction; neither exists in the model, and no sigma carrying the missing B-values is present. Hidden rule: if the capacity bound K already bounds the number of extensions, lex termination is tautological; if only branching is bounded, termination still yields no obstruction-free endpoint. Proposed action: classify s1 as blocked, not Built and not proved_absent; retain pair-level witness accounting and require both a global no-obstruction certificate and an explicit sigma before invoking R2. Lexicographic termination therefore guarantees termination of every existing maximal chain, not success, exhaustion, absence, or constructibility.\",\n  \"kind\": \"counterexample\",\n  \"statement\": \"Under bounded extension capacity, lexicographic termination guarantees only that every valid Ext-chain is finite and ends at a non-extendable state; it does not guarantee an obstruction-free endpoint, a global proved_absent certificate, or entitlement to R2 'otherwise build'. A capacity-full state may still contain a surviving witnessed obstruction, and removed_witness remains distinct from proved_absent.\",\n  \"next_attack\": \"Which single typed primitive must carry both a global certificate that no pair (x,y) with p(x)=p(y) and d(x)!=d(y) remains and the missing-image map sigma from B minus range(p) to C, so that a capacity-full obstructed state is neither mislabeled proved_absent nor allowed to trigger R2?\"\n}",
+    "response_sha256": "cf88175ae1c553753f22817ed4d0dc435533bff1faf49247e13cb60233f8b033",
+    "sha256": "7620ddbca5a3873650eb9b99ef67628c434e51f7b4fb3394fb796f7fa62d6eaf",
+    "status": "answered",
+    "type": "settle",
+    "verification": {
+      "counterexample": true,
+      "detail": "all formulas as stated",
+      "pass": true,
+      "scope": "this structure, n=4",
+      "status": "checked"
+    }
+  }
+}

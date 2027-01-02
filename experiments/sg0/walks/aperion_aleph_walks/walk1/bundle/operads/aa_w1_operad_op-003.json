@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "97b79d63b938605456d97074820e435063d7751bcc0dff9e3000172065f4e928",
+  "prompt_file": "aa_w1_prompt_tr-003.yaml",
+  "fk_basis": "extracted from settled Nano ledger proposal",
+  "step": "AA_W1-TR-003",
+  "source": "nano_walk1.jsonl:call_003",
+  "name": "OP-003",
+  "scope": "The two-rule branch 'remove obstruction; otherwise, build structure' is not a sufficient primitive calculus: its zero-pair case merges witness unavailable with genuine no obstruction, and its otherwise-action is not status-indexed against presentation change.",
+  "evidence": "Finite observation: the rewrite table before={x:0,y:1}, after={x:0}, mapping x->x and y->x removes the x,y pair while forcing y's readout 1 onto the surviving x readout 0; this is a failed graft or lost witness, not an obstruction removal. Mathematical inference: from a zero-pair table one cannot infer 'no obstruction', because the no-carrier/no-evaluator case also has zero witnessed pairs and is observationally identical on this finite table. Proposed action: 'otherwise, build structure' therefore consumes a nonprimitive disjunction of 'audited absence' and 'witness unavailable' and can hide case removal or demand change as construction. Missing bridge: an explicit status-indexed move from available pair, audited absence, and unavailable witness to different continuations, retaining X,p,d,x,y and the exact map. The highest target now reachable is a repair with status and audit records, not a continuation calculus.",
+  "open_obligations": "Candidate only; formalize in Lean 4 before promoting."
+}
