@@ -1,0 +1,74 @@
+# 003 — Research and Implementation Backlog for Omega Engine V0
+
+**Status:** Prioritized V0 Handoff Backlog (`atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md`)  
+**AuthorityEffect:** `None` (`certified_implies_authorized: false`)  
+**Target Codebases:** [`src/omega_engine_v0`](../../../src/omega_engine_v0), [`src/omega_engine_v0_runtime`](../../../src/omega_engine_v0_runtime), [`fm/lean/OmegaEngine/Moscow/Woland`](../../../fm/lean/OmegaEngine/Moscow/Woland/README.md)
+
+> **Boundary Summary (Claim Hygiene):**
+> 1. *What this supports:* Concrete prioritization (`P0`–`P3`) separating already-implemented V0 modules from missing solver bridges, coalition routing, Aleph IR reuse, and open mathematical questions.
+> 2. *What it does not support:* That completing P0–P3 items produces autonomous mathematical discovery or bypasses human sign-off gates (`AuthorityEffect: None`).
+> 3. *Narrowest defensible claim:* Several high-value capabilities recovered from historical Woland already exist in sibling runtime crates (`omega_solvers`, `omega_functional`) or legacy Python (`checked_ddc_reuse.py`), leaving bounded wiring and experimental validation rather than greenfield reimplementation.
+> 4. *Next test needed:* Execute P0-1 (`omega_solvers` wiring into `_v0::app::forge`) and P0-2 (dual-certificate family elimination) on one reproducible SG0 basin fixture.
+
+---
+
+## Baseline: Already Implemented in V0 (Do Not Reimplement)
+
+Before scheduling new work, note that the following core capabilities already live in `src/omega_engine_v0` (zero external runtime bloat):
+
+| Capability | Existing Owner (`src/omega_engine_v0` / Runtime) | Status |
+|---|---|---|
+| 22-seat roster, Forge order, per-turn route provenance | `src/domain/retinue.rs`, `src/domain/roster.rs` | `IMPLEMENTED` |
+| 6-stage White Barn pipeline (`entryway -> forge -> sieve -> gardens -> immune -> narrative`) | `src/app/{barn,entryway,forge,sieve,gardens,immune,narrative,controller}.rs` | `IMPLEMENTED` |
+| 64-combo gate grid (`RN-015`), blind opposition, ResultExposure (`RN-014`) | `src/domain/{gate,opposition,verification}.rs` | `IMPLEMENTED` |
+| 3-axis pre-call budget accountant (`BudgetAccountant`) | `src/domain/budget.rs` | `IMPLEMENTED` |
+| Deterministic Rule-of-N `AntibodyLedger` + 5-rule intake + no-auto-`PROMOTED` | `src/domain/antibody.rs` | `IMPLEMENTED` |
+| Diagnostic `PromptGeometryV2` (`Measured` / `Heuristic` / `Unmeasured`) | `src/domain/prompt_geometry_v2.rs` | `IMPLEMENTED` |
+| Witnessed `RN-011..022` evaluations, `templates`, GF(2) stacked repair (`(B; P)x = (b_target+Bs; 0)`) | `src/domain/{witness,template,evaluation}.rs`, `src/experiments.rs` | `IMPLEMENTED` |
+| Standalone rational solvers & functionals (`Phi_1`, `Gamma_2`, Hodge, L1 simplicial cohomology) | `src/omega_engine_v0_runtime/crates/{omega_solvers,omega_functional}` | `IMPLEMENTED` (unwired from `_v0`) |
+
+---
+
+## P0 — Essential Capabilities for Omega Engine V0
+
+| ID | Capability & Rationale | Existing Implementation Owners & Dependencies | Acceptance Criteria | Evidence / Verification Obligation |
+|---|---|---|---|---|
+| **P0-1** | **Wire `omega_solvers` and `omega_functional` into Forge & Sieve.** Currently `_v0::app::forge` + `experiments.rs` only use `GF(2)` linear systems and lack rational `(Phi_1, Gamma_2)` obstruction checks and Hodge decompositions that already exist in `omega_v0_runtime/crates/`. | *Owners:* `src/omega_engine_v0/src/app/{forge,sieve}.rs`, `src/omega_engine_v0_runtime/crates/{omega_solvers,omega_functional}`. *Dep:* Explicit feature/port bridge in `app/ports.rs` keeping `_v0` core clean. | Forge candidates carrying rational cochain formulations invoke `cert_hodge_decomp` and `solver_lp_phi1_quotient` via `app/ports.rs`, classifying outputs strictly into `Exact`, `ClosedResidual`, or `ActiveClosureFailure`. | Targeted unit & integration tests verifying nonzero `Gamma_2` blocks `Terminalize` and exact witnesses roundtrip in `Q` with zero float fallback. |
+| **P0-2** | **Dual-Certificate Family Elimination (`PFP-06-MARGARITA`).** Stop spending LLM turns tweaking candidate parameters inside a fixed carrier when weak duality certifies `Phi_1 >= b^T y > 0`. | *Owners:* `src/omega_engine_v0/src/app/forge.rs`, `omega_solvers::solver_cohomology_simplicial_l1`, `omega_woland` PFP-06. | Before running inner repair rounds on a fixed `(d_0, w, b)` carrier, compute feasible dual `y` (`d_0^* y = 0, |y_e| <= w_e`). When `b^T y > 0`, prune the entire constant-carrier family and trigger Class `Lambda` lift (`Begemot`/`Polina`) instead of local parameter retry. | Deterministic fixture demonstrating an entire infinite parameterized candidate family rejected by one dual certificate, vs a lifted carrier passing after adding declared terms. |
+| **P0-3** | **Aleph IR Checked-Task Reuse & Residual Isolation.** Query prior checked tasks and Lean/Rust lemmas before dispatching any LLM coalition so models solve only the unresolved residual. | *Owners:* `omega_engine/alephir/ARCHITECTURE.md`, `src/alephir/`, `omega_engine_woland/infrastructure/checked_ddc_reuse.py`, `src/omega_engine_v0/src/app/entryway.rs`. | Hella (`entryway`) normalizes incoming `Terms` + canonical sub-demand digests, returns exact checked receipts for previously solved sub-demands with `0` LLM calls, and forwards only the non-empty remainder to Forge. | Exact replay test confirming bit-for-bit byte retention of `original_task_bytes`, zero token spend on matched sub-demands, and refusal if `Terms` differ. |
+| **P0-4** | **Blind & Coalition Schedule Execution in `V0` (`StageGraph`).** Replace fixed Forge iteration ordering with event-driven seat activation (`core`, `all_once_blind`, `quorum3_blind`) from `retinue_schedules.yaml`. | *Owners:* `src/omega_engine_v0/src/domain/{stage_graph,retinue}.rs`, `app/controller.rs`, `omega_engine_woland/the_master_and_margarita/retinue_schedules.yaml`. | `controller.rs` supports blind reviewer views (hiding sibling critiques until vote aggregation) and `repair_cohort: always_and_finders`, plus residual-sort routing to non-Forge seats (`Polina`, `Margarita`, `Abadonna`). | Test verifying reviewer permutation invariance under `blind`, proper isolation of `Gamma_2` disagreements, and replayable skip reasons. |
+| **P0-5** | **Six-Axis Progress Telemetry & Refinement-Basin Detector.** Prevent `Regge Walk I` stagnation (`RW-001..030`) where candidates remain valid but make zero target progress. | *Owners:* `src/omega_engine_v0/src/domain/evaluation.rs`, `app/narrative.rs`, `omega_engine/crates_rs/omega_woland` (`PFP-17-POLINA`). | Each Forge round logs `(Correctness, Novelty, Relevance/Progress, Reusability, Cost, PreservedDistinctions)` separately; N consecutive rounds with static `(Phi_1, basis_signature)` trigger `Polina` gauge-break escalation or `Abadonna` halt. | Regression replay against `RW-001..030` summary signature confirming stagnation alarm triggers within `<= K` stagnant rounds without false-flagging genuine progress. |
+
+---
+
+## P1 — Important Missing Capabilities
+
+| ID | Capability & Rationale | Existing Implementation Owners & Dependencies | Acceptance Criteria | Evidence / Verification Obligation |
+|---|---|---|---|---|
+| **P1-1** | **Unify 22-Primary / 10-Intergate / 3-Empirical Predicates onto `V0` Runtime.** Currently `omega_engine/crates_rs/omega_woland` and `V0`'s 64-combo `domain/gate.rs` live in separate Rust crates. | *Owners:* `omega_engine/crates_rs/omega_woland`, `src/omega_engine_v0/src/domain/gate.rs`, `omega_engine_woland/the_master_and_margarita/gates/gate_register.yaml`. | Shared adapter or workspace bridge exposes `PFP-01..22`, `IG-01..10`, and `EMP-001..003` diagnostics cleanly to `V0` controller without infecting `_v0` domain core with external SDK/network deps. | Offline predicate test suite (`test_woland_retinue_gates_e2e.py` equivalent in Rust) covering negative controls (`missing != PASS`). |
+| **P1-2** | **Checked-Occurrence Byte & Transport Guard (`Natasha` + `NativeGateOccurrenceChecker`).** Port `InvocationSnapshot` + pre/post operand digest freezing into `V0` tool/operad boundaries. | *Owners:* `src/omega_engine_v0_runtime/crates/omega_operad_theory`, `omega_engine_woland/infrastructure/wire_contracts.py`. | Every native/operad call freezes input bytes + occurrence path before dispatch and emits `CHECKED_OCCURRENCE_REJECTED` (`NullTree`) on transport drift or negative gate witnesses. | Negative mutation tests proving byte reordering, omitted null evidence, or coercion triggers deterministic rejection. |
+| **P1-3** | **Migrate Four Blocker Files Out of `omega_engine_woland/documentation/`.** Complete legacy tree retirement by re-homing the four live test/crate-pinned files (`preregistration_sign_gauge_v1.md`, `wire_pair_contracts.v1.json`, `seat_cover_correspondence.md`, `swarm_rc_scope.json`) to canonical non-doc locations. | *Owners:* `omega_engine/crates_rs/tests/omega_woland/sign_gauge_endpoints.rs:4`, `omega_engine_woland/infrastructure/wire_contracts.py:29`, `omega_engine_woland/tests/swarm/{conftest.py,test_seat_cover_inventory.py}`, `omega_engine_woland/tests/test_seat_cover_correspondence.py`. | Relocate manifests to `omega_engine_woland/contracts/` (or crate fixture dir), update the 4 exact callers + mirrored skill links (`omega_engine_operads/skills/woland/`), then delete empty `omega_engine_woland/documentation/`. | `cargo test` for `sign_gauge_endpoints` + `pytest` for `test_wire_contracts.py`, `test_seat_cover_correspondence.py`, `test_seat_cover_inventory.py`. |
+| **P1-4** | **Retain Strict Two-Step EIS Screening with Negative Controls.** Ensure V0 `AntibodyLedger` pairs cheap structural hashing (`step 1`) with semantic/witness confirmation (`step 2`), plus lexical-trap resistance (`COPP-v2-COMPACT`). | *Owners:* `src/omega_engine_v0/src/domain/antibody.rs`, `src/omega_engine_v0/src/app/immune.rs`. | Two-step pipeline filters false positives before presenting candidates for human review; `AntibodyStatus::Promoted` remains unreachable by autonomous loops. | Negative tests against benign lexical lookalikes (`EMP002` / `COPP` controls) showing `0` false blocks and zero autonomous promotion. |
+| **P1-5** | **Macro-Lift Obligation Debt Ledger.** Enable adaptive multi-step lifts (`Section 8D`) without dropping intermediate obligations when skipping routine steps. | *Owners:* `src/omega_engine_v0/src/domain/witness.rs`, `app/forge.rs`, `omega_engine/alephir/`. | A macro-lift emits both its target result and an explicit list of intermediate proof obligations (`OutstandingDebt`); closure is refused until every item in `OutstandingDebt` is discharged or retracted. | Unit test showing macro-lift with undischarged sub-obligation returns `OPEN_RESIDUAL`, never `EXACT`. |
+
+---
+
+## P2 — Research Requiring Experiments
+
+| ID | Research Question | Owners & Experimental Vehicle | Success / Falsification Criterion |
+|---|---|---|---|
+| **P2-1** | **Schedule Efficiency Yardstick (`retinue_schedules.yaml`).** Which schedule (`core`, `all_once_blind`, `quorum3_blind`, `full_blind`) catches more genuine defects per unit token/dollar cost across fixed benchmark tasks? | `src/omega_engine_v0_runtime`, `omega_engine_woland/the_master_and_margarita/retinue_schedules.yaml`, `energy_fitness.jsonl` baseline. | Measure defect yield, false-positive rate, and herding delta (`full_blind` vs `chain`) at fixed cost cap, with `WF52`/`WF53` zero-delta negative controls included. |
+| **P2-2** | **Operadic Compression and Obstruction-Triggered Decompression.** When a repeated coalition workflow is compressed into a `TypedWolandOperad`, when does it yield real token amortization (`EMP001`) vs brittle failures requiring decompression? | `src/omega_engine_v0_runtime/crates/omega_operad_theory`, `MOSCOW_OPERADS_DETERMINATION.md`, `checked_ddc_reuse.py`. | Controlled sweep measuring `T(k) - T(k-1)` amortization and clean fallback-to-coalition rate when synthetic boundary perturbations (`Annushka`) invalidate the compressed operad. |
+| **P2-3** | **Prompt Geometry & Symbolic Packing Thresholds (`EMP001` / `EMP003` / `COPP-v2`).** Under what problem sizes and model families do symbolic representations actually reduce effective search space without inducing lexical traps (`14.30x` regression)? | `src/omega_engine_v0/src/domain/prompt_geometry_v2.rs`, `white_barn/prompt_geometry.rs`, `EMP001`–`EMP003` empirical gates. | Empirical measurement on matched prefix pairs (`1, 2, 9, 10`) with independent semantic oracle validation (`EMP002` style), reporting negative witnesses when compact forms degrade accuracy. |
+| **P2-4** | **Seat-Cover Gluing Optimal Minimal Cover Selection.** How small can an overlapping coalition cover be made before cyclic holonomy failures (`RN-018`) outweigh token savings? | `omega_solvers`, `seat_cover_correspondence.md`, `src/omega_engine_v0/src/domain/witness.rs`. | Compare tree-cover vs cyclic-cover error detection on planted global-inconsistency instances (`Berlioz` trap). |
+
+---
+
+## P3 — Long-Horizon Conjectures and Open Mathematical Obligations
+
+| ID | Mathematical Obligation / Conjecture | Related References & Explicit Scope Limits |
+|---|---|---|
+| **P3-1** | **Runtime-to-Model Seat-Cover Correspondence (`WSC-17`).** Formalize the general bridge between executed multi-agent runtime traces and abstract cohomological seat-cover gluing (`gauge_glues_iff_overlap_coboundary`). | `dag/derivations/integration/woland_seat_cover_2026-11-16/PROPOSAL.md`, `seat_cover_correspondence.md`. Currently open; runtime telemetry != formal cover. |
+| **P3-2** | **Graph-Changing Cochain BQNF & Unrestricted DPO Confluence.** Extend `ConcreteHintDPO.lean` (currently proved only for a fixed full-source environment with root identity complement) toward bounded cochain normal-form preservation under hint/operad rewrites. | `fm/lean/OmegaEngine/Moscow/Woland`, `formal_operad_contract.md`, `ANA-010-NORMAL-FORMS`. Explicit non-claim today: unrestricted DPO confluence is unproved. |
+| **P3-3** | **Serialization Interpreter Correspondence (Rust / JSON / Python).** Close the formal verification gap between Rust domain types, JSON wire contracts (`wire_contracts.py`), and Python runtime wrappers, currently checked only dynamically (`NativeModelBridge.lean` concrete cases). | `native_model_correspondence.md`, `formal_operad_contract.md`. General compiler/interpreter correspondence remains unproved. |
+| **P3-4** | **Cross-Domain Structural Transfer.** Demonstrate empirically and formally that an obstruction certificate learned in one finite domain (e.g., `GF(2)` / cochain gauge fixing) systematically shrinks candidate search in a disjoint domain (`ANA-003` Foundation §1 transfer question). | `atlas/ANA-003-WOLAND/paper_foundation.md`, `experiments/sg0/`. Transfer remains the core open research problem rather than an established capability. |
