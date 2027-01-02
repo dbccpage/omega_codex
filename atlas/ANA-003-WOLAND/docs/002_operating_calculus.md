@@ -107,3 +107,17 @@ Audit of the SG0 walks (`experiments/sg0/`, `regge_walks/`, `two_ships_walks/`, 
 - **`R2-R4` Prompt vs Host Ablation (`-0.001` vs `+0.268` LGGR delta):** Showed prompt wording adjustments contributed `-0.001` while host/solver structure drove `+0.268` gain.
 - **`EMP002` Injection Containment (`20` attacks + benign controls):** Shape validity and verbal refusal alone are insufficient; SQLite state roundtrip checks against the host oracle are required.
 - **`World-B IsolationUnavailable` & Fail-Closed Refusals:** Unavailable tools, missing sandboxes, or missing metrics (`missing != PASS`) must return explicit typed unavailability rather than fallback success.
+
+---
+
+## 6. SG0 Walk Findings (Mined from Retired `experiments/sg0/walks/` Sources)
+
+**AuthorityEffect:** `None`. Extracted from deduplicated walk records (`plan_and_results.md`, `live-{ledger,replay,run}.jsonl`, `regge_walk_expedition_i/ii`, `two_rules_walks_i`, `run_two_ships_walk.py`). Machine-readable Two Rules trace rows live in [`atlas/ANA-002-MOSCOW/universal_trace/sg0_walks_trace.jsonl`](../../ANA-002-MOSCOW/universal_trace/sg0_walks_trace.jsonl).
+
+- **Action / Guard / Preservation Triad (`TR-015`, `TR-018` — finite host-checked):** Separate (1) object-level actions (`R1` repair / `R2` construct), (2) guard status (`witnessed obstruction` / `exhaustive absence` / `unresolved` — total finite comparison under unchanged terms decides existence or absence; partial search does not), and (3) preservation contract (repairs must not silently weaken demand, carrier, coverage, or acceptance terms).
+- **Basin-Escape Confirmation (`regge_walk_expedition_i` -> `ii`):** In Expedition I, `move_class` tallied `36 ambiguous`, `24 neither`, and `0` pure escapes out of the abelian/SNF refinement basin. Expedition II explicitly separated Branch A vs Branch B against an identical ordering-sensitive demand `D` (`OP-SEPARATE`, `OP-COMPARE`, `AB-FAKE-ESCAPE`).
+- **Runner Safeguards (`run_two_ships_walk.py`, unscored scaffold — NOT executed):**
+  1. *Pre-dispatch cost gate:* Halt when `spent + (len(prompt) + MAX_TOKENS) * PRICE_PER_TOKEN_UPPER > BUDGET_USD` (`BUDGET_USD = 0.0` default).
+  2. *Subordinate `next_prompt`:* A model-suggested refinement never replaces the host's scheduled task; conflicts log as antibody instances.
+  3. *Closing audit gate:* Refuse a closing outcome (`TS-030`) unless prerequisite audit records (`TS-026`, `TS-028`) exist, parse, and contain `claims`.
+

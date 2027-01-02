@@ -378,3 +378,17 @@ useful in a system like this one. The walk in
 [operad_walk_prompt.md](operad_walk_prompt.md) is therefore labelled
 **constructed by Arlo from the Lean files**, with the speculation boundary
 marked where the arc leaves corpus evidence.
+
+---
+
+## SG0 Walk Findings (Mined from Retired `experiments/sg0/walks/` Sources)
+
+**AuthorityEffect:** `None`. Deduplicated from `regge_walk_expedition_i/ii` and `plan_and_results.md` (`TR-007`, `TR-011`, `TR-015`).
+
+- **Basin-escape operad vocabulary (`regge_walk_expedition_ii`, candidate specs — not yet formally verified):**
+  `OP-EXPLORE` (generate ordering-sensitive demand distinguishing `Q`-equivalent presentations), `OP-SEPARATE` (finite separating witness), `OP-COMPARE` (Branch A vs B on identical demand `D`), `OP-EXHAUST` (bounded modulus/column family sweep), `OP-LIFT` (licensed carrier enlargement from witnessed factor-through failure), `OP-FORGET` (record what `(Q, rho) -> Q` discards), `OP-COUNTERMODEL` (preserve alternatives to uniqueness), `OP-LOCALIZE` (elementary face presentation residual), `OP-PRESENTATION-TEST` (face subdivision keeping edge maps), `OP-RENAME-ORBIT` (bijective local renaming orbits), `OP-CONGRUENCE-QUOTIENT` (lossy quotient compatibility), `OP-MINCLOSE` / `OP-PATHCOMPARE` / `OP-OBSCOMPLETION` (weighted directed-graph closure and partial metric completion), `OP-SYNC`, `OP-TRANSITION-COMPOSE`, and `OP-CONDITION`.
+- **Two Rules composition observations (`plan_and_results.md`):**
+  - `TR-007` (**host-checked**): first rewrite and composite both lost a protected readout while the second preserved it — illustrates that testing composition requires *both* component operations to be individually lawful first.
+  - `TR-011` (**host-checked**): four-point relation satisfied supplied formulas while falsifying one; broader repair-commutation requires aligned terms.
+  - `TR-015` (**host-checked**): total fixed-domain tables already decide witness existence on a finite example; operadic claims of minimality or necessity require a competing non-operadic control.
+
