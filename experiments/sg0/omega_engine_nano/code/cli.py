@@ -19,7 +19,7 @@ def _campaign_id(plan_path: Path, config: RunConfig, metadata: dict) -> str:
     payload = [
         plan_path.read_text(encoding="utf-8"),
         metadata.get("schema"),
-        vars(config),
+        {key: value for key, value in vars(config).items() if key != "carried_cost_usd"},
     ]
     return sha256_text(canonical(payload))
 

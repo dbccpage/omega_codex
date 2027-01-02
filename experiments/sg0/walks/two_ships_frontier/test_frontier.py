@@ -34,6 +34,20 @@ class FrontierTests(unittest.TestCase):
             self.assertEqual(reservation["request"]["scheduled_step"], 1)
             self.assertEqual(settlement["verification"]["status"], "checked")
 
+    def test_carried_cost_counts_before_any_new_dispatch(self):
+        with tempfile.TemporaryDirectory() as folder:
+            ledger = Path(folder) / "walk.jsonl"
+            provider = OpenRouterProvider("model/alias", api_key="fixture", rates=("1", "1"))
+            config = RunConfig("Test", max_total_cost_usd="1.50", max_call_cost_usd="0.25",
+                               carried_cost_usd="1.499", max_tokens_per_call=1000)
+            fields = {"system": "Instructions.", "prompt": "Question."}
+            step = Step(1, Basin.SYMBOL_GAME, "Construct.", "Return a record.")
+            with patch("urllib.request.urlopen") as urlopen:
+                with self.assertRaisesRegex(ValueError, "run cost budget"):
+                    NanoEngine(provider, ledger, config).call(step, request_fields=fields)
+                urlopen.assert_not_called()
+            self.assertEqual(replay(ledger), [])
+
     def test_price_guard_and_truncated_settlement(self):
         fields = {"system": "Instructions.", "prompt": "Question."}
         step = Step(1, Basin.SYMBOL_GAME, "Construct.", "Return a record.")
