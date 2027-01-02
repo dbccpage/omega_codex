@@ -16,16 +16,16 @@ thiserror = "2"
 
 [[test]]
 name = "cartesian_words"
-path = "../../../../omega_engine/crates_rs/tests/omega_combinatorics/cartesian_words.rs"
+path = "tests/cartesian_words.rs"
 
 [[test]]
 name = "color_constraints"
-path = "../../../../omega_engine/crates_rs/tests/omega_combinatorics/color_constraints.rs"
+path = "tests/color_constraints.rs"
 
 [[test]]
 name = "enumeration"
-path = "../../../../omega_engine/crates_rs/tests/omega_combinatorics/enumeration.rs"
+path = "tests/enumeration.rs"
 
 [[test]]
 name = "partitions"
-path = "../../../../omega_engine/crates_rs/tests/omega_combinatorics/partitions.rs"
+path = "tests/partitions.rs"

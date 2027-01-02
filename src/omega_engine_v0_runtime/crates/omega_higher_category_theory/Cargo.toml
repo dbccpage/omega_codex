@@ -10,9 +10,9 @@ license.workspace = true
 path = "src/lib.rs"
 
 [dependencies]
-constants = { path = "../../../../omega_engine/crates_rs/constants" }
+constants = { path = "../constants" }
 omega_category_theory = { path = "../omega_category_theory" }
-omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
+omega_kernel = { path = "../omega_kernel" }
 serde = { version = "1.0", features = ["derive"] }
 thiserror = "2"
 sha2 = "0.10"
@@ -27,76 +27,76 @@ omega_number_theory = { path = "../omega_number_theory" }
 
 [[test]]
 name = "adversarial_challenge_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/adversarial_challenge_tests.rs"
+path = "tests/adversarial_challenge_tests.rs"
 
 [[test]]
 name = "adversarial_stress_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/adversarial_stress_tests.rs"
+path = "tests/adversarial_stress_tests.rs"
 
 [[test]]
 name = "bicategory_coherence_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/bicategory_coherence_tests.rs"
+path = "tests/bicategory_coherence_tests.rs"
 
 [[test]]
 name = "boundary_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/boundary_tests.rs"
+path = "tests/boundary_tests.rs"
 
 [[test]]
 name = "dendroidal_set_mutation_kill_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/dendroidal_set_mutation_kill_tests.rs"
+path = "tests/dendroidal_set_mutation_kill_tests.rs"
 
 [[test]]
 name = "dendroidal_set_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/dendroidal_set_tests.rs"
+path = "tests/dendroidal_set_tests.rs"
 
 [[test]]
 name = "dg_and_derived_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/dg_and_derived_tests.rs"
+path = "tests/dg_and_derived_tests.rs"
 
 [[test]]
 name = "double_category_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/double_category_tests.rs"
+path = "tests/double_category_tests.rs"
 
 [[test]]
 name = "enriched_category_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/enriched_category_tests.rs"
+path = "tests/enriched_category_tests.rs"
 
 [[test]]
 name = "interchange_proptests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/interchange_proptests.rs"
+path = "tests/interchange_proptests.rs"
 
 [[test]]
 name = "mutation_kill_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/mutation_kill_tests.rs"
+path = "tests/mutation_kill_tests.rs"
 
 [[test]]
 name = "operadic_nerve_mutation_kill_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/operadic_nerve_mutation_kill_tests.rs"
+path = "tests/operadic_nerve_mutation_kill_tests.rs"
 
 [[test]]
 name = "operadic_nerve_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/operadic_nerve_tests.rs"
+path = "tests/operadic_nerve_tests.rs"
 
 [[test]]
 name = "phase2_mutation_kill_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/phase2_mutation_kill_tests.rs"
+path = "tests/phase2_mutation_kill_tests.rs"
 
 [[test]]
 name = "phase3_hct_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/phase3_hct_tests.rs"
+path = "tests/phase3_hct_tests.rs"
 
 [[test]]
 name = "phase3_mutation_kill_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/phase3_mutation_kill_tests.rs"
+path = "tests/phase3_mutation_kill_tests.rs"
 
 [[test]]
 name = "soviet_allocation_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/soviet_allocation_tests.rs"
+path = "tests/soviet_allocation_tests.rs"
 
 [[test]]
 name = "test_higher_cell_projector"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/test_higher_cell_projector.rs"
+path = "tests/test_higher_cell_projector.rs"
 
 [[test]]
 name = "triangulated_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_higher_category_theory/triangulated_tests.rs"
+path = "tests/triangulated_tests.rs"
