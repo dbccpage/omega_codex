@@ -9,7 +9,7 @@ workspace = ".."
 [dependencies]
 omega_wdp = { path = "../omega_wdp" }
 omega_homology = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homology" }
-omega_operad_theory = { path = "../omega_operad_theory" }
+omega_operad_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_operad_theory" }
 
 num-bigint = { version = "0.4", features = ["serde"] }
 
