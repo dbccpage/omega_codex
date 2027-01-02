@@ -21,7 +21,7 @@ from omega_engine_research_papers.use_cases.paper_review import checklist
 REPO_ROOT = Path(__file__).resolve().parents[3]
 YAML_PATH = (
     REPO_ROOT
-    / "omega_engine_research_papers"
+    / "papers"
     / "use_cases"
     / "paper_review"
     / "republication_checklist.yaml"

@@ -46,7 +46,7 @@ def run_stage_0(paper_dir: pathlib.Path, monograph: pathlib.Path) -> StageResult
 
     # 3. Run paper_preflight.py if monograph exists
     if monograph.exists():
-        preflight_script = repo_root / "omega_engine_research_papers" / "use_cases" / "paper_iteration" / "paper_preflight.py"
+        preflight_script = repo_root / "papers" / "use_cases" / "paper_iteration" / "paper_preflight.py"
         if not preflight_script.exists():
             preflight_script = repo_root / "omega_engine_operations" / "use_cases" / "paper_iteration" / "paper_preflight.py"
         if preflight_script.exists():

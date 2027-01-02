@@ -5,7 +5,7 @@ from pathlib import Path
 import yaml
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
-GATE_TRUTH_PATH = REPO_ROOT / "omega_engine_research_papers" / "domain" / "models" / "paper_iteration" / "gate_truth.yaml"
+GATE_TRUTH_PATH = REPO_ROOT / "papers" / "domain" / "models" / "paper_iteration" / "gate_truth.yaml"
 
 def test_gate_truth_yaml_exists_and_valid():
     """Verify that gate_truth.yaml exists and parses as valid YAML."""

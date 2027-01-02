@@ -14,7 +14,7 @@
         "P.core"
       ],
       "source_paths": [
-        "omega_engine_research_papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md"
+        "papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md"
       ],
       "review_scope": "Composition metadata",
       "unreviewed_scope": []
@@ -27,7 +27,7 @@
       ],
       "child_ids": [],
       "source_paths": [
-        "omega_engine_research_papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md"
+        "papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md"
       ],
       "review_scope": "Conditional implication",
       "unreviewed_scope": []
@@ -35,7 +35,7 @@
   ],
   "sources": [
     {
-      "path": "omega_engine_research_papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md",
+      "path": "papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md",
       "sha256": "51bee47e48f2b4a72a8e8c19d8f295f85d87caf1de78adb9cd2a3b18a0692bad"
     }
   ],
@@ -50,7 +50,7 @@
       "scope": "Written conditional implication only",
       "evidence_grade": "written_argument",
       "source_paths": [
-        "omega_engine_research_papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md"
+        "papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md"
       ],
       "dependency_ids": []
     }
@@ -67,7 +67,7 @@
       "snapshot_sha256": "a0aedcf0129618d26d61a72336f336ef0e4735f79f2d08ace175020873174bf7",
       "artifacts": [
         {
-          "path": "omega_engine_research_papers/use_cases/paper_review/fixtures/adversarial_loop/argument.md",
+          "path": "papers/use_cases/paper_review/fixtures/adversarial_loop/argument.md",
           "sha256": "47015b0d5ecf4f03c7ed9b7aa040199aa8cdb174ff5a8f10afbba98b0b21abab"
         }
       ],

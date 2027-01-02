@@ -20,7 +20,7 @@ import yaml
 REPO_ROOT = Path(__file__).resolve().parents[3]
 CLAIM_MAP = (
     REPO_ROOT
-    / "omega_engine_research_papers/infrastructure/workbench/reference_sources"
+    / "papers/infrastructure/workbench/reference_sources"
     / "discrete_deformation_calculus_package/docs/claim_code_map.yaml"
 )
 CRATE_SRC = REPO_ROOT / "omega_engine" / "crates_rs" / "omega_wdp" / "src" / "ddc"

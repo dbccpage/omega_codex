@@ -52,7 +52,7 @@ def _configure_console_utf8() -> None:
 def main() -> None:
     _configure_console_utf8()
     parser = argparse.ArgumentParser(
-        prog="omega_engine_research_papers",
+        prog="papers",
         description="Omega Engine Research Papers Swarm CLI (AuthorityEffect: None)",
     )
     subparsers = parser.add_subparsers(dest="subcommand", required=True)

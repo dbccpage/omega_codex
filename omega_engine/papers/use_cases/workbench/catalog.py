@@ -23,7 +23,7 @@ from omega_engine_research_papers.infrastructure.workbench.paper_inventory impor
 from omega_engine_research_papers.infrastructure.workbench.repository_root import locate_repository_root
 
 REFERENCE_SOURCES = Path(
-    "omega_engine_research_papers/infrastructure/workbench/reference_sources"
+    "papers/infrastructure/workbench/reference_sources"
 )
 PRIME_ALGOS_RELATIVE_PATH = REFERENCE_SOURCES / "prime_algorithm_package"
 DDC_RELATIVE_PATH = REFERENCE_SOURCES / "discrete_deformation_calculus_package"

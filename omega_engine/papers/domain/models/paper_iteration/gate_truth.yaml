@@ -19,6 +19,15 @@
 # silently -- that is the point of it.
 #
 # Verified: 2026-07-22.
+#
+# Amended 2027-01-02 (papers rename pass): the omega_engine_operations gate
+# paths below were repointed from the defunct omega_engine/omega_engine_operations/
+# prefix to the gates' current locations under omega_engine_operations/, the
+# papers gate entry now names omega_engine/papers/controllers/, and the
+# discovery glob recurses into operations subfolders. Dated notes and
+# measurements inside the entries are unchanged. Two note references under
+# omega_engine_operations/references/ name files no longer in the repository
+# and are left as written; they are listed as severed in the crosswalk.
 
 schema_version: anomalon.gate-truth.v1
 authority_effect: None   # this table records; it enforces nothing by itself
@@ -26,7 +35,7 @@ authority_effect: None   # this table records; it enforces nothing by itself
 discovery_globs:
   - ".github/workflows/*.yml"
   - ".githooks/*"
-  - "omega_engine/omega_engine_operations/*_gate.*"
+  - "omega_engine_operations/**/*_gate.*"
 
 repository_facts:
   - id: actions-disabled
@@ -165,21 +174,21 @@ surfaces:
       the .githooks/* glob, and an unlisted surface must never be silently ignored.
 
   # ---- gate scripts: reached only through the hooks above ----------------------
-  - path: omega_engine/omega_engine_operations/packet_gate.py
+  - path: omega_engine_operations/domain/cicd/packet_gate.py
     kind: gate-script
     status: local-only
     invoked_by: ".githooks/commit-msg"
     enforces: "staged packet update OR a Packet-Ref: trailer for packet-governed paths"
     note: "Matches the trailer as a string; it does not verify the packet exists."
-  - path: omega_engine/omega_engine_operations/v1_contract_gate.ps1
+  - path: omega_engine_operations/infrastructure/git_hooks/v1_contract_gate.ps1
     kind: gate-script
     status: local-only
-    invoked_by: "omega_engine_operations/use_cases/cicd/local_ci.py (preferred), itself invoked by .githooks/pre-push"
+    invoked_by: "omega_engine_operations/entrypoints/local_ci.py (preferred), itself invoked by .githooks/pre-push"
     enforces: "every omega.contract.v1 YAML loads and validates"
-  - path: omega_engine/omega_engine_operations/v1_contract_gate.sh
+  - path: omega_engine_operations/infrastructure/git_hooks/v1_contract_gate.sh
     kind: gate-script
     status: local-only
-    invoked_by: "omega_engine_operations/use_cases/cicd/local_ci.py, ONLY as fallback when pwsh is unavailable"
+    invoked_by: "omega_engine_operations/entrypoints/local_ci.py, ONLY as fallback when pwsh is unavailable"
     enforces: "same corpus check as the .ps1"
     note: >-
       Running the .sh by hand can exit 0 while the hook fails, because the hook
@@ -189,7 +198,7 @@ surfaces:
       and re-added only four. While it was absent, local_ci.py's fallback branch
       set code = 0 and reported "v1 contract gate: PASS" on every POSIX host --
       a gate reporting green having validated nothing. That branch now SKIPs.
-  - path: omega_engine/omega_engine_operations/receipt_truth_gate.py
+  - path: omega_engine_operations/use_cases/cicd/receipt_truth_gate.py
     kind: gate-script
     status: local-only
     invoked_by: "a human. NOT yet wired into local_ci.py -- see the note."
@@ -203,13 +212,13 @@ surfaces:
       (dda_d2_import_ledger_20260802 and dda_d5_witness_extractor_20260802 both
       cite lake target ProofPacketDDACarrier, absent from the lakefile). Wiring
       a gate that fails on landing trains people to bypass it. Queued as item 3
-      in .agents/skills/ooutwire/recommended_skills_to_build.md, blocked on those
+      in omega_engine/moscow/operads/skills/ooutwire/recommended_skills_to_build.md, blocked on those
       two being fixed or explicitly allowlisted.
       STATED LIMIT: it cannot check whether a green build proves the claim it is
       cited for. PaperGT006 builds clean and its own header disclaims mechanized
       authority; only a human reader caught that. See
       omega_engine/omega_engine_operations/references/adversarial_receipt_audit.md.
-  - path: omega_engine/omega_engine_operations/lean_target_resolution_gate.py
+  - path: omega_engine/papers/controllers/lean_target_resolution_gate.py
     kind: gate-script
     status: local-only
     invoked_by: "a human. NOT yet wired into local_ci.py -- see the note."
@@ -240,10 +249,10 @@ surfaces:
       the 63 unbuildable targets was REVERTED because completing it would have
       activated this collision, trading 3 honest reds for 3 dishonest greens:
       see omega_engine/omega_engine_operations/references/lean_target_repair_findings.md.
-  - path: omega_engine/omega_engine_operations/test_receipt_truth_gate.py
+  - path: omega_engine_operations/tests/cicd/test_receipt_truth_gate.py
     kind: gate-test
     status: local-only
-    invoked_by: "a human: cd omega_engine/omega_engine_operations && python -m pytest test_receipt_truth_gate.py -q"
+    invoked_by: "a human: cd omega_engine_operations && python -m pytest tests/cicd/test_receipt_truth_gate.py -q"
     enforces: >-
       anti-vacuity for the gate above: the load-bearing test reconstructs the
       2026-08-04 false receipt verbatim and asserts the gate goes RED, and the
@@ -251,7 +260,7 @@ surfaces:
     note: >-
       Without this the gate is itself an unfalsified check, which is the exact
       failure class it targets. 8 tests, all green at 2026-08-06.
-  - path: omega_engine/omega_engine_operations/c2s2_pilot_contract_gate.ps1
+  - path: omega_engine_operations/infrastructure/git_hooks/c2s2_pilot_contract_gate.ps1
     kind: gate-script
     status: local-only
     invoked_by: "a human, per .agents/skills/rip-oeags/SKILL.md:69 (C2-S2 pilot refuse, when enabled)"
@@ -262,7 +271,7 @@ surfaces:
 # Registered but outside the discovery globs: named so the chain from hook to
 # corpus check is readable end to end.
 related:
-  - path: omega_engine/omega_engine_operations/rust_module_coverage.py
+  - path: omega_engine_operations/use_cases/cicd/rust_module_coverage.py
     role: >-
       pre-push BLOCKING step, on pushes touching *.rs or a Cargo.toml: refuses a
       NEWLY orphaned Rust module -- a .rs file reachable from no `mod` chain,
@@ -272,13 +281,13 @@ related:
       Added 2026-08-04. It compiles NOTHING (`cargo metadata --no-deps` plus a
       walk of the mod graph, ~6.5s), so the 2026-07-21 ruling that removed
       `cargo check --workspace` from pre-push is untouched. Self-check:
-      `python omega_engine/omega_engine_operations/rust_module_coverage.py --test` (14 falsifiers).
-  - path: omega_engine/omega_engine_operations/rust_module_coverage_baseline.json
+      `python omega_engine_operations/use_cases/cicd/rust_module_coverage.py --test` (14 falsifiers).
+  - path: omega_engine_operations/infrastructure/baselines/rust_module_coverage_baseline.json
     role: >-
       the accepted-orphan ledger the ratchet reads; enforces nothing by itself.
       206 files / 27,870 lines recorded as the pre-existing backlog on
       2026-08-04.
-  - path: omega_engine/omega_engine_operations/impacted_crates.py
+  - path: omega_engine_operations/use_cases/cicd/impacted_crates.py
     role: >-
       pre-push REPORT-ONLY selector: the reverse-dependency closure of the
       changed paths. Only OMEGA_IMPACTED_GATE=1 turns that selection into a
@@ -288,13 +297,13 @@ related:
       .githooks/pre-push guards the whole block with `[ -f "$selector" ]`, so
       while the file was absent that step -- including the docs-only fast path
       AND OMEGA_IMPACTED_GATE -- was a SILENT no-op. Self-check:
-      `python omega_engine/omega_engine_operations/impacted_crates.py --test`.
-  - path: omega_engine_operations/use_cases/cicd/local_ci.py
+      `python omega_engine_operations/use_cases/cicd/impacted_crates.py --test`.
+  - path: omega_engine_operations/entrypoints/local_ci.py
     role: "pre-push driver; selects and runs the v1 contract gate"
     note: "Its summary line reports 'a v1 contract did not validate' even when the real failure is a rustc error far above."
-  - path: omega_engine/omega_engine_operations/install_git_hooks.ps1
+  - path: omega_engine_operations/infrastructure/git_hooks/install_git_hooks.ps1
     role: "installs core.hooksPath = .githooks; HUMAN-ONLY"
-  - path: omega_engine/omega_engine_operations/install_git_hooks.sh
+  - path: omega_engine_operations/infrastructure/git_hooks/install_git_hooks.sh
     role: "installs core.hooksPath = .githooks; HUMAN-ONLY"
   - path: omega_engine/lean4/scripts/lean_gate_audit.py
     role: >-

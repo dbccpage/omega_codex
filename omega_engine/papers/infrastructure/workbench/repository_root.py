@@ -29,7 +29,7 @@ def locate_repository_root(start: Path | None = None) -> Result[Path, Refusal]:
             or (candidate / "research" / "coda_all_universe" / "coda_atlas").is_dir()
             or (
                 candidate
-                / "omega_engine_research_papers"
+                / "papers"
                 / "infrastructure"
                 / "workbench"
                 / "reference_sources"

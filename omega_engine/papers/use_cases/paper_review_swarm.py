@@ -3,7 +3,7 @@
 AuthorityEffect: None.
 
 Incorporates the 8-stage review pipeline and multi-round convergence loop from
-omega-paper-review-swarm into the omega_engine_research_papers Clean Architecture package:
+omega-paper-review-swarm into the papers Clean Architecture package:
   Stage 0: Preflight, Deposit Envelope Purity & Layout
   Stage 1: Mathematical Foundations, Dialect Firewall & Old Man Red-Team
   Stage 2: Formal Mechanization & Lean 4 Verification
@@ -359,7 +359,7 @@ def run_swarm_review(
     round_index = 1
     while True:
         if verbose:
-            print(f"[omega_engine_research_papers] === Review Round {round_index} (Remaining Fuel: {remaining_fuel}) ===")
+            print(f"[papers] === Review Round {round_index} (Remaining Fuel: {remaining_fuel}) ===")
 
         st0 = run_stage_0(paper_dir, monograph)
         st1 = run_stage_1(paper_dir, monograph)
